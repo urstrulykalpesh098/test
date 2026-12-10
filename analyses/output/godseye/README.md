@@ -30,3 +30,14 @@ Verdict: it sees swings and VIX spikes (skill vs base rate 42% and 35%), it is b
 Nightly: `nightly.py` writes `hub/oracle.json` (backtest re-run on Sundays) and adds an `oracle` key to
 `hub/godseye_latest.json`; the close run's step 12 already copies that file into the page db (godseye/latest),
 and the page swaps in the newer oracle readings, so no republish is needed for daily numbers.
+
+## v2.1 (10 Dec 2026): keeps score and writes a lesson every night
+- `analyses/godseye/learn.py`, called from `oracle.build()`: logs each night's forecast in
+  `analyses/output/hub/oracle_log.json`, grades it 20 trading days later, keeps the page's own record
+  (replayed weeks from the walk-forward backtest kept apart from live ones), writes one plain-words
+  lesson a night with ONE proposed rule (status "awaiting Rk"; nothing changes on its own), the real
+  hit rate for every confidence number, and what changed since the previous reading. No AI, no cost.
+- S&P and VIX-curve stations splice FRED (SP500, VIXCLS, VXVCLS) onto the stalled Cboe files.
+- Every station's reading carries its date; stale Cboe term-structure text is dropped after 5 days.
+- The 20-day cone no longer carries the look-alike days' drift; the page states direction from history's rate.
+- Page: Scorecard section, hit rates on every figure, "warns ahead" per link, weeks merged by week not by date.

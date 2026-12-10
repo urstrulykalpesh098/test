@@ -72,3 +72,38 @@ class StudiesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestLearn(unittest.TestCase):
+    def _doc(self, d="2026-12-08"):
+        return {"as_of": d, "weather": {"spx": 7000, "vix": 20, "dd5": .2, "vix30": .15, "rv": 15, "q10": -5, "q90": 5,
+                                        "base": {"dd5": .18, "vix30": .2, "up": .65}},
+                "backtest": {"series": [{"d": f"2026-0{m}-01", "p": .1, "pb": .17, "y": 0, "rv": 12, "rvy": 12, "vix": 15,
+                                         "p30": .05, "y30": 0, "pb30": .2, "q10": -4, "q90": 4, "ret": 1.0} for m in range(1, 10)],
+                             "dd5_reliability_test": [{"lo": .15, "hi": .25, "said": .2, "happened": .21, "n": 100}],
+                             "cover80_test": {"vix": .76}}}
+
+    def test_update_grades_seeds_and_never_changes_rules(self):
+        import tempfile
+        from analyses.godseye import learn
+        with tempfile.TemporaryDirectory() as t:
+            path = Path(t) / "log.json"
+            rows = [{"d": "2026-12-08", "t": None}]
+            out = learn.update(self._doc(), rows, path=path)
+            self.assertEqual(out["record"]["replay"]["n"], 9)
+            self.assertEqual(out["record"]["replay"]["range_held"], 1.0)
+            self.assertEqual(out["record"]["live_pending"], 1)
+            self.assertEqual(out["labels"]["dd5"]["n"], 100)
+            self.assertIsNone(out["changes"])
+            out = learn.update(self._doc("2026-12-09"), rows, path=path)
+            self.assertEqual(out["changes"]["from"], "2026-12-08")
+            for l in out["lessons"]:
+                self.assertIn(l["proposal"]["status"], ("none", "awaiting Rk"))
+
+    def test_judge_plain_words(self):
+        from analyses.godseye import learn
+        e = {"rv": 12, "lo": -4, "hi": 4, "dd5": .1, "vix30": .05,
+             "graded": {"rv": 30, "ret": -7, "dd5": 1, "vix30": 1}}
+        wrong, ok = learn.judge(e)
+        self.assertEqual(len(wrong), 4)
+        self.assertIn("2.5 times", wrong[0])
