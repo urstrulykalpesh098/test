@@ -15,3 +15,18 @@ as doc `godseye/latest` = {json: <file contents as a string>, built_utc, updated
 `godseye.json` (3 years of weeks) and merges the db weeks on top, so the map, story, plain words and chat all show
 the newest week. If the db doc is missing, the page shows the published snapshot. Republish only to change the page
 or to extend the history file.
+
+## v2 (10 Dec 2026): the oracle
+
+Same URL. `v2/index.html` is the page; publish it with `analyses/output/hub/oracle.json` as `oracle.json` and
+`analyses/output/godseye/godseye.json` as `godseye.json` beside it (publish_files, patch mode).
+
+`analyses/godseye/oracle.py` adds market weather for the next 20 sessions (VIX 30+ odds, 5% drop odds, expected
+realized swings, a VIX-scaled 80% range), the 12 most similar days since 2008, a 4,000-path cone for S&P, VIX,
+10y and USD/CAD, and a shock simulator (weekly co-movement of 10 markets in three VIX moods, Gaussian conditioning
+in the page). Every forecast carries a walk-forward backtest: models chosen on 2011-18, scored on 2019-26.
+Verdict: it sees swings and VIX spikes (skill vs base rate 42% and 35%), it is blind on direction and 5% drops.
+
+Nightly: `nightly.py` writes `hub/oracle.json` (backtest re-run on Sundays) and adds an `oracle` key to
+`hub/godseye_latest.json`; the close run's step 12 already copies that file into the page db (godseye/latest),
+and the page swaps in the newer oracle readings, so no republish is needed for daily numbers.

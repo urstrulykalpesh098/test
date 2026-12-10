@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>God's Eye View</title>
+<meta name="claude:search" content="A market weather observatory for the Eye View desk: a 20-day Monte Carlo cone for the S&P 500, VIX, 10-year yield and USD/CAD, odds of a VIX spike or a 5% drop, days in history that looked like today, a money-flow map of 19 markets and a shock simulator. Every forecast carries its walk-forward backtest score. Deep navy chart plate with sky-blue and pink marks. Analysis only, not investment advice.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a financial paper's graphics desk, exact and calm, plain words
+   IDEA a weather observatory's daily chart: what conditions are, what usually follows, how good the forecaster is
+   PICTURE the 20-day cone growing out of the last six months, for S&P, VIX, 10y and USD/CAD
+   COLOUR atlas plate: deep sea ground in both themes, sky marks, white ink, signal pink for risk
+   TYPE Hanken Grotesk light for big figures, regular for text
+   LAYOUT finding and six figures across the top, cone full width under it; sections as bands; phone stacks */
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0e2d4d;--line:#24476b;--ink:#f4f8fc;--mute:#a9bed3;--sky:#8fd3ff;--pink:#ff5c8a;--ok:#7be0b0;--amb:#ffd27a}
+:root[data-theme=light]{color-scheme:light;--bg:#0a2540}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(24px,3.5vw,52px) max(4vw,16px)}
+.band+.band{border-top:1px solid var(--line)}
+nav.desk{display:flex;flex-wrap:wrap;gap:4px 16px;padding:10px max(4vw,16px);font-size:14px;border-bottom:1px solid var(--line);background:#081d33}
+nav.desk b{color:var(--ink)}nav.desk a{color:var(--mute);text-decoration:none}nav.desk a:hover{color:var(--sky)}
+.secnav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:18px;overflow-x:auto;padding:10px max(4vw,16px);font-size:14px;white-space:nowrap}
+.secnav a{color:var(--mute);text-decoration:none;flex:none}.secnav a:hover{color:var(--sky)}
+h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+h2{font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.15;letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+.lede{font-size:clamp(17px,1.8vw,21px);color:var(--ink);max-width:62ch;margin:0;text-wrap:pretty}
+.sub{color:var(--mute);max-width:70ch;margin:0 0 18px}
+.small{font-size:14px;color:var(--mute)}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.fg{background:var(--bg);padding:12px 14px}
+.fg .k{font-size:13px;color:var(--mute)}
+.fg .v{font-weight:300;font-size:clamp(26px,3vw,36px);line-height:1.1;white-space:nowrap}
+.fg .c{font-size:13px;color:var(--mute)}
+.pink{color:var(--pink)}.skyc{color:var(--sky)}.okc{color:var(--ok)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 8px}
+button,select,input{font:inherit}
+.tab{background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--sky);color:#06203a;border-color:var(--sky);font-weight:600}
+.tab:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.fig{position:relative;min-height:380px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:13px;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.cap{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;color:var(--mute);margin-top:6px}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(9em,13em) minmax(0,1fr) 4.2em;gap:12px;align-items:center}
+.row .lb{font-size:15px}.row .lb small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+.track{position:relative;height:14px;background:var(--bg2);border-radius:7px}
+.track i{position:absolute;top:-3px;width:4px;height:20px;border-radius:2px;background:var(--sky)}
+.track .mid{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.verdict{display:grid;gap:14px}
+.vd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;padding:14px 0;border-top:1px solid var(--line)}
+.vd h3{margin:0 0 4px;font-size:18px;font-weight:600}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.tag.see{background:#173f37;color:var(--ok)}.tag.blind{background:#43213a;color:var(--pink)}.tag.part{background:#3d3620;color:var(--amb)}
+.bars{display:grid;gap:5px}
+.bar{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.4em;gap:8px;align-items:center;font-size:14px}
+.bar .t{height:10px;background:var(--bg2);border-radius:5px;overflow:hidden}.bar .t b{display:block;height:100%;background:#4b6f93;border-radius:5px}
+.bar.pick .t b{background:var(--sky)}.bar.pick{color:var(--ink);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:400;font-size:13px}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.map{min-height:460px}
+.node{cursor:pointer}
+.detail{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-height:120px}
+.ctrl{display:grid;gap:12px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:16px}
+.ctrl label{font-size:14px;color:var(--mute);display:block;margin-bottom:4px}
+select{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:9px 10px;min-height:44px;width:100%;font-size:16px}
+input[type=range]{width:100%;accent-color:var(--pink);min-height:32px}
+.resp{display:grid;gap:6px}
+.rp{display:grid;grid-template-columns:minmax(7em,11em) minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:14px}
+.rp .t{position:relative;height:18px}
+.rp .t .ax{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line)}
+.rp .t .bd{position:absolute;top:5px;height:8px;background:#2f5679;border-radius:4px}
+.rp .t .pt{position:absolute;top:2px;width:4px;height:14px;background:var(--sky);border-radius:2px}
+.rp.hit{color:var(--ink);font-weight:600}.rp.hit .pt{background:var(--pink)}
+.stab{font-size:12px;color:var(--mute)}
+.chat{display:grid;gap:10px}
+.chat .log{display:grid;gap:10px;max-height:420px;overflow:auto}
+.chat .q{justify-self:end;background:#173a5e;border-radius:12px 12px 2px 12px;padding:8px 12px;max-width:85%}
+.chat .a{background:var(--bg2);border:1px solid var(--line);border-radius:12px 12px 12px 2px;padding:10px 14px;white-space:pre-wrap;max-width:95%}
+.chat form{display:flex;gap:8px}
+.chat input{flex:1;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;font-size:16px}
+.btn{background:var(--sky);color:#06203a;border:0;border-radius:10px;padding:10px 18px;min-height:44px;font-weight:600;cursor:pointer}
+.btn:disabled{opacity:.5;cursor:default}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:transparent;color:var(--sky);border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px;cursor:pointer}
+details{margin-top:10px}summary{cursor:pointer;color:var(--sky)}
+footer{color:var(--mute);font-size:14px}
+.mapgrid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.shockgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
+@media(max-width:860px){.top,.two,.vd,.mapgrid,.shockgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr) 3.6em}.row .track{grid-column:1/-1;grid-row:2}.bar{grid-template-columns:minmax(0,1fr) 4em}.bar .t{grid-column:1/-1;grid-row:2}.rp{grid-template-columns:minmax(0,1fr) 6em}.rp .t{grid-column:1/-1;grid-row:2}table{font-size:13px}th,td{padding:6px 4px}.fig{min-height:320px}}
+@media(prefers-reduced-motion:no-preference){.cone{animation:grow 1s ease-out both}@keyframes grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+</style>
+</head>
+<body>
+<nav class="desk" aria-label="Desk pages"><a href="https://claude.ai/artifact/R7i5cJx8SC6fpW9oQm7ZcM">HQ</a><b>God's Eye</b><a href="https://claude.ai/artifact/NL7yQRq1UYSwBeSemnB6Dm">Desk Room</a><a href="https://claude.ai/artifact/TcxbaSnEiAddmETVgBKL8q">Daily</a><a href="https://claude.ai/artifact/7jU3VUdjX9x22fNqXoYbCL">Ledger</a><a href="https://claude.ai/artifact/M2T7uHbVzqydb38BcrRi8F">Scorecard</a><a href="https://claude.ai/artifact/T4gimQad24JCNFSKsCTbwM">Guide</a></nav>
+<nav class="secnav" aria-label="Sections"><a href="#weather">Weather</a><a href="#sight">What it can see</a><a href="#state">Where today sits</a><a href="#analogs">Look-alike days</a><a href="#map">Money map</a><a href="#shock">Shock simulator</a><a href="#ask">Ask</a><a href="#method">Method</a></nav>
+
+<section class="band" id="weather"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>God's Eye View</h1>
+      <p class="lede" id="finding">Loading the latest readings…</p>
+      <p class="small" id="asof">&nbsp;</p>
+    </div>
+    <div class="figs" id="figs"></div>
+  </div>
+  <div class="tabs" role="group" aria-label="Market for the cone" id="fanTabs"></div>
+  <div class="fig" id="fanFig"><svg id="fan" role="img" aria-label="Last six months and the 20-day range of outcomes"></svg></div>
+  <div class="cap"><span><span class="sw" style="background:var(--ink)"></span>Last 120 sessions</span><span><span class="sw" style="background:#2f6a9a"></span>80 in 100 simulated paths</span><span><span class="sw" style="background:#1b4670"></span>90 in 100</span><span><span class="sw" style="background:var(--sky)"></span>Middle path</span><span id="fanNote"></span></div>
+</div></section>
+
+<section class="band" id="sight"><div class="wrap">
+  <h2>It sees the weather, not the destination</h2>
+  <p class="sub">Every forecast on this page was tested the honest way: walk forward through 2011-2026, using only data known on each day, models chosen on 2011-18 and then scored on 2019-26 without peeking. Lower bars are better. The sky bar is the model this page uses.</p>
+  <div class="verdict" id="verdict"></div>
+  <div class="two" style="margin-top:18px">
+    <div><h3 style="margin:0 0 4px;font-size:18px">Forecast swings vs what happened</h3><p class="small" style="margin:0 0 6px">Realized volatility over the next 20 sessions, weekly tests 2011-2026.</p><div class="fig" style="min-height:260px"><svg id="rvChart" role="img" aria-label="Forecast and realized volatility over time"></svg></div></div>
+    <div><h3 style="margin:0 0 4px;font-size:18px">Does an 80% band hold 80%?</h3><p class="small" style="margin:0 0 10px">Share of 20-day S&P moves that landed inside each model's 80% band, 2019-2026.</p><div class="bars" id="cover"></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="state"><div class="wrap two">
+  <div>
+    <h2>Where today sits in 18 years</h2>
+    <p class="sub">Each reading as a percentile of its own history since 2008. The middle line is a typical day.</p>
+    <div class="rows" id="stateRows"></div>
+  </div>
+  <div id="analogs">
+    <h2>Days that looked like today</h2>
+    <p class="sub">The closest matches on all eleven readings, one per episode, and what the S&P did over the next 20 sessions.</p>
+    <div class="scroll"><table><thead><tr><th>Day</th><th class="n">VIX</th><th class="n">Next 20 days</th><th class="n">Swings</th><th>5% drop?</th></tr></thead><tbody id="anaRows"></tbody></table></div>
+    <p class="small" id="anaNote"></p>
+  </div>
+</div></section>
+
+<section class="band" id="map"><div class="wrap">
+  <h2 id="mapTitle">How money and stress move between markets</h2>
+  <p class="sub">Nineteen stations, left to right from the source of money to the markets people watch. Pink is pressure building, sky is easing, measured as this month's change against the last three years. Solid lines passed a test on 16 years of data; dashed lines are theory or a formula. Tap a station.</p>
+  <div class="two mapgrid">
+    <div class="fig map"><svg id="mapSvg" role="img" aria-label="Money-flow map"></svg></div>
+    <div><div class="detail" id="nodeDetail"><b>Tap a station</b><p class="small">The map's own reading of the week:</p><ul id="story" class="small" style="padding-left:18px;margin:0"></ul></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="shock"><div class="wrap">
+  <h2>Shock simulator: if this moves, what usually moves with it?</h2>
+  <p class="sub">Weekly moves of ten markets since 2010, split by how nervous the market was that week. Pick one or two shocks; the bars show the usual same-week response and the range that held 8 weeks in 10. Co-movement, not cause, and it explains little of the S&P on its own: out of sample, rates, dollar, oil and USD/CAD moves explain <b id="oosR2">-</b> of a week's S&P move.</p>
+  <div class="two shockgrid">
+    <div class="ctrl">
+      <div><label for="regime">Market mood</label><select id="regime"></select></div>
+      <div><label for="s1">First shock</label><select id="s1"></select></div>
+      <div><label for="v1">Size: <b id="v1l"></b></label><input type="range" id="v1"></div>
+      <div><label for="s2">Second shock (optional)</label><select id="s2"></select></div>
+      <div><label for="v2">Size: <b id="v2l"></b></label><input type="range" id="v2"></div>
+      <div class="chips" id="presets"></div>
+    </div>
+    <div><div class="resp" id="resp"></div><p class="small" id="shockNote"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="ask"><div class="wrap two">
+  <div>
+    <h2>Ask the oracle</h2>
+    <p class="sub">Questions go to Claude with this page's numbers: today's readings, the backtest scores, the look-alike days and the shock table. It answers from those only, in plain words, and says when the data can't tell.</p>
+    <div class="chips" id="asks"></div>
+    <p class="small" id="askNote"></p>
+  </div>
+  <div class="chat">
+    <div class="log" id="log" aria-live="polite"></div>
+    <form id="askF"><input id="askQ" placeholder="What usually happens after days like today?" autocomplete="off"><button class="btn" id="askB" disabled>Ask</button></form>
+  </div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+  <h2>How this works, and its limits</h2>
+  <div class="two">
+    <div class="small">
+      <p><b>Readings.</b> VIX, VIX vs 3-month VIX, 20-day realized swings, S&P vs its 200-day line, drawdown from the 1-year high, 20-day S&P move, 20-day change in the 10-year yield, dollar and oil, the Chicago Fed's financial-conditions index (taken a week late, as it is published) and the 2s10s curve. Free official data: FRED, Cboe, Bank of Canada.</p>
+      <p><b>Models compared.</b> History's base rate; VIX only (rates seen at similar VIX levels, VIX times its usual realized/implied ratio, VIX-scaled bands); look-alike days on all readings, on the volatility readings only, on the macro readings only; and VIX blended with the volatility look-alikes. Look-alike rates are pulled toward the base rate so a handful of days can't shout.</p>
+      <p><b>Cone.</b> 4,000 simulated 20-day paths, each stitched from next-day moves that followed look-alike days, with S&P moves rescaled to today's VIX.</p>
+    </div>
+    <div class="small">
+      <p><b>What it cannot do.</b> It has no edge on direction: nothing tested beat the plain base rate on whether the S&P is higher in 20 days, and the look-alikes made it worse. It does not foresee 5% drops better than history's average either. Where it earns its place is the size of the weather: how much the market will swing and whether VIX spikes past 30.</p>
+      <p><b>Refresh.</b> The GitHub nightly job rebuilds the numbers each weeknight (the backtest on Sundays); the close run copies them into this page, so it updates without a republish.</p>
+      <p id="fresh"></p>
+      <p>Analysis only. Not investment advice.</p>
+    </div>
+  </div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pc=x=>Math.round(x*100)+'%';
+const fmt=(x,d=0)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+let O=null,G=null,fanKey='spx';
+const FAN={spx:{l:'S&P 500',d:0,h:'spx'},vix:{l:'VIX',d:1,h:'vix'},y10:{l:'10-year yield',d:2,h:null},usdcad:{l:'USD/CAD',d:4,h:null}};
+const NICE={base:"History's base rate",vix:'VIX only',knn_all:'Look-alikes, all readings',knn_vol:'Look-alikes, volatility',knn_macro:'Look-alikes, macro',hybrid:'VIX + volatility look-alikes'};
+
+async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u);return r.json()}
+const timeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+
+function finding(w){
+  const sw=w.rv/w.vix, spike=w.vix30/w.base.vix30;
+  let a=sw>1.05?'Swings are running bigger than VIX prices':sw<.85?'Expect calmer swings than VIX prices':'Swings should roughly match what VIX prices';
+  let b=w.vix30>w.base.vix30*1.2?`, and the odds of VIX reaching 30 are above normal (${pc(w.vix30)} vs ${pc(w.base.vix30)})`:w.vix30<w.base.vix30*.8?`; a VIX spike past 30 is less likely than usual (${pc(w.vix30)} vs ${pc(w.base.vix30)})`:`; VIX-spike odds are near normal (${pc(w.vix30)})`;
+  return `${a} (about ${fmt(w.rv,0)} vs ${fmt(w.vix,1)})${b}. On direction, nothing tested beats history's base rate.`;
+}
+
+function figs(w,f){
+  const items=[
+    ['S&P 500',fmt(w.spx,0),`close ${O.as_of}`],
+    ['VIX',fmt(w.vix,1),'options-priced fear'],
+    ['Expected swings',fmt(w.rv,0),`next 20 days, vs VIX ${fmt(w.vix,1)}`],
+    ['VIX 30+ within 20 days',pc(w.vix30),`normally ${pc(w.base.vix30)}`],
+    ['5% drop within 20 days',pc(w.dd5),`normally ${pc(w.base.dd5)}`],
+    ['80% range, 20 days',`${w.q10>0?'+':''}${w.q10}% to +${w.q90}%`,'S&P, VIX-scaled'],
+  ];
+  $('figs').innerHTML=items.map(([k,v,c])=>`<div class="fg"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="c">${esc(c)}</div></div>`).join('');
+}
+
+function drawFan(){
+  const s=$('fan'),W=s.clientWidth,H=s.clientHeight;if(!W||!O)return;
+  const k=fanKey,F=O.fan,b=F.bands[k];if(!b){s.innerHTML='';return}
+  const hk=FAN[k].h,hist=hk?O.history.slice(-120).map(r=>r[hk]).filter(v=>v!=null):[];
+  const n0=hist.length,N=n0+b.length;
+  const all=hist.concat(b.flat());let lo=Math.min(...all),hi=Math.max(...all);const pad=(hi-lo)*.08;lo-=pad;hi+=pad;
+  const L=W<520?44:62,R=W<520?58:96,T=18,B=30;
+  const x=i=>L+(W-L-R)*i/(Math.max(N-1,1)),y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  const start=F.start[k],ix=i=>n0-1+i+1;
+  const area=(a,c)=>{let p=`M${x(n0-1)},${y(start)}`;b.forEach((q,i)=>p+=`L${x(ix(i))},${y(q[a])}`);for(let i=b.length-1;i>=0;i--)p+=`L${x(ix(i))},${y(b[i][c])}`;return p+`L${x(n0-1)},${y(start)}Z`};
+  const ticks=5,tv=[...Array(ticks)].map((_,i)=>lo+(hi-lo)*(i+.5)/ticks);
+  let g=tv.map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#1d3d5f"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${fmt(v,FAN[k].d>1?2:0)}</text>`).join('');
+  let hp=hist.map((v,i)=>`${i?'L':'M'}${x(i)},${y(v)}`).join('');
+  const med=b.map((q,i)=>`L${x(ix(i))},${y(q[3])}`).join('');
+  const last=b[b.length-1];
+  g+=`<g class="cone"><path d="${area(0,6)}" fill="#1b4670"/><path d="${area(1,5)}" fill="#2f6a9a"/><path d="M${x(n0-1)},${y(start)}${med}" stroke="var(--sky)" stroke-width="2" fill="none"/></g>`;
+  if(hp)g+=`<path d="${hp}" stroke="var(--ink)" stroke-width="1.6" fill="none"/>`;
+  g+=`<line x1="${x(n0-1)}" x2="${x(n0-1)}" y1="${T}" y2="${H-B}" stroke="#3b6189" stroke-dasharray="3 4"/><text x="${x(n0-1)}" y="${H-10}" text-anchor="middle">${esc(O.as_of)}</text>`;
+  if(n0>0)g+=`<text x="${L}" y="${H-10}">${esc(O.history[O.history.length-120]?.d||'')}</text>`;
+  g+=`<text x="${W-R+6}" y="${y(last[5])+4}" style="fill:var(--ink)">${fmt(last[5],FAN[k].d)}</text><text x="${W-R+6}" y="${y(last[3])+4}" style="fill:var(--sky)">${fmt(last[3],FAN[k].d)}</text><text x="${W-R+6}" y="${y(last[1])+4}" style="fill:var(--ink)">${fmt(last[1],FAN[k].d)}</text>`;
+  g+=`<text x="${(x(n0-1)+W-R)/2}" y="${T+12}" text-anchor="middle">next 20 sessions</text>`;
+  s.innerHTML=g;
+  $('fanNote').textContent=k==='spx'?`Paths ending 5%+ lower: ${pc(F.p_down5)}. Ending higher: ${pc(F.p_up)}.`:(k==='usdcad'?'Canada lens: USD/CAD from the Bank of Canada series in FRED.':'');
+}
+
+function verdict(){
+  const bt=O.backtest;if(!bt){$('verdict').innerHTML='<p class="small">Backtest not available.</p>';return}
+  const V={dd5:['A 5% drop within 20 sessions','blind','Nothing beat history’s base rate by a margin that survives chance. The page shows the VIX-level rate, which ties the base rate.'],
+    vix30:['VIX closing 30 or higher within 20 sessions','see','Today’s VIX level alone cuts the error by about a third against the base rate. Look-alikes added nothing on top.'],
+    up:['S&P higher after 20 sessions','blind','No model beat the base rate; the look-alikes were worse. The page shows the base rate and says so.'],
+    rv:['How much the S&P will actually swing','see','VIX is already a strong forecaster; blending it with volatility look-alikes beat it by a small margin that held up in the 2019-26 test.']};
+  $('verdict').innerHTML=Object.entries(V).map(([key,[t,tag,why]])=>{
+    const T=bt.targets[key],te=T.test_2019_26,mx=Math.max(...Object.values(te));
+    const lab=tag==='see'?'it can see':'blind';
+    const sk=key==='rv'?` Test skill vs base rate ${pc(T.skill_vs_base_test)}, vs VIX ${pc(T.skill_vs_vix_test)}.`:` Test skill vs base rate ${pc(T.skill_vs_base_test)}${T.rate_test!=null?`; it happened in ${pc(T.rate_test)} of test weeks`:''}.`;
+    const bars=Object.entries(te).sort((a,b)=>a[1]-b[1]).map(([m,v])=>`<div class="bar${m===T.pick?' pick':''}"><span>${esc(NICE[m]||m)}</span><span class="t"><b style="width:${(v/mx*100).toFixed(1)}%"></b></span><span class="num">${v.toFixed(3)}</span></div>`).join('');
+    return `<div class="vd"><div><h3>${esc(t)}<span class="tag ${tag}">${lab}</span></h3><p class="small" style="margin:0">${esc(why)}${esc(sk)}</p></div><div class="bars" aria-label="${esc(T.loss)} by model, 2019-26">${bars}</div></div>`}).join('');
+  const c=bt.cover80_test;$('cover').innerHTML=Object.entries(c).map(([m,v])=>`<div class="bar${m==='vix'?' pick':''}"><span>${esc(NICE[m]||m)}</span><span class="t"><b style="width:${v*100}%"></b></span><span class="num">${pc(v)}</span></div>`).join('')+`<p class="small" style="margin:6px 0 0">Target 80%. The page's band uses VIX scaling (sky), the closest without being too wide.</p>`;
+}
+
+function drawRv(){
+  const s=$('rvChart'),W=s.clientWidth,H=s.clientHeight;if(!W||!O?.backtest)return;
+  const S=O.backtest.series,L=36,R=10,T=10,B=24,mx=Math.min(80,Math.max(...S.map(r=>Math.max(r.rv,r.rvy))));
+  const x=i=>L+(W-L-R)*i/(S.length-1),y=v=>T+(H-T-B)*(1-Math.min(v,mx)/mx);
+  const line=k=>S.map((r,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(r[k]).toFixed(1)}`).join('');
+  let g=[10,20,40,60].filter(v=>v<mx).map(v=>`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#1d3d5f"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`).join('');
+  const yrs=[...new Set(S.map(r=>r.d.slice(0,4)))].filter((_,i)=>W<520?i%4===0:i%2===0);
+  g+=yrs.map(yr=>{const i=S.findIndex(r=>r.d.startsWith(yr));return `<text x="${x(i)}" y="${H-6}" text-anchor="middle">${yr}</text>`}).join('');
+  g+=`<path d="${line('rvy')}" stroke="var(--pink)" stroke-width="1" fill="none" opacity=".8"/><path d="${line('rv')}" stroke="var(--sky)" stroke-width="1.6" fill="none"/>`;
+  g+=`<text x="${W-R}" y="${T+12}" text-anchor="end" style="fill:var(--sky)">forecast</text><text x="${W-R}" y="${T+28}" text-anchor="end" style="fill:var(--pink)">what happened</text>`;
+  s.innerHTML=g;
+}
+
+function stateRows(){
+  $('stateRows').innerHTML=O.state.map(r=>{const v=r.k==='curve'?r.value.toFixed(2):r.k==='fci'?r.value.toFixed(2):['trend','dd','mom','usd','oil'].includes(r.k)?`${r.value>0?'+':''}${r.value.toFixed(1)}%`:r.k==='rates'?`${r.value>0?'+':''}${Math.round(r.value)}bp`:r.k==='slope'?`${r.value.toFixed(2)}`:r.value.toFixed(1);
+    const col=r.pct>=85||r.pct<=15?'var(--pink)':'var(--sky)';
+    return `<div class="row"><div class="lb">${esc(r.label)} <span class="small">${esc(v)}</span><small>${esc(r.what)}</small></div><div class="track"><span class="mid"></span><i style="left:calc(${r.pct}% - 2px);background:${col}"></i></div><div class="num">${r.pct}th</div></div>`}).join('');
+  const A=O.analogs;$('anaRows').innerHTML=A.map(a=>`<tr><td>${esc(a.d)}</td><td class="n">${a.vix}</td><td class="n" style="color:${a.ret20<0?'var(--pink)':'var(--ok)'}">${a.ret20>0?'+':''}${a.ret20}%</td><td class="n">${a.rv}</td><td>${a.dd5?'yes':'no'}</td></tr>`).join('');
+  const up=A.filter(a=>a.ret20>0).length,dd=A.filter(a=>a.dd5).length;
+  $('anaNote').textContent=`${up} of ${A.length} were higher 20 sessions later and ${dd} saw a 5% drop. A dozen days is a story, not evidence; the backtest above is the evidence.`;
+}
+
+function drawMap(){
+  const s=$('mapSvg'),W=s.clientWidth,H=s.clientHeight;if(!W||!G)return;
+  const snap=G.snapshots[G.snapshots.length-1],P=snap.p||{},E=snap.e||{};
+  const cols=4,rows=5,nar=W<560;
+  const pos={};G.nodes.forEach(n=>{pos[n.id]={x:(nar?14:30)+(W-(nar?28:60))*(n.col+.5)/cols,y:24+(H-48)*(n.row+.5)/rows}});
+  const r=nar?9:13;const SH={fed_bs:'Fed BS',fed_rate:'Fed rate',rrp:'RRP',auctions:'Auctions',oil:'Oil',repo:'Repo',infl:'Breakevens',yields:'10y',real:'Real yld',dollar:'Dollar',fincond:'Fin. cond.',credit:'Credit',vol:'VIX curve',positioning:'Futures',margin:'Margin',spx:'S&P',ndx:'Nasdaq',etf:'Lev. ETFs',cad:'USD/CAD'};
+  let g='';
+  G.edges.forEach(e=>{const a=pos[e.a],b=pos[e.b];if(!a||!b)return;const st=E[e.id];const tested=e.kind==='tested';
+    const w=tested?({strong:2.6,moderate:1.8,weak:1.1}[e.strength]||.8):1;const col=st==='pass'?'var(--pink)':st==='gap'?'var(--amb)':(e.strength==='contradicts'?'#6b5a8a':'#3a6489');
+    const mx=(a.x+b.x)/2,my=(a.y+b.y)/2-(a.x===b.x?0:12);
+    g+=`<path d="M${a.x},${a.y}Q${mx},${my} ${b.x},${b.y}" stroke="${col}" stroke-width="${w}" fill="none" ${tested?'':'stroke-dasharray="4 4"'} opacity=".9"/>`});
+  G.nodes.forEach(n=>{const p=pos[n.id],v=P[n.id];const c=v==null?'#4b6f93':v>1?'var(--pink)':v>.4?'#d98aa8':v<-1?'var(--sky)':v<-.4?'#8db6d6':'#6d8aa6';
+    g+=`<g class="node" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.label)}"><circle cx="${p.x}" cy="${p.y}" r="${r+6}" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${c}" stroke="var(--bg)" stroke-width="2"/><text x="${p.x}" y="${p.y+r+15}" text-anchor="middle" style="fill:var(--ink);font-size:${nar?11:13}px">${esc(nar?(SH[n.id]||n.label):n.label)}</text></g>`});
+  s.innerHTML=g;
+  s.querySelectorAll('.node').forEach(el=>{const f=()=>nodeDetail(el.dataset.id);el.addEventListener('click',f);el.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();f()}})});
+}
+function nodeDetail(id){
+  const n=G.nodes.find(x=>x.id===id),snap=G.snapshots[G.snapshots.length-1],v=snap.v?.[id],p=snap.p?.[id];
+  const links=G.edges.filter(e=>e.a===id||e.b===id).map(e=>{const o=G.nodes.find(x=>x.id===(e.a===id?e.b:e.a));return `<li>${e.a===id?'to':'from'} ${esc(o?.label)}: ${esc(e.kind==='tested'?`${e.strength}${e.test?` (r ${e.test.r})`:''}${e.stable?`, ${e.stable} across eras`:''}`:e.kind)}</li>`}).join('');
+  $('nodeDetail').innerHTML=`<b>${esc(n.label)}</b>${p!=null?` <span class="tag ${p>1?'blind':p<-1?'see':'part'}">pressure ${p>0?'+':''}${p}</span>`:''}<p class="small" style="margin:6px 0">${esc(n.what)}</p><p style="margin:6px 0">${esc(v||'No reading this week.')}</p><ul class="small" style="padding-left:18px;margin:6px 0">${links}</ul><p class="small" style="margin:0">Source: ${esc(n.src)}</p>`;
+}
+
+/* ---------- shock simulator: Gaussian conditioning on weekly co-movement ---------- */
+function solve(A,b){const n=A.length,M=A.map((r,i)=>[...r,b[i]]);for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(M[r][c])>Math.abs(M[p][c]))p=r;[M[c],M[p]]=[M[p],M[c]];if(Math.abs(M[c][c])<1e-9)return null;for(let r=0;r<n;r++)if(r!==c){const f=M[r][c]/M[c][c];for(let k=c;k<=n;k++)M[r][k]-=f*M[c][k]}}return M.map((r,i)=>r[n]/r[i])}
+const UNIT={pct:['%',10,.5],bp:['bp',60,5],pts:[' pts',12,.5]};
+function setupShock(){
+  const S=O.shocks;$('oosR2').textContent=pc(S.oos_spx_r2.r2);
+  const vx=O.weather.vix,today=vx<18?'calm':vx<25?'normal':'storm';
+  $('regime').innerHTML=[['calm','Calm weeks (VIX under 18)'],['normal','Normal weeks (VIX 18-25)'],['storm','Stormy weeks (VIX 25+)'],['all','All weeks']].map(([k,l])=>`<option value="${k}"${k===today?' selected':''}>${l} - ${S.regimes[k].n} weeks${k===today?' (today)':''}</option>`).join('');
+  const opts=S.keys.map((k,i)=>`<option value="${i}">${esc(S.labels[i])}</option>`).join('');
+  $('s1').innerHTML=opts;$('s2').innerHTML='<option value="">None</option>'+opts;
+  $('s1').value=String(S.keys.indexOf('oil'));
+  const setR=(sel,rng,def)=>{const i=+$(sel).value;if($(sel).value==='')return;const u=UNIT[S.units[i]];rng.min=-u[1];rng.max=u[1];rng.step=u[2];rng.value=def??u[1]/2};
+  setR('s1',$('v1'),10);setR('s2',$('v2'));
+  $('s1').onchange=()=>{setR('s1',$('v1'));runShock()};$('s2').onchange=()=>{if($('s2').value!=='')setR('s2',$('v2'));runShock()};
+  ['regime','v1','v2'].forEach(id=>$(id).addEventListener('input',runShock));
+  const P=[['Oil +10%',{oil:10}],['10y +25bp',{y10:25}],['Dollar +2%',{usd:2}],['VIX +5',{vix:5}],['S&P -3%',{spx:-3}],['Oil +10%, dollar +2%',{oil:10,usd:2}]];
+  $('presets').innerHTML=P.map(([l],i)=>`<button class="chip" data-i="${i}" type="button">${esc(l)}</button>`).join('');
+  $('presets').querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const p=P[+b.dataset.i][1],ks=Object.keys(p);$('s1').value=String(S.keys.indexOf(ks[0]));setR('s1',$('v1'),p[ks[0]]);if(ks[1]){$('s2').value=String(S.keys.indexOf(ks[1]));setR('s2',$('v2'),p[ks[1]])}else $('s2').value='';runShock()});
+  runShock();
+}
+function runShock(){
+  const S=O.shocks,R=S.regimes[$('regime').value],m=R.mean,C=R.cov;
+  const sh=[[+$('s1').value,+$('v1').value]];if($('s2').value!==''&&+$('s2').value!==+$('s1').value)sh.push([+$('s2').value,+$('v2').value]);
+  const u=i=>UNIT[S.units[i]][0],fv=(i,v)=>`${v>0?'+':''}${Math.abs(v)<10&&S.units[i]==='pct'?v.toFixed(1):Math.round(v)}${u(i)}`;
+  $('v1l').textContent=fv(sh[0][0],sh[0][1]);$('v2l').textContent=$('s2').value===''?'-':fv(+$('s2').value,+$('v2').value);
+  const Si=sh.map(s=>s[0]),A=Si.map(a=>Si.map(b=>C[a][b]));
+  const res=S.keys.map((_,j)=>{if(Si.includes(j)){const v=sh.find(s=>s[0]===j)[1];return{j,mu:v,sd:0,hit:true}}
+    const w=solve(A,sh.map(([i,v])=>v-m[i]));if(!w)return null;
+    const mu=m[j]+Si.reduce((t,i,k)=>t+C[j][i]*w[k],0);
+    const z=solve(A,Si.map(i=>C[i][j]));const vr=C[j][j]-Si.reduce((t,i,k)=>t+C[j][i]*z[k],0);
+    return{j,mu,sd:Math.sqrt(Math.max(vr,0))}});
+  if(res.some(r=>!r)){$('resp').innerHTML='<p class="small">Those two shocks move together exactly (inflation expectations are the 10-year minus the real yield). Pick a different pair.</p>';return}
+  const scale=j=>{const sd=Math.sqrt(C[j][j]);return 3.2*sd||1};
+  $('resp').innerHTML=res.map(r=>{const k=scale(r.j),cl=v=>Math.max(0,Math.min(100,50+v/k*50));const lo=r.mu-1.28*r.sd,hi=r.mu+1.28*r.sd;
+    const st=!r.hit&&sh.length===1?S.stability.find(x=>x.shock===S.keys[sh[0][0]]&&x.resp===S.keys[r.j]):null;
+    return `<div class="rp${r.hit?' hit':''}"><span>${esc(S.labels[r.j])}${st?` <span class="stab">${esc(st.stable)}</span>`:''}</span><span class="t"><span class="ax"></span>${r.hit?'':`<span class="bd" style="left:${cl(lo)}%;width:${Math.max(1,cl(hi)-cl(lo))}%"></span>`}<span class="pt" style="left:calc(${cl(r.mu)}% - 2px)"></span></span><span class="num">${fv(r.j,r.mu)}</span></div>`}).join('');
+  $('shockNote').textContent=`Mood: ${$('regime').selectedOptions[0].text}. Each bar's scale is that market's own typical weekly move. "Stable" means the link had the same sign and similar size in 2010-18 and 2019-26; "flipped" means it reversed, so treat it with care. Weekly data ${S.since} to ${S.to}.`;
+}
+
+/* ---------- ask ---------- */
+let sampleFn=null,busy=false,hist=[];
+function context(){
+  const w=O.weather,bt=O.backtest,S=O.shocks;const R=S.regimes[O.weather.vix<18?'calm':O.weather.vix<25?'normal':'storm'];
+  const betas=S.keys.map((k,i)=>`${S.labels[i]}: weekly sd ${Math.sqrt(R.cov[i][i]).toFixed(2)}`).join('; ');
+  return `You are the God's Eye View oracle on Rk's Eye View market desk page. Analysis only, never investment advice or trade suggestions. Answer in plain, short sentences (under 160 words unless asked), using ONLY the data below; say plainly when the data cannot answer. Never claim a direction edge: the backtest found none.
+As of ${O.as_of}. S&P ${w.spx}, VIX ${w.vix}. Next 20 sessions: P(VIX closes 30+) ${pc(w.vix30)} (base ${pc(w.base.vix30)}); P(5% drop at some close) ${pc(w.dd5)} (base ${pc(w.base.dd5)}); P(higher) base rate ${pc(w.up)}; expected realized vol ${w.rv} (long-run typical ${w.base_rv}); 80% range ${w.q10}% to +${w.q90}%. Cone: P(paths end 5%+ lower) ${pc(O.fan.p_down5)}.
+Readings (value, percentile since 2008): ${O.state.map(s=>`${s.label} ${s.value} (${s.pct}th)`).join('; ')}.
+Look-alike days and next-20-day S&P move: ${O.analogs.map(a=>`${a.d} ${a.ret20}% (5% drop ${a.dd5?'yes':'no'})`).join('; ')}.
+Backtest 2019-26 (walk-forward, models chosen on 2011-18): ${bt?Object.entries(bt.targets).map(([k,t])=>`${t.label}: pick ${NICE[t.pick]}, skill vs base ${pc(t.skill_vs_base_test)}`).join('; '):'n/a'}. 80% band coverage: ${bt?JSON.stringify(bt.cover80_test):''}.
+Shock table (today's mood): ${betas}. Out-of-sample R2 of S&P weekly move from rates, dollar, oil, USD/CAD: ${S.oos_spx_r2.r2}.
+Money map story this week: ${(G?.snapshots?.at(-1)?.story||[]).join(' ')}`;
+}
+const ASKS=['What does the market weather look like this week?','What happened after days like today?','How much can I trust these numbers?','If oil jumps 10%, what usually happens to stocks and the Canadian dollar?'];
+function addMsg(cls,text){const d=document.createElement('div');d.className=cls;d.textContent=text;$('log').appendChild(d);$('log').scrollTop=1e6;return d}
+async function ask(q){
+  q=(q||$('askQ').value).trim();if(!q||busy||!sampleFn)return;busy=true;$('askB').disabled=true;$('askQ').value='';
+  addMsg('q',q);const out=addMsg('a','Thinking...');hist.push({role:'user',content:q});
+  const msgs=[{role:'user',content:context()},{role:'assistant',content:'Understood. I will answer from these numbers only.'},...hist.slice(-8)];
+  try{const r=await sampleFn(msgs,{cache:false,onText:({text})=>{out.textContent=text||'Thinking...'}});out.textContent=r.text;hist.push({role:'assistant',content:r.text})}
+  catch(e){out.textContent=e?.code==='rate_limited'?'Too many questions for now; try again in a minute.':'Asking is not available right now.';hist.pop()}
+  busy=false;$('askB').disabled=!sampleFn;
+}
+$('askF').addEventListener('submit',e=>{e.preventDefault();ask()});
+$('asks').innerHTML=ASKS.map((q,i)=>`<button class="chip" type="button" data-i="${i}">${esc(q)}</button>`).join('');
+$('asks').querySelectorAll('.chip').forEach(b=>b.onclick=()=>ask(ASKS[+b.dataset.i]));
+
+/* ---------- boot ---------- */
+function render(){
+  const w=O.weather;$('finding').textContent=finding(w);
+  $('asof').textContent=`Readings to the ${O.as_of} close (official data runs a day or two behind). Built ${O.built_utc.replace('T',' ').replace('Z',' UTC')}.`;
+  figs(w,O.fan);
+  $('fanTabs').innerHTML=Object.entries(FAN).filter(([k])=>O.fan.bands[k]).map(([k,v])=>`<button class="tab" type="button" data-k="${k}" aria-pressed="${k===fanKey}">${esc(v.l)}</button>`).join('');
+  $('fanTabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>{fanKey=b.dataset.k;$('fanTabs').querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===b));drawFan()});
+  drawFan();verdict();drawRv();stateRows();setupShock();
+  $('fresh').textContent=`Backtest: ${O.backtest?.n_tests||'-'} weekly tests, ${O.backtest?.from||''} to ${O.backtest?.to||''}. Money map as of ${G?.as_of||'-'}.`;
+}
+async function boot(){
+  try{[O,G]=await Promise.all([getJSON('oracle.json'),getJSON('godseye.json').catch(()=>null)])}catch(e){$('finding').textContent='The data file did not load. Refresh the page.';return}
+  if(G){const s=G.snapshots[G.snapshots.length-1];$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}
+  render();drawMap();
+  const ro=new ResizeObserver(()=>{drawFan();drawRv();drawMap()});ro.observe($('fanFig'));ro.observe($('mapSvg'));ro.observe($('rvChart'));
+  // newer readings from the page db (written by the close run from the nightly build)
+  try{const db=await timeout(window.claude?.use?.('db'),9000);if(db){const doc=await timeout(db.doc('godseye/latest').get(),8000);
+    if(doc&&doc.exists){const L=JSON.parse(doc.data().json||'{}');let changed=false;
+      if(L.oracle&&L.oracle.as_of>O.as_of){Object.assign(O,L.oracle);changed=true}
+      if(G&&Array.isArray(L.snapshots)){const have=new Set(G.snapshots.map(s=>s.date));L.snapshots.forEach(s=>{if(!have.has(s.date)){G.snapshots.push(s);changed=true}});G.snapshots.sort((a,b)=>a.date<b.date?-1:1);if(L.as_of&&L.as_of>G.as_of)G.as_of=L.as_of}
+      if(changed){render();drawMap();const s=G?.snapshots?.at(-1);if(s)$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}}}}catch(e){}
+  Promise.resolve(window.claude?.use?.('sample')).then(s=>{sampleFn=s||null;$('askB').disabled=!sampleFn;$('askNote').textContent=sampleFn?'':'Asking works when the page is open on claude.ai, signed in.'}).catch(()=>{$('askNote').textContent='Asking is not available in this view.'});
+}
+boot();
+}
+</script>
+</body>
+</html>

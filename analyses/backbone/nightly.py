@@ -22,7 +22,8 @@ from analyses.backbone import pull  # noqa: E402
 from analyses.backbone.history import manifest  # noqa: E402
 from analyses.lab import lab, analysts, multiasset, playbook, research, ranges  # noqa: E402
 from analyses.deskroom import packets  # noqa: E402
-from analyses.godseye import godseye  # noqa: E402
+from analyses.godseye import godseye, oracle  # noqa: E402
+from analyses.backbone import mirror  # noqa: E402
 
 HUB = ROOT / "analyses" / "output" / "hub" / "hub_data.json"
 
@@ -63,6 +64,16 @@ def main(argv=None):
         if not ok:
             print("no data pulled; stopping")
             return 1
+        try:   # Cboe VIX9D/VIX/VIX3M/SPX files (stalled since 26 Nov: nothing refreshed them)
+            from analyses.trackers import vixterm
+            vixterm.pull()
+            print("cboe history refreshed")
+        except Exception as e:
+            print("cboe pull skipped:", e)
+        try:   # tracker mirror for the close run (its shell is refused by the primary hosts since 2 Dec)
+            mirror.run()
+        except Exception as e:
+            print("tracker mirror skipped:", e)
     res = {"lab": lab.run(), "multiasset": multiasset.run(), "playbook": playbook.run(), "ranges": ranges.run()}
     res["analysts"] = analysts.run() if a.with_analysts else archived_analysts()
     latest = ROOT / "analyses" / "output" / "research" / "latest.json"
@@ -84,6 +95,19 @@ def main(argv=None):
         print("god's eye view:", gp, gp.stat().st_size, "bytes")
     except Exception as e:  # the map is context only; never fail the nightly run over it
         print("god's eye view skipped:", e)
+    try:   # God's Eye v2 oracle: weather, analogs, fan, shocks; walk-forward backtest re-run on Sundays
+        op = HUB.parent / "oracle.json"
+        prev = json.loads(op.read_text()) if op.exists() else None
+        od = oracle.build(with_backtest=(a.research or datetime.now(timezone.utc).weekday() == 6 or not prev), prev=prev)
+        op.write_text(json.dumps(od, separators=(",", ":")))
+        gl = HUB.parent / "godseye_latest.json"
+        if gl.exists():   # the close run copies this file into the page db, so the page refreshes without a republish
+            g = json.loads(gl.read_text())
+            g["oracle"] = oracle.latest_doc(od)
+            gl.write_text(json.dumps(g, separators=(",", ":")))
+        print("oracle:", op, op.stat().st_size, "bytes")
+    except Exception as e:
+        print("oracle skipped:", e)
     return 0
 
 
