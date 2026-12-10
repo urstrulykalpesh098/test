@@ -432,43 +432,32 @@ def today(rows, chosen=None):
     return now, nb, fc, base, state, analogs
 
 
-def fan(rows, nb, now_i, paths=4000, seed=11):
-    """20-day Monte Carlo: each path stitches next-day joint moves (S&P, VIX, 10y, USD/CAD) drawn
-    from the 20 days after each analog day. S&P moves are rescaled by VIX (move / VIX that day x
-    today's VIX), the filtered-historical-simulation trick that kept the 80% band honest in the test."""
-    idx = {r["d"]: i for i, r in enumerate(rows)}
-    pool = []
-    for _, i, r in nb:
-        for step in range(1, H + 1):
-            j = i + step
-            if j < len(rows) and rows[j]["lr"] is not None and rows[j]["vix"] and rows[j - 1]["vix"] \
-                    and rows[j]["y10"] is not None and rows[j - 1]["y10"] is not None:
-                cad = (math.log(rows[j]["cad"] / rows[j - 1]["cad"]) if rows[j]["cad"] and rows[j - 1]["cad"] else 0.0)
-                pool.append((rows[j]["lr"] / rows[j - 1]["vix"], math.log(rows[j]["vix"] / rows[j - 1]["vix"]),
-                             rows[j]["y10"] - rows[j - 1]["y10"], cad))
-    # The look-alike days' own drift is not a skill (the backtest found analogs worse than the base rate on
-    # direction), so S&P moves are re-centred on the long-run average drift per VIX point.
-    if pool:
-        allm = [rows[j]["lr"] / rows[j - 1]["vix"] for j in range(1, len(rows))
-                if rows[j]["lr"] is not None and rows[j - 1]["vix"]]
-        shift = sum(allm) / len(allm) - sum(p[0] for p in pool) / len(pool)
-        pool = [(a + shift, b, dy, dc) for a, b, dy, dc in pool]
+def fan(rows, nb, now_i, paths=None, seed=11):
+    """20-day cone built the SAME way as the headline range: every 20-session stretch in history,
+    with its S&P moves rescaled by VIX (move / VIX on the start day x today's VIX). Whole stretches
+    are replayed, so history's drift, fat tails and streaks stay in; no look-alike days are used, so
+    nothing tilts the cone up or down. VIX, 10-year and USD/CAD ride along on the same stretches.
+    (nb is kept in the signature for callers; it is not used.)"""
     now = rows[now_i]
-    rnd = random.Random(seed)
     start = (now["px"], now["vix"], now["y10"], next((r["cad"] for r in reversed(rows[:now_i + 1]) if r["cad"]), None))
     tracks = [[[] for _ in range(H)] for _ in range(4)]
-    for _ in range(paths):
-        s, v, y, c = 0.0, 0.0, 0.0, 0.0
-        for t in range(H):
-            a, b, dy, dc = pool[rnd.randrange(len(pool))]
-            s += a * start[1]; v += b; y += dy; c += dc
+    for j in range(1, now_i - H):
+        if not rows[j]["vix"]:
+            continue
+        seg = rows[j + 1:j + H + 1]
+        if any(r["lr"] is None or not r["vix"] or r["y10"] is None for r in seg) or rows[j]["y10"] is None:
+            continue
+        s, scale = 0.0, start[1] / rows[j]["vix"]
+        for t, r in enumerate(seg):
+            s += r["lr"] * scale
             tracks[0][t].append(start[0] * math.exp(s))
-            tracks[1][t].append(start[1] * math.exp(v))
-            tracks[2][t].append(start[2] + y)
-            if start[3]:
-                tracks[3][t].append(start[3] * math.exp(c))
+            tracks[1][t].append(start[1] * r["vix"] / rows[j]["vix"])
+            tracks[2][t].append(start[2] + (r["y10"] - rows[j]["y10"]))
+            if start[3] and r["cad"] and rows[j]["cad"]:
+                tracks[3][t].append(start[3] * r["cad"] / rows[j]["cad"])
     names = ["spx", "vix", "y10", "usdcad"]
-    out = {"start": {n: (round(x, 4) if x else None) for n, x in zip(names, start)}, "pool": len(pool), "paths": paths, "bands": {}}
+    out = {"start": {n: (round(x, 4) if x else None) for n, x in zip(names, start)}, "pool": len(tracks[0][0]),
+           "paths": len(tracks[0][-1]), "method": "every 20-session stretch since 2008, S&P moves scaled by VIX", "bands": {}}
     for n, tr in zip(names, tracks):
         if not tr[0]:
             continue

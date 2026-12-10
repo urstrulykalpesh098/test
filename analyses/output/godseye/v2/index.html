@@ -241,21 +241,26 @@ function finding(w){
   const sw=w.rv/w.vix, spike=w.vix30/w.base.vix30;
   let a=sw>1.05?'Swings are running bigger than VIX prices':sw<.85?'Expect calmer swings than VIX prices':'Swings should roughly match what VIX prices';
   let b=w.vix30>w.base.vix30*1.2?`, and the odds of VIX reaching 30 are above normal (${pc(w.vix30)} vs ${pc(w.base.vix30)})`:w.vix30<w.base.vix30*.8?`; a VIX spike past 30 is less likely than usual (${pc(w.vix30)} vs ${pc(w.base.vix30)})`:`; VIX-spike odds are near normal (${pc(w.vix30)})`;
+  const t=TD();
+  if(t){const ch=(t.spx/w.spx-1)*100;
+    return `Since the model's last reading (${O.as_of}) the S&P has moved ${ch>0?'+':''}${ch.toFixed(1)}% and VIX closed ${fmt(t.vix,1)} on ${t.date}${t.vix>=25?', which is stormy territory (above 25)':t.vix>=20?', above its normal range':''}. The range and market mood below use today's VIX; the drop and VIX-30 odds still come from the ${O.as_of} reading (official data runs a day or two behind) and will be rebuilt tonight. On direction, nothing tested beats history's base rate.`}
   return `${a} (about ${fmt(w.rv,0)} vs ${fmt(w.vix,1)})${b}. On direction, nothing tested beats history's base rate.`;
 }
 
+function TD(){const t=window.TODAY;return t&&t.date>O.as_of&&t.spx&&t.vix?t:null}
+function liveVix(){return TD()?.vix??O.weather.vix}
 function hit(b){return b?` · when it said about ${pc(b.said)}, it happened ${pc(b.happened)} of ${b.n} times`:''}
 function figs(w,f){
-  const lb=O.learn?.labels||{};
+  const lb=O.learn?.labels||{},t=TD(),k=t?t.vix/w.vix:1,q10=+(((1+w.q10/100)**k-1)*100).toFixed(1),q90=+(((1+w.q90/100)**k-1)*100).toFixed(1);
   const items=[
-    ['S&P 500',fmt(w.spx,0),`close ${O.as_of}`],
-    ['VIX',fmt(w.vix,1),'options-priced fear'],
+    ['S&P 500',fmt(t?t.spx:w.spx,0),t?`close ${t.date} (${t.source||'FMP'}); model built on ${O.as_of} at ${fmt(w.spx,0)}`:`close ${O.as_of}`],
+    ['VIX',fmt(t?t.vix:w.vix,1),t?`close ${t.date}; model used ${fmt(w.vix,1)}`:'options-priced fear'],
     ['Expected swings',fmt(w.rv,0),`next 20 days, vs VIX ${fmt(w.vix,1)}${lb.rv_within25!=null?` · lands within 25% of the real swing ${pc(lb.rv_within25)} of the time (VIX alone: ${pc(lb.rv_within25_vix)})`:''}`],
     ['VIX 30+ within 20 days',pc(w.vix30),`normally ${pc(w.base.vix30)}${hit(lb.vix30)}`],
     ['5% drop within 20 days',pc(w.dd5),`normally ${pc(w.base.dd5)}${hit(lb.dd5)}`],
-    ['Likely range, 20 days',`${w.q10>0?'+':''}${w.q10}% to +${w.q90}%`,lb.range!=null?`aimed at 8 in 10; held ${pc(lb.range)} in 2019-26 tests`:'S&P, VIX-scaled'],
+    ['Likely range, 20 days',`${q10>0?'+':''}${q10}% to +${q90}%`,(lb.range!=null?`aimed at 8 in 10; held ${pc(lb.range)} in 2019-26 tests`:'S&P, VIX-scaled')+(t?`; widened for today's VIX`:'')],
   ];
-  $('figs').innerHTML=items.map(([k,v,c])=>`<div class="fg"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="c">${esc(c)}</div></div>`).join('');
+  $('figs').innerHTML=items.map(([k,v,c])=>`<div class="fg"><div class="k">${esc(k)}</div><div class="v"${v.length>9?' style="font-size:.72em"':''}>${esc(v)}</div><div class="c">${esc(c)}</div></div>`).join('');
 }
 
 function drawFan(){
@@ -280,7 +285,10 @@ function drawFan(){
   g+=`<text x="${W-R+6}" y="${y(last[5])+4}" style="fill:var(--ink)">${fmt(last[5],FAN[k].d)}</text><text x="${W-R+6}" y="${y(last[3])+4}" style="fill:var(--sky)">${fmt(last[3],FAN[k].d)}</text><text x="${W-R+6}" y="${y(last[1])+4}" style="fill:var(--ink)">${fmt(last[1],FAN[k].d)}</text>`;
   g+=`<text x="${(x(n0-1)+W-R)/2}" y="${T+12}" text-anchor="middle">next 20 sessions</text>`;
   s.innerHTML=g;
-  $('fanNote').textContent=k==='spx'?`Paths ending 5%+ lower: ${pc(F.p_down5)}. The cone shows how wide things could go, not which way: on direction, history's rate (higher after 20 days ${pc(O.weather.base.up)} of the time) is all anyone has shown.`:(k==='usdcad'?'Canada lens: USD/CAD from the Bank of Canada series in FRED.':'');
+  const t=TD(),tval=t?(k==='spx'?t.spx:k==='vix'?t.vix:null):null;
+  if(tval!=null){let n=0;const d0=new Date(O.as_of+'T12:00:00Z'),d1=new Date(t.date+'T12:00:00Z');for(let d=new Date(d0);d<d1;){d.setUTCDate(d.getUTCDate()+1);if(d.getUTCDay()%6)n++}
+    if(n>=1&&n<=b.length){const X=x(ix(n-1)),Y=y(Math.min(hi,Math.max(lo,tval)));s.innerHTML+=`<circle cx="${X}" cy="${Y}" r="5" fill="var(--pink)" stroke="var(--bg)" stroke-width="2"/><text x="${X+8}" y="${Y+4}" style="fill:var(--pink)">${esc(t.date.slice(5))}: ${fmt(tval,FAN[k].d)}</text>`}}
+  $('fanNote').textContent=k==='spx'?`Built like the headline: every 20-session stretch since 2008, scaled to today's VIX. Ending 5%+ lower: ${pc(F.p_down5)}; ending higher: ${pc(F.p_up)} (history's rate). It shows how wide things could go, not which way.${t?' Pink dot: the latest close, after the cone was built.':''}`:(k==='usdcad'?'Canada lens: USD/CAD from the Bank of Canada series in FRED.':'');
 }
 
 function verdict(){
@@ -383,7 +391,7 @@ function solve(A,b){const n=A.length,M=A.map((r,i)=>[...r,b[i]]);for(let c=0;c<n
 const UNIT={pct:['%',10,.5],bp:['bp',60,5],pts:[' pts',12,.5]};
 function setupShock(){
   const S=O.shocks;$('oosR2').textContent=pc(S.oos_spx_r2.r2);
-  const vx=O.weather.vix,today=vx<18?'calm':vx<25?'normal':'storm';
+  const vx=liveVix(),today=vx<18?'calm':vx<25?'normal':'storm';
   $('regime').innerHTML=[['calm','Calm weeks (VIX under 18)'],['normal','Normal weeks (VIX 18-25)'],['storm','Stormy weeks (VIX 25+)'],['all','All weeks']].map(([k,l])=>`<option value="${k}"${k===today?' selected':''}>${l} - ${S.regimes[k].n} weeks${k===today?' (today)':''}</option>`).join('');
   const opts=S.keys.map((k,i)=>`<option value="${i}">${esc(S.labels[i])}</option>`).join('');
   $('s1').innerHTML=opts;$('s2').innerHTML='<option value="">None</option>'+opts;
@@ -419,7 +427,7 @@ function runShock(){
 /* ---------- ask ---------- */
 let sampleFn=null,busy=false,hist=[];
 function context(){
-  const w=O.weather,bt=O.backtest,S=O.shocks;const R=S.regimes[O.weather.vix<18?'calm':O.weather.vix<25?'normal':'storm'];
+  const w=O.weather,bt=O.backtest,S=O.shocks;const R=S.regimes[liveVix()<18?'calm':liveVix()<25?'normal':'storm'];
   const betas=S.keys.map((k,i)=>`${S.labels[i]}: weekly sd ${Math.sqrt(R.cov[i][i]).toFixed(2)}`).join('; ');
   return `You are the God's Eye View oracle on Rk's Eye View market desk page. Analysis only, never investment advice or trade suggestions. Answer in plain, short sentences (under 160 words unless asked), using ONLY the data below; say plainly when the data cannot answer. Never claim a direction edge: the backtest found none.
 As of ${O.as_of}. S&P ${w.spx}, VIX ${w.vix}. Next 20 sessions: P(VIX closes 30+) ${pc(w.vix30)} (base ${pc(w.base.vix30)}); P(5% drop at some close) ${pc(w.dd5)} (base ${pc(w.base.dd5)}); P(higher) base rate ${pc(w.up)}; expected realized vol ${w.rv} (long-run typical ${w.base_rv}); 80% range ${w.q10}% to +${w.q90}%. Cone: P(paths end 5%+ lower) ${pc(O.fan.p_down5)}.
@@ -462,6 +470,7 @@ async function boot(){
   try{const db=await timeout(window.claude?.use?.('db'),9000);if(db){const doc=await timeout(db.doc('godseye/latest').get(),8000);
     if(doc&&doc.exists){const L=JSON.parse(doc.data().json||'{}');let changed=false;
       if(L.oracle&&L.oracle.as_of>O.as_of){Object.assign(O,L.oracle);changed=true}
+      try{const td=await timeout(db.doc('godseye/today').get(),6000);if(td&&td.exists){window.TODAY=td.data();changed=true}}catch(e){}
       if(L.bench&&(!window.BENCH||L.bench.built_utc>window.BENCH.built_utc)){window.BENCH=L.bench;changed=true}
       if(G&&Array.isArray(L.snapshots)){const by=new Map(G.snapshots.map(s=>[weekKey(s.date),s]));L.snapshots.forEach(s=>{const k=weekKey(s.date),o=by.get(k);if(!o||s.date>o.date){by.set(k,s);changed=true}});G.snapshots=[...by.values()].sort((a,b)=>a.date<b.date?-1:1);if(L.as_of&&L.as_of>G.as_of)G.as_of=L.as_of;if(L.edges)G.edges=L.edges}
       if(changed){render();drawMap();const s=G?.snapshots?.at(-1);if(s)$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}}}}catch(e){}
