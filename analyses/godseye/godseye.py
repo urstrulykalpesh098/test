@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HIST = ROOT / "analyses" / "data" / "history"
 OUT = ROOT / "analyses" / "output"
-VERSION = "godseye v1.0 (2026-11-26)"
+VERSION = "godseye v2.1 (2026-12-10)"
 TEST_START = "2010-01-01"
 WEEKS = 156          # snapshots and z-score window: three years of weeks
 STEP = 4             # change horizon in weeks
@@ -124,7 +124,25 @@ OFF_MAP = [
 
 
 # ---------------------------------------------------------------- data
+# Cboe's history files stalled on 25 Nov 2026 (blocked from the box); FRED carries the same closes.
+SPLICE = {"CBOE_SPX": "SP500", "CBOE_VIX": "VIXCLS", "CBOE_VIX3M": "VXVCLS"}
+
+
 def load(sid):
+    out = _load(sid)
+    if sid in SPLICE:
+        fb = _load(SPLICE[sid])
+        last = max(out) if out else ""
+        out.update({d: v for d, v in fb.items() if d > last})
+    return out
+
+
+def last_on_or_before(sid, g):
+    ds = [d for d in load(sid) if d <= g]
+    return max(ds) if ds else None
+
+
+def _load(sid):
     out = {}
     p = HIST / f"{sid}.csv"
     if not p.exists():
@@ -351,7 +369,7 @@ def fmt_val(n, lv, ch, pc):
 
 
 def build():
-    ends = [max(load(s)) for s in ("CBOE_SPX", "DGS10") if load(s)]
+    ends = [max(load(s)) for s in ("CBOE_SPX", "SP500", "DGS10") if load(s)]
     end = date.fromisoformat(max(ends))
     start = date.fromisoformat(TEST_START) - timedelta(days=7 * (WEEKS + STEP + 2))
     grid = []
@@ -441,6 +459,8 @@ def build():
     # ---- snapshots
     flows, credit, auctions, canada, vixterm = (jload("flows_latest.json"), jload("credit_latest.json"),
                                                  jload("auctions_latest.json"), jload("canada_latest.json"), jload("vixterm_latest.json"))
+    if vixterm and str(vixterm.get("date", "")) < (end - timedelta(days=5)).isoformat():
+        vixterm = None          # stale Cboe snapshot: say nothing rather than show old numbers as today's
     trk = tracker_states(flows, credit, auctions, canada)
     extras = today_extras(credit, canada, vixterm)
     snaps = []
@@ -459,6 +479,10 @@ def build():
             p[nid] = pr[nid][i]
             lo = max(0, i - WEEKS)
             v[nid] = fmt_val(n, lv[nid][i], ch[nid][i], pctile(lv[nid][i], lv[nid][lo:i + 1]))
+            if is_today:
+                ld = last_on_or_before(n["sid"], grid[i])
+                if ld:
+                    v[nid] += f" (as of {date.fromisoformat(ld).strftime('%-d %b')})"
         es = {}
         for e in edges:
             pa, pb = p.get(e["a"]), p.get(e["b"])

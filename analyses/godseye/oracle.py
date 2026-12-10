@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HIST = ROOT / "analyses" / "data" / "history"
 OUTP = ROOT / "analyses" / "output" / "hub" / "oracle.json"
-VERSION = "oracle v2.0 (2026-12-10)"
+VERSION = "oracle v2.1 (2026-12-10)"
 H = 20            # horizon in trading days
 K = 120           # neighbours used for probabilities
 START = "2008-01-02"
@@ -360,14 +360,23 @@ def score(recs):
     out["cover80_val"] = {m: round(sum(1 for r in val if r[m]["q10"] <= r["y"]["ret"] <= r[m]["q90"]) / len(val), 3) for m in MODELS}
     pk = out["chosen"]["dd5"]
     bins = [(0, .08), (.08, .15), (.15, .25), (.25, .4), (.4, 1.01)]
-    rel = []
-    for lo, hi in bins:
-        s = [r for r in test if lo <= r[pk]["dd5"] < hi]
-        if s:
-            rel.append({"bin": f"{round(lo*100)}-{min(100, round(hi*100))}%", "n": len(s),
-                        "said": round(sum(r[pk]["dd5"] for r in s) / len(s), 3),
-                        "happened": round(sum(r["y"]["dd5"] for r in s) / len(s), 3)})
-    out["dd5_reliability_test"] = rel
+
+    def reliability(key):
+        m = out["chosen"][key]
+        rel = []
+        for lo, hi in bins:
+            s = [r for r in test if lo <= r[m][key] < hi]
+            if s:
+                rel.append({"bin": f"{round(lo*100)}-{min(100, round(hi*100))}%", "lo": lo, "hi": hi, "n": len(s),
+                            "said": round(sum(r[m][key] for r in s) / len(s), 3),
+                            "happened": round(sum(r["y"][key] for r in s) / len(s), 3)})
+        return rel
+    out["dd5_reliability_test"] = reliability("dd5")
+    out["vix30_reliability_test"] = reliability("vix30")
+    # realized-vol forecasts: how often the actual came within 25% of the forecast
+    rk = out["chosen"]["rv"]
+    out["rv_within25_test"] = round(sum(1 for r in test if abs(r["y"]["rv"] / r[rk]["rv"] - 1) <= .25) / len(test), 3)
+    out["rv_within25_test_vix"] = round(sum(1 for r in test if abs(r["y"]["rv"] / r["vix"]["rv"] - 1) <= .25) / len(test), 3)
     yrs = {}
     for r in recs:
         yrs.setdefault(r["d"][:4], []).append(r)
@@ -376,7 +385,10 @@ def score(recs):
                        "base": round(sum(_loss(r, "base", "dd5") for r in s) / len(s), 4)} for y, s in sorted(yrs.items())]
     out["series"] = [{"d": r["d"], "p": round(r[pk]["dd5"], 3), "pb": round(r["base"]["dd5"], 3), "y": r["y"]["dd5"],
                       "rv": round(r[out["chosen"]["rv"]]["rv"], 1), "rvy": round(r["y"]["rv"], 1),
-                      "vix": round(r["vixlvl"], 1)} for r in recs]
+                      "vix": round(r["vixlvl"], 1),
+                      "p30": round(r[out["chosen"]["vix30"]]["vix30"], 3), "y30": r["y"]["vix30"], "pb30": round(r["base"]["vix30"], 3),
+                      "q10": round((math.exp(r["vix"]["q10"]) - 1) * 100, 1), "q90": round((math.exp(r["vix"]["q90"]) - 1) * 100, 1),
+                      "ret": round((math.exp(r["y"]["ret"]) - 1) * 100, 1)} for r in recs]
     return out
 
 
@@ -434,6 +446,13 @@ def fan(rows, nb, now_i, paths=4000, seed=11):
                 cad = (math.log(rows[j]["cad"] / rows[j - 1]["cad"]) if rows[j]["cad"] and rows[j - 1]["cad"] else 0.0)
                 pool.append((rows[j]["lr"] / rows[j - 1]["vix"], math.log(rows[j]["vix"] / rows[j - 1]["vix"]),
                              rows[j]["y10"] - rows[j - 1]["y10"], cad))
+    # The look-alike days' own drift is not a skill (the backtest found analogs worse than the base rate on
+    # direction), so S&P moves are re-centred on the long-run average drift per VIX point.
+    if pool:
+        allm = [rows[j]["lr"] / rows[j - 1]["vix"] for j in range(1, len(rows))
+                if rows[j]["lr"] is not None and rows[j - 1]["vix"]]
+        shift = sum(allm) / len(allm) - sum(p[0] for p in pool) / len(pool)
+        pool = [(a + shift, b, dy, dc) for a, b, dy, dc in pool]
     now = rows[now_i]
     rnd = random.Random(seed)
     start = (now["px"], now["vix"], now["y10"], next((r["cad"] for r in reversed(rows[:now_i + 1]) if r["cad"]), None))
@@ -576,7 +595,7 @@ def oos_conditional(train, test, keys):
 
 
 # ------------------------------------------------------------------ build
-def build(with_backtest=True, prev=None):
+def build(with_backtest=True, prev=None, record=True):
     rows = build_panel()
     bt = score(backtest(rows)) if with_backtest else (prev or {}).get("backtest")
     chosen = (bt or {}).get("chosen") or DEFAULT_PICK
@@ -600,12 +619,18 @@ def build(with_backtest=True, prev=None):
         "history": [{"d": r["d"], "spx": round(r["px"], 2), "vix": r["vix"]} for r in rows[-260:]],
         "backtest": bt,
     }
+    if record:
+        try:
+            from analyses.godseye import learn
+            out["learn"] = learn.update(out, rows)
+        except Exception as e:          # the page still works without its scorecard
+            out["learn"] = {"error": str(e)}
     return out
 
 
 def latest_doc(d):
     """Small daily part of the oracle for the page db (godseye/latest, copied by the close run)."""
-    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan")} | \
+    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan", "learn") if k in d} | \
         {"history": d["history"][-120:]}
 
 
