@@ -1,0 +1,31 @@
+{
+ "built_utc": "2026-12-10T21:17Z",
+ "date": "2026-12-10",
+ "jobs": {
+  "flows": {
+   "ok": true,
+   "seconds": 21,
+   "last_line": "  gap: IVV flow needs a second daily snapshot"
+  },
+  "credit": {
+   "ok": true,
+   "seconds": 389,
+   "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
+  },
+  "auctions": {
+   "ok": true,
+   "seconds": 4,
+   "last_line": "  gap: Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
+  },
+  "policy": {
+   "ok": true,
+   "seconds": 5,
+   "last_line": "  gap: Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
+  },
+  "canada": {
+   "ok": true,
+   "seconds": 40,
+   "last_line": "  gap: BoC odds: CORRA futures / OIS pricing not free; '2y minus policy' is a rough lean, not a probability"
+  }
+ }
+}

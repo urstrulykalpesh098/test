@@ -1,0 +1,352 @@
+{
+ "meta_credit": {
+  "updated": "2026-12-10",
+  "version": "credit v1.1 (2026-11-26)",
+  "spreads": {
+   "BAMLH0A0HYM2": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "BAMLH0A1HYBB": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "BAMLH0A3HYC": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "BAMLC0A0CM": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "BAMLC0A4CBBB": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "NFCI": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "STLFSI4": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "DCPF3M": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "DTB3": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "IORB": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   },
+   "EFFR": {
+    "error": "RemoteDisconnected: Remote end closed connection without response"
+   }
+  },
+  "funding": {
+   "sofr": {
+    "as_of": "2026-12-09",
+    "rate": 3.91,
+    "p1": 3.85,
+    "p99": 3.99,
+    "volume_bn": 3255,
+    "p99_minus_p1_bp": 14
+   },
+   "rrp_last_usd": 2645000000,
+   "srf_max_2w_usd": 41668000000
+  },
+  "deals": {
+   "as_of": "2026-12-04",
+   "days_in_baseline": 20,
+   "counts": {
+    "424B2": {
+     "count": 448,
+     "median_20d": 788.0,
+     "ratio": 0.57
+    },
+    "424B5": {
+     "count": 10,
+     "median_20d": 17.0,
+     "ratio": 0.59
+    },
+    "FWP": {
+     "count": 77,
+     "median_20d": 105.5,
+     "ratio": 0.73
+    },
+    "S-3ASR": {
+     "count": 2,
+     "median_20d": 2.5,
+     "ratio": 0.8
+    },
+    "RW": {
+     "count": 4,
+     "median_20d": 1.0,
+     "ratio": 4.0
+    }
+   },
+   "b5_3d_ratio": 0.43,
+   "daily": [
+    [
+     "2026-12-04",
+     {
+      "424B2": 448,
+      "424B5": 10,
+      "FWP": 77,
+      "S-3ASR": 2,
+      "RW": 4
+     }
+    ],
+    [
+     "2026-12-03",
+     {
+      "424B2": 537,
+      "424B5": 4,
+      "FWP": 134,
+      "S-3ASR": 2,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-12-02",
+     {
+      "424B2": 1339,
+      "424B5": 8,
+      "FWP": 194,
+      "S-3ASR": 1,
+      "RW": 5
+     }
+    ],
+    [
+     "2026-12-01",
+     {
+      "424B2": 760,
+      "424B5": 11,
+      "FWP": 168,
+      "S-3ASR": 0,
+      "RW": 3
+     }
+    ],
+    [
+     "2026-11-30",
+     {
+      "424B2": 807,
+      "424B5": 5,
+      "FWP": 143,
+      "S-3ASR": 5,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-27",
+     {
+      "424B2": 1372,
+      "424B5": 2,
+      "FWP": 146,
+      "S-3ASR": 3,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-25",
+     {
+      "424B2": 869,
+      "424B5": 6,
+      "FWP": 93,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-24",
+     {
+      "424B2": 1151,
+      "424B5": 7,
+      "FWP": 98,
+      "S-3ASR": 6,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-23",
+     {
+      "424B2": 806,
+      "424B5": 13,
+      "FWP": 67,
+      "S-3ASR": 2,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-20",
+     {
+      "424B2": 606,
+      "424B5": 28,
+      "FWP": 85,
+      "S-3ASR": 4,
+      "RW": 4
+     }
+    ],
+    [
+     "2026-11-19",
+     {
+      "424B2": 770,
+      "424B5": 34,
+      "FWP": 71,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-18",
+     {
+      "424B2": 601,
+      "424B5": 9,
+      "FWP": 86,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-17",
+     {
+      "424B2": 1034,
+      "424B5": 26,
+      "FWP": 50,
+      "S-3ASR": 0,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-16",
+     {
+      "424B2": 861,
+      "424B5": 23,
+      "FWP": 91,
+      "S-3ASR": 125,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-13",
+     {
+      "424B2": 614,
+      "424B5": 10,
+      "FWP": 69,
+      "S-3ASR": 2,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-12",
+     {
+      "424B2": 885,
+      "424B5": 37,
+      "FWP": 170,
+      "S-3ASR": 8,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-10",
+     {
+      "424B2": 871,
+      "424B5": 25,
+      "FWP": 86,
+      "S-3ASR": 6,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-09",
+     {
+      "424B2": 693,
+      "424B5": 37,
+      "FWP": 113,
+      "S-3ASR": 5,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-06",
+     {
+      "424B2": 763,
+      "424B5": 21,
+      "FWP": 115,
+      "S-3ASR": 21,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-05",
+     {
+      "424B2": 477,
+      "424B5": 25,
+      "FWP": 145,
+      "S-3ASR": 8,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-04",
+     {
+      "424B2": 733,
+      "424B5": 22,
+      "FWP": 150,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ]
+   ],
+   "withdrawals": [
+    "ASIA BROADBAND INC",
+    "C&K Group Ltd",
+    "Corvex, Inc.",
+    "Terra Property Trust, Inc."
+   ],
+   "withdrawals_5d": 16,
+   "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
+  },
+  "divergence": {
+   "error": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  "flags": [
+   "Standing repo facility used: up to $41.7B in 2 weeks",
+   "4 registration withdrawals on 2026-12-04"
+  ],
+  "gaps": [
+   "FRED BAMLH0A0HYM2: RemoteDisconnected: Remote end closed connection without response",
+   "FRED BAMLH0A1HYBB: RemoteDisconnected: Remote end closed connection without response",
+   "FRED BAMLH0A3HYC: RemoteDisconnected: Remote end closed connection without response",
+   "FRED BAMLC0A0CM: RemoteDisconnected: Remote end closed connection without response",
+   "FRED BAMLC0A4CBBB: RemoteDisconnected: Remote end closed connection without response",
+   "FRED NFCI: RemoteDisconnected: Remote end closed connection without response",
+   "FRED STLFSI4: RemoteDisconnected: Remote end closed connection without response",
+   "FRED DCPF3M: RemoteDisconnected: Remote end closed connection without response",
+   "FRED DTB3: RemoteDisconnected: Remote end closed connection without response",
+   "FRED IORB: RemoteDisconnected: Remote end closed connection without response",
+   "FRED EFFR: RemoteDisconnected: Remote end closed connection without response",
+   "divergence: RemoteDisconnected: Remote end closed connection without response",
+   "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
+   "Deals priced wide vs talk: not published free; EDGAR counts show activity only",
+   "FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
+  ],
+  "sources": [
+   "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<series>",
+   "https://markets.newyorkfed.org/api/rates/secured/sofr",
+   "https://markets.newyorkfed.org/api/rp/...",
+   "https://www.sec.gov/Archives/edgar/daily-index/YYYY/QTRQ/form.YYYYMMDD.idx"
+  ]
+ },
+ "day_credit": {
+  "hy_oas": null,
+  "ig_oas": null,
+  "ccc_oas": null,
+  "spread_as_of": null,
+  "nfci": null,
+  "stlfsi": null,
+  "sofr_minus_iorb_bp": null,
+  "rw_count": 4,
+  "b5_ratio": 0.59,
+  "divergence_firing": null,
+  "flags": [
+   "Standing repo facility used: up to $41.7B in 2 weeks",
+   "4 registration withdrawals on 2026-12-04"
+  ]
+ },
+ "mirror_built_utc": "2026-12-10T21:17Z"
+}
