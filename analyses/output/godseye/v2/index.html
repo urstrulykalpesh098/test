@@ -98,6 +98,7 @@ input[type=range]{width:100%;accent-color:var(--pink);min-height:32px}
 .chip{background:transparent;color:var(--sky);border:1px solid var(--line);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px;cursor:pointer}
 details{margin-top:10px}summary{cursor:pointer;color:var(--sky)}
 footer{color:var(--mute);font-size:14px}
+details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;list-style-position:outside}details table{margin-top:8px}
 .figs4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .mapgrid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.shockgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}
 @media(max-width:860px){.top,.two,.vd,.mapgrid,.shockgrid{grid-template-columns:minmax(0,1fr)}}
@@ -108,7 +109,7 @@ footer{color:var(--mute);font-size:14px}
 </head>
 <body>
 <nav class="desk" aria-label="Desk pages"><a href="https://claude.ai/artifact/R7i5cJx8SC6fpW9oQm7ZcM">HQ</a><b>God's Eye</b><a href="https://claude.ai/artifact/NL7yQRq1UYSwBeSemnB6Dm">Desk Room</a><a href="https://claude.ai/artifact/TcxbaSnEiAddmETVgBKL8q">Daily</a><a href="https://claude.ai/artifact/7jU3VUdjX9x22fNqXoYbCL">Ledger</a><a href="https://claude.ai/artifact/M2T7uHbVzqydb38BcrRi8F">Scorecard</a><a href="https://claude.ai/artifact/T4gimQad24JCNFSKsCTbwM">Guide</a></nav>
-<nav class="secnav" aria-label="Sections"><a href="#weather">Weather</a><a href="#sight">What it can see</a><a href="#score">Scorecard</a><a href="#state">Where today sits</a><a href="#analogs">Look-alike days</a><a href="#map">Money map</a><a href="#shock">Shock simulator</a><a href="#ask">Ask</a><a href="#method">Method</a></nav>
+<nav class="secnav" aria-label="Sections"><a href="#weather">Weather</a><a href="#sight">What it can see</a><a href="#score">Scorecard</a><a href="#state">Where today sits</a><a href="#analogs">Look-alike days</a><a href="#map">Money map</a><a href="#bench">Bench</a><a href="#shock">Shock simulator</a><a href="#ask">Ask</a><a href="#method">Method</a></nav>
 
 <section class="band" id="weather"><div class="wrap">
   <div class="top">
@@ -162,11 +163,19 @@ footer{color:var(--mute);font-size:14px}
 <section class="band" id="map"><div class="wrap">
   <h2 id="mapTitle">How money and stress move between markets</h2>
   <p class="sub" id="mapNote"></p>
-  <p class="sub">Nineteen stations, left to right from the source of money to the markets people watch. Pink is pressure building, sky is easing, measured as this month's change against the last three years. Solid lines passed a test on 16 years of data; dashed lines are theory or a formula. Tap a station.</p>
+  <label class="small" style="display:inline-flex;gap:8px;align-items:center;margin:0 0 8px"><input type="checkbox" id="showBench"> Show benched links (faint)</label>
+  <p class="sub">Nineteen stations, left to right from the source of money to the markets people watch. Pink is pressure building, sky is easing, measured as this month's change against the last three years. When links are shown, solid ones were tested on years of data and dashed ones are theory; the map's weekly story below still describes how stations moved together, which is not a forecast. Tap a station.</p>
   <div class="two mapgrid">
     <div class="fig map"><svg id="mapSvg" role="img" aria-label="Money-flow map"></svg></div>
     <div><div class="detail" id="nodeDetail"><b>Tap a station</b><p class="small">The map's own reading of the week:</p><ul id="story" class="small" style="padding-left:18px;margin:0"></ul></div></div>
   </div>
+</div></section>
+
+<section class="band" id="bench"><div class="wrap">
+  <h2>The bench: kept, watched, not deleted</h2>
+  <p class="sub">Parts that are not earning their place sit here instead of being thrown away. Each week they are re-tested on data they never trained on. A map link returns to the map by itself once it warns ahead again; anything that would change a call or a trade only becomes a candidate, and Rk decides.</p>
+  <p id="benchSum"></p>
+  <div id="benchRows"></div>
 </div></section>
 
 <section class="band" id="shock"><div class="wrap">
@@ -318,10 +327,11 @@ function drawMap(){
   const pos={};G.nodes.forEach(n=>{pos[n.id]={x:(nar?14:30)+(W-(nar?28:60))*(n.col+.5)/cols,y:24+(H-48)*(n.row+.5)/rows}});
   const r=nar?9:13;const SH={fed_bs:'Fed BS',fed_rate:'Fed rate',rrp:'RRP',auctions:'Auctions',oil:'Oil',repo:'Repo',infl:'Breakevens',yields:'10y',real:'Real yld',dollar:'Dollar',fincond:'Fin. cond.',credit:'Credit',vol:'VIX curve',positioning:'Futures',margin:'Margin',spx:'S&P',ndx:'Nasdaq',etf:'Lev. ETFs',cad:'USD/CAD'};
   let g='';
-  G.edges.forEach(e=>{const a=pos[e.a],b=pos[e.b];if(!a||!b)return;const st=E[e.id];const tested=e.kind==='tested';
+  const showB=$('showBench')?.checked;
+  G.edges.forEach(e=>{const a=pos[e.a],b=pos[e.b];if(!a||!b)return;const benched=e.bench!==false;if(benched&&!showB)return;const st=E[e.id];const tested=e.kind==='tested';
     const w=tested?({strong:2.6,moderate:1.8,weak:1.1}[e.strength]||.8):1;const col=st==='pass'?'var(--pink)':st==='gap'?'var(--amb)':(e.strength==='contradicts'?'#6b5a8a':'#3a6489');
     const mx=(a.x+b.x)/2,my=(a.y+b.y)/2-(a.x===b.x?0:12);
-    g+=`<path d="M${a.x},${a.y}Q${mx},${my} ${b.x},${b.y}" stroke="${col}" stroke-width="${w}" fill="none" ${tested?'':'stroke-dasharray="4 4"'} opacity=".9"/>`});
+    g+=`<path d="M${a.x},${a.y}Q${mx},${my} ${b.x},${b.y}" stroke="${col}" stroke-width="${w}" fill="none" ${tested?'':'stroke-dasharray="4 4"'} opacity="${benched?.3:.9}"/>`});
   G.nodes.forEach(n=>{const p=pos[n.id],v=P[n.id];const c=v==null?'#4b6f93':v>1?'var(--pink)':v>.4?'#d98aa8':v<-1?'var(--sky)':v<-.4?'#8db6d6':'#6d8aa6';
     g+=`<g class="node" data-id="${esc(n.id)}" tabindex="0" role="button" aria-label="${esc(n.label)}"><circle cx="${p.x}" cy="${p.y}" r="${r+6}" fill="transparent"/><circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${c}" stroke="var(--bg)" stroke-width="2"/><text x="${p.x}" y="${p.y+r+15}" text-anchor="middle" style="fill:var(--ink);font-size:${nar?11:13}px">${esc(nar?(SH[n.id]||n.label):n.label)}</text></g>`});
   s.innerHTML=g;
@@ -336,8 +346,16 @@ function nodeDetail(id){
 }
 
 function warn(r){if(r==null)return 'not tested';const a=Math.abs(r);return a<.1?'no':a<.2?'barely':a<.35?'a little':'yes'}
-function mapNote(){if(!G)return;const T=G.edges.filter(e=>e.kind==='tested'),W=T.filter(e=>Math.abs(e.lead?.r||0)>=.2).length,U=G.edges.length-T.length;
-  $('mapNote').textContent=`Read this map as a description, not a forecast. Of ${T.length} tested links, ${W} ${W===1?'gives':'give'} any useful warning ahead (A's last 4 weeks vs B's next 4); ${U} more are theory only. Tap a station to see each link's numbers.`}
+function mapNote(){if(!G)return;const T=G.edges.filter(e=>e.kind==='tested'),W=G.edges.filter(e=>e.bench===false).length,U=G.edges.length-T.length;
+  $('mapNote').textContent=W?`${W} link${W>1?'s':''} warn ahead in the held-out check and are drawn; the other ${G.edges.length-W} sit on the bench. Station colours still show where pressure is today.`:`No link warns ahead in the held-out check (learned before 2023, shown again on 2023-on data), so all ${G.edges.length} links (${T.length} tested, ${U} theory) sit on the bench and are re-checked every build. Station colours still show where pressure is today; tick the box to see the benched links.`}
+function benchTable(){const B=window.BENCH;if(!B){$('benchSum').textContent='The bench list arrives with the next weekly check.';return}
+  const it=B.items||[],nb=it.filter(i=>i.status==='bench').length,cand=it.filter(i=>i.status.startsWith('candidate'));
+  $('benchSum').textContent=`Checked ${B.built_utc.replace('T',' ').replace('Z',' UTC')}: ${nb} parts on the bench, ${it.filter(i=>i.status==='active').length} active, ${cand.length} candidate${cand.length===1?'':'s'} waiting for Rk. ${(B.changes||[]).length?`Changed this week: ${B.changes.map(c=>`${c.name} (${c.from} to ${c.to})`).join('; ')}.`:'Nothing changed since the last check.'}`;
+  const row=i=>`<tr><td>${esc(i.name)}</td><td>${esc(i.status)}</td><td class="small">${esc((i.test||'').replace(/None/g,'-'))}</td><td class="small">${esc(i.return_if||'')}</td></tr>`;
+  const head='<thead><tr><th>Part</th><th>Status</th><th>Latest check</th><th>What brings it back</th></tr></thead>';
+  const kinds=[...new Set(it.map(i=>i.kind))];
+  $('benchRows').innerHTML=kinds.map(k=>{const g=it.filter(i=>i.kind===k),hot=g.filter(i=>i.status!=='bench').length;
+    return `<details${hot?' open':''}><summary><b>${esc(k[0].toUpperCase()+k.slice(1))}s</b> <span class="small">${g.length} total, ${g.filter(i=>i.status==='bench').length} on the bench${hot?`, ${hot} active or waiting for Rk`:''}</span></summary><div class="scroll"><table>${head}<tbody>${g.map(row).join('')}</tbody></table></div></details>`}).join('');}
 function weekKey(d){const t=new Date(d+'T12:00:00Z'),w=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-w);return t.toISOString().slice(0,10)}
 function scoreboard(){
   const Ln=O.learn;if(!Ln||Ln.error){$('scoreFigs').innerHTML='<p class="small">The scorecard starts with tonight\'s build.</p>';return}
@@ -432,18 +450,19 @@ function render(){
   figs(w,O.fan);
   $('fanTabs').innerHTML=Object.entries(FAN).filter(([k])=>O.fan.bands[k]).map(([k,v])=>`<button class="tab" type="button" data-k="${k}" aria-pressed="${k===fanKey}">${esc(v.l)}</button>`).join('');
   $('fanTabs').querySelectorAll('.tab').forEach(b=>b.onclick=()=>{fanKey=b.dataset.k;$('fanTabs').querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===b));drawFan()});
-  drawFan();verdict();drawRv();scoreboard();stateRows();setupShock();mapNote();
+  drawFan();verdict();drawRv();scoreboard();stateRows();setupShock();mapNote();benchTable();
   $('fresh').textContent=`Backtest: ${O.backtest?.n_tests||'-'} weekly tests, ${O.backtest?.from||''} to ${O.backtest?.to||''}. Money map as of ${G?.as_of||'-'}.`;
 }
 async function boot(){
-  try{[O,G]=await Promise.all([getJSON('oracle.json'),getJSON('godseye.json').catch(()=>null)])}catch(e){$('finding').textContent='The data file did not load. Refresh the page.';return}
+  try{[O,G,window.BENCH]=await Promise.all([getJSON('oracle.json'),getJSON('godseye.json').catch(()=>null),getJSON('bench.json').catch(()=>null)])}catch(e){$('finding').textContent='The data file did not load. Refresh the page.';return}
   if(G){const s=G.snapshots[G.snapshots.length-1];$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}
-  render();drawMap();
+  render();drawMap();$('showBench').addEventListener('change',drawMap);
   const ro=new ResizeObserver(()=>{drawFan();drawRv();drawMap()});ro.observe($('fanFig'));ro.observe($('mapSvg'));ro.observe($('rvChart'));
   // newer readings from the page db (written by the close run from the nightly build)
   try{const db=await timeout(window.claude?.use?.('db'),9000);if(db){const doc=await timeout(db.doc('godseye/latest').get(),8000);
     if(doc&&doc.exists){const L=JSON.parse(doc.data().json||'{}');let changed=false;
       if(L.oracle&&L.oracle.as_of>O.as_of){Object.assign(O,L.oracle);changed=true}
+      if(L.bench&&(!window.BENCH||L.bench.built_utc>window.BENCH.built_utc)){window.BENCH=L.bench;changed=true}
       if(G&&Array.isArray(L.snapshots)){const by=new Map(G.snapshots.map(s=>[weekKey(s.date),s]));L.snapshots.forEach(s=>{const k=weekKey(s.date),o=by.get(k);if(!o||s.date>o.date){by.set(k,s);changed=true}});G.snapshots=[...by.values()].sort((a,b)=>a.date<b.date?-1:1);if(L.as_of&&L.as_of>G.as_of)G.as_of=L.as_of;if(L.edges)G.edges=L.edges}
       if(changed){render();drawMap();const s=G?.snapshots?.at(-1);if(s)$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}}}}catch(e){}
   Promise.resolve(window.claude?.use?.('sample')).then(s=>{sampleFn=s||null;$('askB').disabled=!sampleFn;$('askNote').textContent=sampleFn?'':'Asking works when the page is open on claude.ai, signed in.'}).catch(()=>{$('askNote').textContent='Asking is not available in this view.'});

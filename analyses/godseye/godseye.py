@@ -125,6 +125,9 @@ OFF_MAP = [
 
 # ---------------------------------------------------------------- data
 # Cboe's history files stalled on 25 Nov 2026 (blocked from the box); FRED carries the same closes.
+BENCH_SPLIT = "2023-01-01"   # links learn before this date and must warn again after it
+WARN_R = 0.2                 # |r| of A's last 4 weeks vs B's next 4 weeks needed before the split
+WARN_R_HOLD = 0.15           # and after it, same sign
 SPLICE = {"CBOE_SPX": "SP500", "CBOE_VIX": "VIXCLS", "CBOE_VIX3M": "VXVCLS"}
 
 
@@ -433,6 +436,20 @@ def build():
             lr, ln = corr(lead_a, lead_b)
             e["lead"] = dict(r=None if lr is None else round(lr, 2), n=ln,
                              what="A's last 4 weeks vs B's next 4 weeks")
+            # BENCH (Rk, 10 Dec): a link earns a place on the main map only if it warns ahead in a
+            # held-out check: learned before 2023, then shown again on 2023-on data it never saw.
+            # Benched links are kept, tracked and re-checked every build; nothing is deleted.
+            pts = [i for i in nonover if i + STEP < len(grid)]
+            tr = [i for i in pts if grid[i] < BENCH_SPLIT]
+            ho = [i for i in pts if grid[i] >= BENCH_SPLIT]
+            rt, nt = corr([ch[a][i] for i in tr], [change(nodes[b], lv[b], i + STEP) for i in tr])
+            rh, nh = corr([ch[a][i] for i in ho], [change(nodes[b], lv[b], i + STEP) for i in ho])
+            warns = (rt is not None and rh is not None and abs(rt) >= WARN_R and abs(rh) >= WARN_R_HOLD
+                     and (rt > 0) == (rh > 0))
+            e["lead_check"] = dict(train_r=None if rt is None else round(rt, 2), train_n=nt,
+                                   holdout_r=None if rh is None else round(rh, 2), holdout_n=nh,
+                                   split=BENCH_SPLIT, warns=warns)
+            e["bench"] = not warns
             # gap test (weekly, overlapping, so counts are not independent)
             sp = sign * nodes[a]["orient"] * nodes[b]["orient"]
             gaps = follow = base_n = base_f = 0

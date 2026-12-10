@@ -108,6 +108,17 @@ def main(argv=None):
         print("oracle:", op, op.stat().st_size, "bytes")
     except Exception as e:
         print("oracle skipped:", e)
+    try:   # the bench: weekly re-check of every benched part (Sundays, or --research); nothing is deleted
+        from analyses.backbone import bench
+        bp = HUB.parent / "bench.json"
+        bd = bench.run(bp) if (a.research or datetime.now(timezone.utc).weekday() == 6 or not bp.exists()) else json.loads(bp.read_text())
+        gl = HUB.parent / "godseye_latest.json"
+        if gl.exists():
+            g = json.loads(gl.read_text())
+            g["bench"] = bench.summary(bd)
+            gl.write_text(json.dumps(g, separators=(",", ":")))
+    except Exception as e:
+        print("bench skipped:", e)
     return 0
 
 
