@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -210,5 +210,5 @@
    "USD/CAD 1.4378 at the 96th percentile of 3 years (weak CAD extreme)"
   ]
  },
- "mirror_built_utc": "2026-12-10T21:17Z"
+ "mirror_built_utc": "2026-12-11T12:06Z"
 }
