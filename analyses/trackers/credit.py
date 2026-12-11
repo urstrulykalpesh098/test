@@ -44,11 +44,24 @@ SEC_FORMS = ("424B2", "424B5", "FWP", "S-3ASR", "RW")
 
 
 # ---------------------------------------------------------------- FRED
+FRED_UA = "curl/8.5.0"  # FRED stalls or drops the connection for other agents (11 Dec 2026: every series failed)
+HISTORY = HERE.parent / "data" / "history"  # the nightly backbone's own FRED pull (pull.py), same series ids
+
+
 def fred(sid, start=None):
+    """FRED series as [(date, value)]. If FRED cannot be read, fall back to the nightly backbone's
+    saved copy of the same series (analyses/data/history/<sid>.csv) when one exists."""
     url = FRED_CSV.format(sid) + (f"&cosd={start}" if start else "")
     rows = []
-    for line in get(url).splitlines()[1:]:
+    try:
+        body = get(url, timeout=60, ua=FRED_UA)
+    except Exception:
+        hist = HISTORY / f"{sid}.csv"
+        if not hist.exists(): raise
+        body = hist.read_text()
+    for line in body.splitlines()[1:]:
         d, _, v = line.partition(",")
+        if start and d < start: continue
         try: rows.append((d, float(v)))
         except ValueError: pass  # FRED writes "." for missing days
     if not rows: raise ValueError(f"no data for {sid}")
