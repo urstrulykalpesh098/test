@@ -91,6 +91,61 @@ def old_method(days, S, V, frm):
     return {"all": round(a[0] / a[1], 3), "after_drop": round(d[0] / d[1], 3) if d[1] else None}
 
 
+def twins(sp, vx, n=10, frm="2010-01-01", gap=30):
+    """Past days most like the latest one: same-day S&P move, VIX level and VIX jump.
+    Each twin carries the next 21 sessions of S&P and VIX (cumulative %), for the Deck and Orchard."""
+    days = sorted(set(sp) & set(vx))
+    S = [sp[d] for d in days]
+    V = [vx[d] for d in days]
+    t = len(days) - 1
+    f = lambda i: ((S[i] / S[i - 1] - 1) * 100, math.log(V[i]), (V[i] / V[i - 1] - 1) * 100)
+    now = f(t)
+    scale = (1.0, 0.15, 6.0)          # 1 pt of S&P move ~ 15% VIX level ~ 6 pts of VIX jump
+    cand = []
+    for i in range(1, t - 21):
+        if days[i] < frm:
+            continue
+        x = f(i)
+        d = math.sqrt(sum(((a - b) / sc) ** 2 for a, b, sc in zip(x, now, scale)))
+        cand.append((d, i))
+    cand.sort()
+    out, used = [], []
+    for d, i in cand:
+        if any(abs(i - j) < gap for j in used):
+            continue
+        used.append(i)
+        path = [round((S[i + k] / S[i] - 1) * 100, 2) for k in range(22)]
+        vpath = [round((V[i + k] / V[i] - 1) * 100, 2) for k in range(22)]
+        out.append({"date": days[i], "day": round((S[i] / S[i - 1] - 1) * 100, 2), "vix": round(V[i], 2),
+                    "dvix": round(V[i] - V[i - 1], 2), "d1": path[1], "w1": path[5], "m1": path[21],
+                    "vw1": vpath[5], "vm1": vpath[21], "path": path, "vpath": vpath, "v0": round(V[i], 2), "dist": round(d, 2)})
+        if len(out) >= n:
+            break
+    return {"as_of": days[t], "today": {"day": round(now[0], 2), "vix": round(V[t], 2), "dvix": round(V[t] - V[t - 1], 2)},
+            "fear_lower_1w": sum(m["vw1"] < 0 for m in out), "higher_1m": sum(m["m1"] > 0 for m in out), "n": len(out), "list": out}
+
+
+def storm(sp, vx, frm="1990-01-01", line=30.0, calm=25.0, quiet=20):
+    """VIX's first close above 30 after 20+ sessions below it: how often it was back under 25 within
+    a month (21 sessions), and the S&P a month later vs any month."""
+    days = sorted(set(sp) & set(vx))
+    S = [sp[d] for d in days]
+    V = [vx[d] for d in days]
+    ev = []
+    below = 0
+    for i in range(len(days) - 21):
+        if days[i] < frm:
+            continue
+        if V[i] > line and below >= quiet:
+            ev.append(i)
+        below = below + 1 if V[i] <= line else 0
+    back = sum(any(V[i + k] < calm for k in range(1, 22)) for i in ev)
+    after = [S[i + 21] / S[i] - 1 for i in ev]
+    allm = [S[i + 21] / S[i] - 1 for i in range(len(days) - 21) if days[i] >= frm]
+    return {"n": len(ev), "back_under_25": back, "spx_1m_after": round(sum(after) / len(after) * 100, 1) if after else None,
+            "spx_1m_any": round(sum(allm) / len(allm) * 100, 1), "last": days[ev[-1]] if ev else None, "since": frm[:4]}
+
+
 def build():
     sp, v9, vx = series()
     last_sp = max(sp)
@@ -118,6 +173,7 @@ def build():
         "lo_pct": round((math.exp(-Z80 * s5) - 1) * 100, 1), "hi_pct": round((math.exp(Z80 * s5) - 1) * 100, 1),
         "p2day": round(_p2(sd1), 3), "week_move_pct": drop_wk, "after_drop": drop_wk <= -3.0,
         "record": rec, "old_method": old,
+        "twins": twins(sp, vx), "storm": storm(sp, vx),
         "method": "VIX9D shrunk to its own record (k), 80% range for 5 sessions; odds of at least one 2%+ day in 5.",
     }
 
