@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 HIST = ROOT / "analyses" / "data" / "history"
 OUTP = ROOT / "analyses" / "output" / "hub" / "oracle.json"
-VERSION = "oracle v2.1 (2026-12-10)"
+VERSION = "oracle v2.2 (2026-12-11)"
 H = 20            # horizon in trading days
 K = 120           # neighbours used for probabilities
 START = "2008-01-02"
@@ -65,6 +65,14 @@ def spx():
     return a
 
 
+def vix_series():
+    """VIX closes: FRED VIXCLS (lags 1-2 days) with Cboe's same-day file on top, so the latest
+    row never pairs today's S&P with a stale VIX."""
+    v = load("VIXCLS")
+    v.update(load("CBOE_VIX"))
+    return v
+
+
 def asof(series, dates, lag_days=0, max_stale=10):
     """Value of a series known on each date (optionally only data dated lag_days earlier)."""
     ks = sorted(series)
@@ -98,7 +106,7 @@ def build_panel():
     S = spx()
     dates = [d for d in sorted(S) if d >= "2006-01-01"]
     px = [S[d] for d in dates]
-    vix = asof(load("VIXCLS"), dates)
+    vix = asof(vix_series(), dates)
     vxv = asof(load("VXVCLS"), dates)
     y10 = asof(load("DGS10"), dates)
     usd = asof(load("DTWEXBGS"), dates)
@@ -608,6 +616,11 @@ def build(with_backtest=True, prev=None, record=True):
         "history": [{"d": r["d"], "spx": round(r["px"], 2), "vix": r["vix"]} for r in rows[-260:]],
         "backtest": bt,
     }
+    try:   # next-week card (Rk 11 Dec): VIX9D shrunk to its own record
+        from analyses.godseye import nextweek
+        out["nextweek"] = nextweek.build()
+    except Exception as e:
+        out["nextweek"] = {"error": str(e)}
     if record:
         try:
             from analyses.godseye import learn
@@ -619,7 +632,7 @@ def build(with_backtest=True, prev=None, record=True):
 
 def latest_doc(d):
     """Small daily part of the oracle for the page db (godseye/latest, copied by the close run)."""
-    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan", "learn") if k in d} | \
+    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan", "learn", "nextweek") if k in d} | \
         {"history": d["history"][-120:]}
 
 

@@ -128,6 +128,17 @@ def main(argv=None):
             gl.write_text(json.dumps(g, separators=(",", ":")))
     except Exception as e:
         print("bench skipped:", e)
+    try:   # Sunday challenger (Rk 11 Dec): new ideas vs today's method on held-out years; winners go to Rk
+        from analyses.backbone import challenger
+        cp = HUB.parent / "challenger.json"
+        cd = challenger.run(cp) if (a.research or datetime.now(timezone.utc).weekday() == 6 or not cp.exists()) else json.loads(cp.read_text())
+        gl = HUB.parent / "godseye_latest.json"
+        if gl.exists():
+            g = json.loads(gl.read_text())
+            g["challenger"] = challenger.summary(cd)
+            gl.write_text(json.dumps(g, separators=(",", ":")))
+    except Exception as e:
+        print("challenger skipped:", e)
     return 0
 
 
