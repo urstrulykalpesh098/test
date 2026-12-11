@@ -1,0 +1,32 @@
+{
+ "built_utc": "2026-12-11T12:06Z",
+ "date": "2026-12-11",
+ "jobs": {
+  "flows": {
+   "ok": true,
+   "seconds": 28,
+   "last_line": "  gap: Direxion funds (SPXL, SPXS, TNA, TZA, SOXL, SOXS) are missing: direxion.com refuses automated requests. Single-stock leveraged ETFs are not covered."
+  },
+  "credit": {
+   "ok": true,
+   "seconds": 134,
+   "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run",
+   "rerun_utc": "2026-12-11T17:05Z"
+  },
+  "auctions": {
+   "ok": true,
+   "seconds": 3,
+   "last_line": "  gap: Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
+  },
+  "policy": {
+   "ok": true,
+   "seconds": 4,
+   "last_line": "  gap: Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
+  },
+  "canada": {
+   "ok": true,
+   "seconds": 38,
+   "last_line": "  gap: BoC odds: CORRA futures / OIS pricing not free; '2y minus policy' is a rough lean, not a probability"
+  }
+ }
+}

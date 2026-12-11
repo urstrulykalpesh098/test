@@ -1,0 +1,303 @@
+{
+ "what": "Does any simple daily up/down call make money? A walk-forward paper test with a held-out stretch.",
+ "train": [
+  "2010-01-04",
+  "2022-12-30",
+  3272
+ ],
+ "holdout": [
+  "2023-01-03",
+  "2026-12-07",
+  986
+ ],
+ "signals": {
+  "always": {
+   "states": {
+    "all": {
+     "n_train": 3272,
+     "up_rate_train": 0.5425,
+     "p": 0.5425,
+     "up_rate_holdout": 0.5507,
+     "n_holdout": 986
+    }
+   },
+   "brier_train": 0.2482,
+   "brier_holdout": 0.2475,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": null,
+   "book_train": {
+    "total_return": 2.3749,
+    "per_year": 0.0982,
+    "max_drawdown": -0.3392,
+    "sharpe": 0.62,
+    "share_of_days_long": 1.0,
+    "switches": 1
+   },
+   "book_holdout": {
+    "total_return": 0.8975,
+    "per_year": 0.1779,
+    "max_drawdown": -0.189,
+    "sharpe": 1.16,
+    "share_of_days_long": 1.0,
+    "switches": 1
+   }
+  },
+  "after_down_day": {
+   "states": {
+    "up": {
+     "n_train": 1778,
+     "up_rate_train": 0.5264,
+     "p": 0.5269,
+     "up_rate_holdout": 0.5461,
+     "n_holdout": 542
+    },
+    "down": {
+     "n_train": 1494,
+     "up_rate_train": 0.5616,
+     "p": 0.561,
+     "up_rate_holdout": 0.5563,
+     "n_holdout": 444
+    }
+   },
+   "brier_train": 0.24789,
+   "brier_holdout": 0.24762,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.00104,
+    0.00078
+   ],
+   "book_train": {
+    "total_return": 1.1587,
+    "per_year": 0.0611,
+    "max_drawdown": -0.2228,
+    "sharpe": 0.51,
+    "share_of_days_long": 0.457,
+    "switches": 1683
+   },
+   "book_holdout": {
+    "total_return": 0.4381,
+    "per_year": 0.0973,
+    "max_drawdown": -0.1113,
+    "sharpe": 0.85,
+    "share_of_days_long": 0.45,
+    "switches": 493
+   }
+  },
+  "after_big_drop": {
+   "states": {
+    "other": {
+     "n_train": 3033,
+     "up_rate_train": 0.5397,
+     "p": 0.5398,
+     "up_rate_holdout": 0.5508,
+     "n_holdout": 915
+    },
+    "big drop": {
+     "n_train": 239,
+     "up_rate_train": 0.5774,
+     "p": 0.5714,
+     "up_rate_holdout": 0.5493,
+     "n_holdout": 71
+    }
+   },
+   "brier_train": 0.2481,
+   "brier_holdout": 0.24758,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.0006,
+    0.00041
+   ],
+   "book_train": {
+    "total_return": 0.3237,
+    "per_year": 0.0218,
+    "max_drawdown": -0.1076,
+    "sharpe": 0.36,
+    "share_of_days_long": 0.073,
+    "switches": 436
+   },
+   "book_holdout": {
+    "total_return": 0.074,
+    "per_year": 0.0184,
+    "max_drawdown": -0.079,
+    "sharpe": 0.36,
+    "share_of_days_long": 0.072,
+    "switches": 134
+   }
+  },
+  "vix_curve": {
+   "states": {
+    "normal": {
+     "n_train": 2999,
+     "up_rate_train": 0.5392,
+     "p": 0.5392,
+     "up_rate_holdout": 0.5511,
+     "n_holdout": 929
+    },
+    "inverted": {
+     "n_train": 273,
+     "up_rate_train": 0.5788,
+     "p": 0.5731,
+     "up_rate_holdout": 0.5439,
+     "n_holdout": 57
+    }
+   },
+   "brier_train": 0.24808,
+   "brier_holdout": 0.24761,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.00046,
+    0.00032
+   ],
+   "book_train": {
+    "total_return": 0.2724,
+    "per_year": 0.0187,
+    "max_drawdown": -0.3066,
+    "sharpe": 0.22,
+    "share_of_days_long": 0.083,
+    "switches": 172
+   },
+   "book_holdout": {
+    "total_return": 0.0656,
+    "per_year": 0.0164,
+    "max_drawdown": -0.1512,
+    "sharpe": 0.23,
+    "share_of_days_long": 0.058,
+    "switches": 38
+   }
+  },
+  "trend_200d": {
+   "states": {
+    "above": {
+     "n_train": 2621,
+     "up_rate_train": 0.5444,
+     "p": 0.5444,
+     "up_rate_holdout": 0.5469,
+     "n_holdout": 896
+    },
+    "below": {
+     "n_train": 651,
+     "up_rate_train": 0.5346,
+     "p": 0.5351,
+     "up_rate_holdout": 0.5889,
+     "n_holdout": 90
+    }
+   },
+   "brier_train": 0.24818,
+   "brier_holdout": 0.24755,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.00017,
+    9e-05
+   ],
+   "book_train": {
+    "total_return": 0.9032,
+    "per_year": 0.0508,
+    "max_drawdown": -0.1927,
+    "sharpe": 0.48,
+    "share_of_days_long": 0.801,
+    "switches": 84
+   },
+   "book_holdout": {
+    "total_return": 0.5648,
+    "per_year": 0.1212,
+    "max_drawdown": -0.1017,
+    "sharpe": 1.01,
+    "share_of_days_long": 0.909,
+    "switches": 20
+   }
+  },
+  "vix_25": {
+   "states": {
+    "low": {
+     "n_train": 2758,
+     "up_rate_train": 0.545,
+     "p": 0.5449,
+     "up_rate_holdout": 0.5496,
+     "n_holdout": 937
+    },
+    "high": {
+     "n_train": 514,
+     "up_rate_train": 0.5292,
+     "p": 0.5304,
+     "up_rate_holdout": 0.5714,
+     "n_holdout": 49
+    }
+   },
+   "brier_train": 0.24816,
+   "brier_holdout": 0.24751,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.0002,
+    0.00014
+   ],
+   "book_train": {
+    "total_return": 1.3408,
+    "per_year": 0.0677,
+    "max_drawdown": -0.2261,
+    "sharpe": 0.61,
+    "share_of_days_long": 0.843,
+    "switches": 115
+   },
+   "book_holdout": {
+    "total_return": 0.56,
+    "per_year": 0.1204,
+    "max_drawdown": -0.1196,
+    "sharpe": 0.95,
+    "share_of_days_long": 0.95,
+    "switches": 37
+   }
+  },
+  "five_day_slide": {
+   "states": {
+    "other": {
+     "n_train": 2848,
+     "up_rate_train": 0.539,
+     "p": 0.539,
+     "up_rate_holdout": 0.5476,
+     "n_holdout": 882
+    },
+    "slid 2%+": {
+     "n_train": 424,
+     "up_rate_train": 0.566,
+     "p": 0.5636,
+     "up_rate_holdout": 0.5769,
+     "n_holdout": 104
+    }
+   },
+   "brier_train": 0.24811,
+   "brier_holdout": 0.24743,
+   "hit_holdout": 0.5507,
+   "holdout_gap_vs_base_ci": [
+    -0.00027,
+    0.00048
+   ],
+   "book_train": {
+    "total_return": 0.6495,
+    "per_year": 0.0393,
+    "max_drawdown": -0.2237,
+    "sharpe": 0.4,
+    "share_of_days_long": 0.13,
+    "switches": 308
+   },
+   "book_holdout": {
+    "total_return": 0.3398,
+    "per_year": 0.0776,
+    "max_drawdown": -0.0837,
+    "sharpe": 0.88,
+    "share_of_days_long": 0.105,
+    "switches": 88
+   }
+  }
+ },
+ "chosen_on_train": "after_down_day",
+ "base_rate_train": 0.5425,
+ "buy_and_hold_holdout": {
+  "total_return": 0.8975,
+  "per_year": 0.1779,
+  "max_drawdown": -0.189,
+  "sharpe": 1.16,
+  "share_of_days_long": 1.0,
+  "switches": 1
+ },
+ "verdict": "Chosen on 2010-22: after_down_day. Holdout Brier 0.24762 vs 0.2475 for 'always 54% up' (not better; 95% interval of the gap [-0.00104, 0.00078], above 0 = better). Paper book 9.7%/yr vs buy-and-hold 17.8%/yr; max drawdown -11.1% vs -18.9%."
+}

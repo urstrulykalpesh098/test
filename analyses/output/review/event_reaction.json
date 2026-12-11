@@ -1,0 +1,536 @@
+{
+ "what": "After a market shock, does the S&P lean one way over the next days? Tested on 1990-2022, held out 2023-26.",
+ "train": [
+  "1990-01-02",
+  "2022-12-30"
+ ],
+ "holdout": [
+  "2023-01-03",
+  "2026-12-08"
+ ],
+ "events": {
+  "spx_down_2": {
+   "n_train": 203,
+   "n_holdout": 13,
+   "holdout_dates": [
+    "2024-07-24",
+    "2024-08-05",
+    "2024-09-03",
+    "2024-12-18",
+    "2025-03-10",
+    "2025-04-03",
+    "2025-04-16",
+    "2025-10-10",
+    "2026-01-20",
+    "2026-06-05",
+    "2026-11-05",
+    "2026-11-19"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 203,
+      "mean_pct": 0.056,
+      "t": 0.44,
+      "up_share": 0.567
+     },
+     "holdout_excess": {
+      "n": 13,
+      "mean_pct": -0.614,
+      "t": -1.04,
+      "up_share": 0.462
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1535,
+      "sharpe": 0.95,
+      "max_drawdown": -0.2463
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 203,
+      "mean_pct": 0.193,
+      "t": 0.73,
+      "up_share": 0.537
+     },
+     "holdout_excess": {
+      "n": 13,
+      "mean_pct": 1.107,
+      "t": 2.21,
+      "up_share": 0.769
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.2264,
+      "sharpe": 1.1,
+      "max_drawdown": -0.2469
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 203,
+      "mean_pct": 0.598,
+      "t": 1.22,
+      "up_share": 0.606
+     },
+     "holdout_excess": {
+      "n": 12,
+      "mean_pct": 1.0,
+      "t": 0.68,
+      "up_share": 0.667
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.2295,
+      "sharpe": 0.99,
+      "max_drawdown": -0.2866
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    }
+   }
+  },
+  "spx_down_3": {
+   "n_train": 71,
+   "n_holdout": 3,
+   "holdout_dates": [
+    "2025-04-03",
+    "2026-11-05",
+    "2026-11-20"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 71,
+      "mean_pct": 0.37,
+      "t": 1.4,
+      "up_share": 0.62
+     },
+     "holdout_excess": {
+      "n": 3,
+      "mean_pct": -0.474,
+      "t": -0.15,
+      "up_share": 0.667
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.171,
+      "sharpe": 1.04,
+      "max_drawdown": -0.2406
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 71,
+      "mean_pct": 0.1,
+      "t": 0.17,
+      "up_share": 0.577
+     },
+     "holdout_excess": {
+      "n": 3,
+      "mean_pct": 1.967,
+      "t": 0.79,
+      "up_share": 0.667
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1924,
+      "sharpe": 1.02,
+      "max_drawdown": -0.2544
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 71,
+      "mean_pct": -0.801,
+      "t": -0.68,
+      "up_share": 0.535
+     },
+     "holdout_excess": {
+      "n": 2
+     },
+     "overlay": "step aside",
+     "overlay_holdout": {
+      "per_year": 0.1648,
+      "sharpe": 1.23,
+      "max_drawdown": -0.134
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    }
+   }
+  },
+  "slide_5d_5": {
+   "n_train": 78,
+   "n_holdout": 3,
+   "holdout_dates": [
+    "2024-08-05",
+    "2025-04-03",
+    "2026-11-19"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 78,
+      "mean_pct": 0.425,
+      "t": 1.67,
+      "up_share": 0.615
+     },
+     "holdout_excess": {
+      "n": 3,
+      "mean_pct": -3.032,
+      "t": -1.43,
+      "up_share": 0.333
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1484,
+      "sharpe": 0.93,
+      "max_drawdown": -0.2406
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 78,
+      "mean_pct": 0.678,
+      "t": 1.3,
+      "up_share": 0.577
+     },
+     "holdout_excess": {
+      "n": 3,
+      "mean_pct": 0.432,
+      "t": 0.27,
+      "up_share": 0.667
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.178,
+      "sharpe": 0.94,
+      "max_drawdown": -0.2544
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 78,
+      "mean_pct": 0.48,
+      "t": 0.55,
+      "up_share": 0.577
+     },
+     "holdout_excess": {
+      "n": 2
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.2084,
+      "sharpe": 1.03,
+      "max_drawdown": -0.2544
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    }
+   }
+  },
+  "vix_jump_20": {
+   "n_train": 96,
+   "n_holdout": 14,
+   "holdout_dates": [
+    "2024-09-03",
+    "2024-12-18",
+    "2025-01-27",
+    "2025-04-03",
+    "2025-08-01",
+    "2025-10-10",
+    "2026-01-20",
+    "2026-03-06",
+    "2026-06-05",
+    "2026-10-16",
+    "2026-11-05",
+    "2026-11-20"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 96,
+      "mean_pct": 0.335,
+      "t": 2.11,
+      "up_share": 0.635
+     },
+     "holdout_excess": {
+      "n": 14,
+      "mean_pct": 0.048,
+      "t": 0.07,
+      "up_share": 0.643
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1789,
+      "sharpe": 1.06,
+      "max_drawdown": -0.2406
+     },
+     "train_t_2plus": true,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 96,
+      "mean_pct": -0.012,
+      "t": -0.03,
+      "up_share": 0.583
+     },
+     "holdout_excess": {
+      "n": 14,
+      "mean_pct": 0.798,
+      "t": 1.33,
+      "up_share": 0.571
+     },
+     "overlay": "step aside",
+     "overlay_holdout": {
+      "per_year": 0.1302,
+      "sharpe": 1.0,
+      "max_drawdown": -0.1543
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 96,
+      "mean_pct": -0.625,
+      "t": -0.88,
+      "up_share": 0.542
+     },
+     "holdout_excess": {
+      "n": 13,
+      "mean_pct": 0.608,
+      "t": 0.89,
+      "up_share": 0.615
+     },
+     "overlay": "step aside",
+     "overlay_holdout": {
+      "per_year": 0.129,
+      "sharpe": 1.14,
+      "max_drawdown": -0.1438
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    }
+   }
+  },
+  "vix_cross_30": {
+   "n_train": 32,
+   "n_holdout": 4,
+   "holdout_dates": [
+    "2024-08-05",
+    "2025-04-03",
+    "2026-03-27",
+    "2026-11-20"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 32,
+      "mean_pct": 0.428,
+      "t": 1.35,
+      "up_share": 0.594
+     },
+     "holdout_excess": {
+      "n": 4,
+      "mean_pct": -0.291,
+      "t": -0.13,
+      "up_share": 0.5
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1719,
+      "sharpe": 1.04,
+      "max_drawdown": -0.2406
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 32,
+      "mean_pct": 1.284,
+      "t": 2.02,
+      "up_share": 0.656
+     },
+     "holdout_excess": {
+      "n": 4,
+      "mean_pct": 2.282,
+      "t": 1.27,
+      "up_share": 0.75
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.203,
+      "sharpe": 1.06,
+      "max_drawdown": -0.2544
+     },
+     "train_t_2plus": true,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 32,
+      "mean_pct": 0.157,
+      "t": 0.14,
+      "up_share": 0.625
+     },
+     "holdout_excess": {
+      "n": 3,
+      "mean_pct": 6.571,
+      "t": 3.2,
+      "up_share": 1.0
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.2575,
+      "sharpe": 1.22,
+      "max_drawdown": -0.2544
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": true
+    }
+   }
+  },
+  "spx_1y_high": {
+   "n_train": 303,
+   "n_holdout": 52,
+   "holdout_dates": [
+    "2025-12-11",
+    "2025-12-23",
+    "2026-01-06",
+    "2026-01-27",
+    "2026-04-15",
+    "2026-04-24",
+    "2026-05-05",
+    "2026-05-13",
+    "2026-05-26",
+    "2026-08-04",
+    "2026-08-13",
+    "2026-10-06"
+   ],
+   "by_horizon": {
+    "1": {
+     "train_excess": {
+      "n": 303,
+      "mean_pct": 0.016,
+      "t": 0.55,
+      "up_share": 0.508
+     },
+     "holdout_excess": {
+      "n": 52,
+      "mean_pct": -0.044,
+      "t": -0.56,
+      "up_share": 0.404
+     },
+     "overlay": "hold double",
+     "overlay_holdout": {
+      "per_year": 0.1793,
+      "sharpe": 1.14,
+      "max_drawdown": -0.189
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": false,
+     "beats_holding_holdout": false
+    },
+    "5": {
+     "train_excess": {
+      "n": 303,
+      "mean_pct": -0.063,
+      "t": -0.79,
+      "up_share": 0.498
+     },
+     "holdout_excess": {
+      "n": 52,
+      "mean_pct": -0.124,
+      "t": -0.77,
+      "up_share": 0.442
+     },
+     "overlay": "step aside",
+     "overlay_holdout": {
+      "per_year": 0.1453,
+      "sharpe": 1.02,
+      "max_drawdown": -0.1634
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    },
+    "20": {
+     "train_excess": {
+      "n": 303,
+      "mean_pct": -0.399,
+      "t": -1.96,
+      "up_share": 0.535
+     },
+     "holdout_excess": {
+      "n": 52,
+      "mean_pct": -0.462,
+      "t": -1.16,
+      "up_share": 0.519
+     },
+     "overlay": "step aside",
+     "overlay_holdout": {
+      "per_year": 0.1282,
+      "sharpe": 1.06,
+      "max_drawdown": -0.1374
+     },
+     "train_t_2plus": false,
+     "holdout_same_sign": true,
+     "beats_holding_holdout": false
+    }
+   }
+  }
+ },
+ "buy_and_hold_holdout": {
+  "per_year": 0.1765,
+  "sharpe": 1.15,
+  "max_drawdown": -0.189
+ },
+ "unconditional": {
+  "1": {
+   "train": 0.028,
+   "holdout": 0.065
+  },
+  "5": {
+   "train": 0.143,
+   "holdout": 0.326
+  },
+  "20": {
+   "train": 0.59,
+   "holdout": 1.275
+  }
+ },
+ "passed": [],
+ "verdict": "No event rule was strong in 1990-2022, kept its sign in 2023-26 and beat plain holding there."
+}

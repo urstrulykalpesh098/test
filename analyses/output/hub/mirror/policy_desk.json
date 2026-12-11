@@ -1,0 +1,1715 @@
+{
+ "meta_policy": {
+  "updated": "2026-12-11",
+  "version": "policy v1.0 (2026-11-26)",
+  "texas": {
+   "session": "90R",
+   "days_done": [
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04"
+   ],
+   "filed_by_day": {
+    "2026-11-09": 1262,
+    "2026-11-10": 116,
+    "2026-11-11": 0,
+    "2026-11-12": 79,
+    "2026-11-13": 63,
+    "2026-11-16": 38,
+    "2026-11-17": 41,
+    "2026-11-18": 49,
+    "2026-11-19": 38,
+    "2026-11-20": 35,
+    "2026-11-23": 8,
+    "2026-11-24": 8,
+    "2026-11-25": 0,
+    "2026-11-26": 0,
+    "2026-11-27": 0,
+    "2026-11-30": 20,
+    "2026-12-01": 18,
+    "2026-12-02": 45,
+    "2026-12-03": 18,
+    "2026-12-04": 17
+   },
+   "filed_total": 1855,
+   "tagged_total": 273,
+   "tagged_themes": {
+    "HB1005": [
+     "power_grid"
+    ],
+    "HB1019": [
+     "permitting"
+    ],
+    "HB1036": [
+     "banking_finance"
+    ],
+    "HB1037": [
+     "property_tax"
+    ],
+    "HB1040": [
+     "property_tax"
+    ],
+    "HB1041": [
+     "ai_tech"
+    ],
+    "HB1053": [
+     "insurance"
+    ],
+    "HB106": [
+     "property_tax"
+    ],
+    "HB1064": [
+     "power_grid"
+    ],
+    "HB1065": [
+     "property_tax"
+    ],
+    "HB1072": [
+     "power_grid"
+    ],
+    "HB1073": [
+     "insurance"
+    ],
+    "HB1075": [
+     "property_tax"
+    ],
+    "HB1078": [
+     "insurance"
+    ],
+    "HB108": [
+     "power_grid"
+    ],
+    "HB1082": [
+     "crypto_digital"
+    ],
+    "HB1088": [
+     "property_tax"
+    ],
+    "HB1094": [
+     "esg_boycott"
+    ],
+    "HB1097": [
+     "property_tax"
+    ],
+    "HB1104": [
+     "property_tax"
+    ],
+    "HB1106": [
+     "property_tax"
+    ],
+    "HB1107": [
+     "banking_finance"
+    ],
+    "HB1113": [
+     "property_tax"
+    ],
+    "HB1115": [
+     "insurance"
+    ],
+    "HB1116": [
+     "insurance"
+    ],
+    "HB1117": [
+     "insurance"
+    ],
+    "HB1118": [
+     "insurance"
+    ],
+    "HB112": [
+     "banking_finance"
+    ],
+    "HB1121": [
+     "oil_gas"
+    ],
+    "HB1122": [
+     "banking_finance"
+    ],
+    "HB1125": [
+     "power_grid"
+    ],
+    "HB1130": [
+     "property_tax"
+    ],
+    "HB1132": [
+     "water"
+    ],
+    "HB1137": [
+     "permitting"
+    ],
+    "HB1139": [
+     "data_centers"
+    ],
+    "HB114": [
+     "property_tax"
+    ],
+    "HB1149": [
+     "banking_finance"
+    ],
+    "HB116": [
+     "power_grid"
+    ],
+    "HB1177": [
+     "property_tax"
+    ],
+    "HB1181": [
+     "oil_gas",
+     "water"
+    ],
+    "HB1182": [
+     "insurance"
+    ],
+    "HB1197": [
+     "power_grid"
+    ],
+    "HB1198": [
+     "property_tax"
+    ],
+    "HB1201": [
+     "ai_tech"
+    ],
+    "HB1213": [
+     "banking_finance"
+    ],
+    "HB1225": [
+     "data_centers",
+     "property_tax"
+    ],
+    "HB1234": [
+     "insurance"
+    ],
+    "HB125": [
+     "banking_finance"
+    ],
+    "HB1252": [
+     "data_centers"
+    ],
+    "HB1255": [
+     "data_centers"
+    ],
+    "HB1261": [
+     "permitting"
+    ],
+    "HB1262": [
+     "water"
+    ],
+    "HB1271": [
+     "data_centers"
+    ],
+    "HB1272": [
+     "data_centers"
+    ],
+    "HB1273": [
+     "data_centers",
+     "permitting"
+    ],
+    "HB1276": [
+     "crypto_digital"
+    ],
+    "HB1283": [
+     "permitting"
+    ],
+    "HB1285": [
+     "water"
+    ],
+    "HB129": [
+     "water"
+    ],
+    "HB1312": [
+     "property_tax"
+    ],
+    "HB1318": [
+     "property_tax"
+    ],
+    "HB1321": [
+     "insurance"
+    ],
+    "HB1322": [
+     "property_tax"
+    ],
+    "HB1328": [
+     "water"
+    ],
+    "HB1336": [
+     "banking_finance"
+    ],
+    "HB134": [
+     "water"
+    ],
+    "HB1344": [
+     "property_tax"
+    ],
+    "HB1348": [
+     "water"
+    ],
+    "HB1351": [
+     "banking_finance"
+    ],
+    "HB1352": [
+     "banking_finance"
+    ],
+    "HB1355": [
+     "insurance"
+    ],
+    "HB1358": [
+     "banking_finance"
+    ],
+    "HB1368": [
+     "insurance"
+    ],
+    "HB137": [
+     "banking_finance"
+    ],
+    "HB1372": [
+     "water"
+    ],
+    "HB1374": [
+     "insurance"
+    ],
+    "HB1384": [
+     "insurance"
+    ],
+    "HB139": [
+     "power_grid"
+    ],
+    "HB142": [
+     "property_tax"
+    ],
+    "HB144": [
+     "property_tax"
+    ],
+    "HB155": [
+     "banking_finance"
+    ],
+    "HB167": [
+     "data_centers"
+    ],
+    "HB184": [
+     "power_grid"
+    ],
+    "HB194": [
+     "water"
+    ],
+    "HB207": [
+     "property_tax"
+    ],
+    "HB212": [
+     "ai_tech"
+    ],
+    "HB220": [
+     "oil_gas"
+    ],
+    "HB226": [
+     "insurance"
+    ],
+    "HB234": [
+     "banking_finance"
+    ],
+    "HB240": [
+     "water"
+    ],
+    "HB247": [
+     "banking_finance"
+    ],
+    "HB248": [
+     "ai_tech"
+    ],
+    "HB262": [
+     "oil_gas"
+    ],
+    "HB271": [
+     "crypto_digital"
+    ],
+    "HB273": [
+     "ai_tech"
+    ],
+    "HB285": [
+     "banking_finance"
+    ],
+    "HB322": [
+     "property_tax"
+    ],
+    "HB327": [
+     "permitting"
+    ],
+    "HB332": [
+     "property_tax"
+    ],
+    "HB336": [
+     "oil_gas"
+    ],
+    "HB341": [
+     "banking_finance"
+    ],
+    "HB364": [
+     "water"
+    ],
+    "HB366": [
+     "permitting"
+    ],
+    "HB371": [
+     "property_tax"
+    ],
+    "HB372": [
+     "property_tax"
+    ],
+    "HB374": [
+     "data_centers"
+    ],
+    "HB404": [
+     "banking_finance"
+    ],
+    "HB408": [
+     "data_centers"
+    ],
+    "HB416": [
+     "ai_tech"
+    ],
+    "HB431": [
+     "insurance"
+    ],
+    "HB435": [
+     "water"
+    ],
+    "HB441": [
+     "ai_tech"
+    ],
+    "HB452": [
+     "property_tax"
+    ],
+    "HB457": [
+     "property_tax"
+    ],
+    "HB464": [
+     "banking_finance"
+    ],
+    "HB474": [
+     "ai_tech"
+    ],
+    "HB482": [
+     "ai_tech"
+    ],
+    "HB483": [
+     "banking_finance"
+    ],
+    "HB497": [
+     "insurance"
+    ],
+    "HB502": [
+     "oil_gas"
+    ],
+    "HB510": [
+     "ai_tech"
+    ],
+    "HB512": [
+     "banking_finance"
+    ],
+    "HB522": [
+     "insurance"
+    ],
+    "HB529": [
+     "data_centers",
+     "water"
+    ],
+    "HB542": [
+     "insurance"
+    ],
+    "HB543": [
+     "ai_tech"
+    ],
+    "HB547": [
+     "power_grid",
+     "data_centers"
+    ],
+    "HB548": [
+     "property_tax"
+    ],
+    "HB561": [
+     "ai_tech"
+    ],
+    "HB563": [
+     "property_tax"
+    ],
+    "HB570": [
+     "water"
+    ],
+    "HB572": [
+     "insurance"
+    ],
+    "HB573": [
+     "banking_finance"
+    ],
+    "HB585": [
+     "ai_tech"
+    ],
+    "HB588": [
+     "ai_tech"
+    ],
+    "HB589": [
+     "power_grid",
+     "banking_finance"
+    ],
+    "HB605": [
+     "ai_tech"
+    ],
+    "HB625": [
+     "ai_tech"
+    ],
+    "HB627": [
+     "property_tax"
+    ],
+    "HB641": [
+     "property_tax"
+    ],
+    "HB643": [
+     "insurance"
+    ],
+    "HB680": [
+     "water"
+    ],
+    "HB681": [
+     "data_centers"
+    ],
+    "HB687": [
+     "property_tax"
+    ],
+    "HB689": [
+     "property_tax"
+    ],
+    "HB690": [
+     "banking_finance"
+    ],
+    "HB691": [
+     "oil_gas"
+    ],
+    "HB696": [
+     "data_centers"
+    ],
+    "HB698": [
+     "property_tax"
+    ],
+    "HB706": [
+     "data_centers"
+    ],
+    "HB730": [
+     "power_grid",
+     "data_centers",
+     "permitting"
+    ],
+    "HB731": [
+     "property_tax"
+    ],
+    "HB732": [
+     "data_centers"
+    ],
+    "HB734": [
+     "data_centers"
+    ],
+    "HB739": [
+     "property_tax"
+    ],
+    "HB750": [
+     "data_centers"
+    ],
+    "HB753": [
+     "property_tax"
+    ],
+    "HB770": [
+     "insurance"
+    ],
+    "HB772": [
+     "banking_finance"
+    ],
+    "HB787": [
+     "water",
+     "property_tax"
+    ],
+    "HB793": [
+     "oil_gas",
+     "water"
+    ],
+    "HB815": [
+     "crypto_digital"
+    ],
+    "HB819": [
+     "property_tax"
+    ],
+    "HB821": [
+     "power_grid"
+    ],
+    "HB833": [
+     "insurance",
+     "banking_finance"
+    ],
+    "HB851": [
+     "data_centers"
+    ],
+    "HB854": [
+     "permitting"
+    ],
+    "HB863": [
+     "property_tax"
+    ],
+    "HB867": [
+     "power_grid",
+     "permitting"
+    ],
+    "HB871": [
+     "property_tax"
+    ],
+    "HB872": [
+     "property_tax"
+    ],
+    "HB881": [
+     "property_tax"
+    ],
+    "HB882": [
+     "property_tax"
+    ],
+    "HB884": [
+     "property_tax"
+    ],
+    "HB885": [
+     "property_tax"
+    ],
+    "HB886": [
+     "insurance"
+    ],
+    "HB894": [
+     "property_tax"
+    ],
+    "HB901": [
+     "property_tax"
+    ],
+    "HB914": [
+     "ai_tech"
+    ],
+    "HB917": [
+     "property_tax"
+    ],
+    "HB925": [
+     "property_tax"
+    ],
+    "HB928": [
+     "data_centers"
+    ],
+    "HB929": [
+     "ai_tech"
+    ],
+    "HB938": [
+     "banking_finance"
+    ],
+    "HB941": [
+     "banking_finance"
+    ],
+    "HB950": [
+     "ai_tech"
+    ],
+    "HB961": [
+     "property_tax"
+    ],
+    "HCR18": [
+     "oil_gas"
+    ],
+    "HJR23": [
+     "property_tax"
+    ],
+    "HJR29": [
+     "property_tax"
+    ],
+    "HJR35": [
+     "property_tax"
+    ],
+    "HJR36": [
+     "property_tax"
+    ],
+    "HJR38": [
+     "property_tax"
+    ],
+    "HJR40": [
+     "property_tax"
+    ],
+    "HJR46": [
+     "oil_gas",
+     "property_tax"
+    ],
+    "HJR48": [
+     "oil_gas"
+    ],
+    "HJR50": [
+     "property_tax"
+    ],
+    "HJR51": [
+     "property_tax"
+    ],
+    "HJR56": [
+     "property_tax"
+    ],
+    "HJR58": [
+     "property_tax"
+    ],
+    "HJR59": [
+     "property_tax"
+    ],
+    "HJR60": [
+     "property_tax"
+    ],
+    "HJR61": [
+     "property_tax"
+    ],
+    "HJR63": [
+     "property_tax"
+    ],
+    "HJR71": [
+     "property_tax"
+    ],
+    "HJR72": [
+     "property_tax"
+    ],
+    "HJR74": [
+     "property_tax"
+    ],
+    "HJR75": [
+     "property_tax"
+    ],
+    "HJR79": [
+     "property_tax"
+    ],
+    "HJR81": [
+     "property_tax"
+    ],
+    "HJR82": [
+     "property_tax"
+    ],
+    "HR31": [
+     "permitting"
+    ],
+    "SB107": [
+     "banking_finance"
+    ],
+    "SB108": [
+     "banking_finance"
+    ],
+    "SB112": [
+     "water"
+    ],
+    "SB156": [
+     "ai_tech"
+    ],
+    "SB163": [
+     "water"
+    ],
+    "SB181": [
+     "crypto_digital"
+    ],
+    "SB191": [
+     "power_grid",
+     "permitting"
+    ],
+    "SB192": [
+     "power_grid"
+    ],
+    "SB232": [
+     "insurance"
+    ],
+    "SB236": [
+     "banking_finance"
+    ],
+    "SB240": [
+     "power_grid"
+    ],
+    "SB254": [
+     "banking_finance"
+    ],
+    "SB255": [
+     "ai_tech"
+    ],
+    "SB258": [
+     "insurance"
+    ],
+    "SB262": [
+     "insurance"
+    ],
+    "SB264": [
+     "oil_gas"
+    ],
+    "SB266": [
+     "water"
+    ],
+    "SB285": [
+     "water"
+    ],
+    "SB292": [
+     "water"
+    ],
+    "SB293": [
+     "data_centers"
+    ],
+    "SB296": [
+     "data_centers",
+     "permitting"
+    ],
+    "SB298": [
+     "property_tax"
+    ],
+    "SB307": [
+     "water"
+    ],
+    "SB309": [
+     "insurance"
+    ],
+    "SB325": [
+     "permitting"
+    ],
+    "SB326": [
+     "insurance"
+    ],
+    "SB33": [
+     "power_grid"
+    ],
+    "SB333": [
+     "insurance"
+    ],
+    "SB338": [
+     "data_centers"
+    ],
+    "SB34": [
+     "power_grid"
+    ],
+    "SB35": [
+     "power_grid",
+     "data_centers",
+     "water"
+    ],
+    "SB351": [
+     "water"
+    ],
+    "SB354": [
+     "power_grid",
+     "water"
+    ],
+    "SB356": [
+     "water"
+    ],
+    "SB359": [
+     "water"
+    ],
+    "SB36": [
+     "data_centers"
+    ],
+    "SB366": [
+     "power_grid"
+    ],
+    "SB377": [
+     "permitting"
+    ],
+    "SB378": [
+     "permitting"
+    ],
+    "SB379": [
+     "permitting"
+    ],
+    "SB38": [
+     "banking_finance"
+    ],
+    "SB381": [
+     "permitting"
+    ],
+    "SB383": [
+     "permitting"
+    ],
+    "SB384": [
+     "permitting"
+    ],
+    "SB388": [
+     "permitting"
+    ],
+    "SB391": [
+     "water",
+     "permitting"
+    ],
+    "SB393": [
+     "permitting"
+    ],
+    "SB399": [
+     "water",
+     "property_tax"
+    ],
+    "SB430": [
+     "property_tax"
+    ],
+    "SB432": [
+     "banking_finance"
+    ],
+    "SB435": [
+     "power_grid",
+     "permitting"
+    ],
+    "SB477": [
+     "water"
+    ],
+    "SB481": [
+     "ai_tech"
+    ],
+    "SB485": [
+     "ai_tech",
+     "insurance"
+    ],
+    "SB51": [
+     "banking_finance"
+    ],
+    "SB59": [
+     "water"
+    ],
+    "SB67": [
+     "banking_finance"
+    ],
+    "SB72": [
+     "water"
+    ],
+    "SB85": [
+     "water"
+    ],
+    "SJR14": [
+     "property_tax"
+    ],
+    "SJR16": [
+     "water",
+     "property_tax"
+    ]
+   },
+   "by_theme": {
+    "property_tax": 79,
+    "banking_finance": 36,
+    "water": 36,
+    "insurance": 31,
+    "data_centers": 26,
+    "permitting": 24,
+    "power_grid": 23,
+    "ai_tech": 23,
+    "oil_gas": 12,
+    "crypto_digital": 5,
+    "esg_boycott": 1
+   },
+   "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
+   "tagged": [
+    {
+     "bill": "HB1201",
+     "author": "Bhojani",
+     "last_action": "11/17/2026 H Filed",
+     "caption": "Relating to required reporting of rogue artificial intelligence incidents; authorizing civil penalties.",
+     "themes": [
+      "ai_tech"
+     ],
+     "filed": "2026-11-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1201"
+    },
+    {
+     "bill": "HB1213",
+     "author": "Hernandez",
+     "last_action": "11/17/2026 H Filed",
+     "caption": "Relating to cost-of-living increases applicable to certain benefits paid by the Teacher Retirement System of Texas.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-11-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1213"
+    },
+    {
+     "bill": "HJR79",
+     "author": "Leo Wilson",
+     "last_action": "11/17/2026 H Filed",
+     "caption": "Proposing a constitutional amendment to authorize the legislature to provide for a temporary exemption from ad valorem taxation of the appraised value of an imp",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-11-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR79"
+    },
+    {
+     "bill": "HB1225",
+     "author": "Herbert",
+     "last_action": "11/18/2026 H Filed",
+     "caption": "Relating to the portion of the value of property that is a data center that may be exempted from ad valorem taxation under agreements entered into under the Pro",
+     "themes": [
+      "data_centers",
+      "property_tax"
+     ],
+     "filed": "2026-11-18",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1225"
+    },
+    {
+     "bill": "HB1234",
+     "author": "Garcia Hernandez, Cassandra",
+     "last_action": "11/18/2026 H Filed",
+     "caption": "Relating to payment of the replacement cost of lost or damaged property under a homeowner's, renter's, or condominium owner's insurance policy.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-11-18",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1234"
+    },
+    {
+     "bill": "SB430",
+     "author": "Hinojosa, Juan \"Chuy\"",
+     "last_action": "11/18/2026 S Filed",
+     "caption": "Relating to the electronic payment of ad valorem taxes; authorizing a fee.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-11-18",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB430"
+    },
+    {
+     "bill": "SB432",
+     "author": "Hinojosa, Juan \"Chuy\"",
+     "last_action": "11/18/2026 S Filed",
+     "caption": "Relating to the eligibility of certain political subdivisions to receive a state loan or grant following the political subdivision's failure to comply with cert",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-11-18",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB432"
+    },
+    {
+     "bill": "HB1252",
+     "author": "Morales Shaw",
+     "last_action": "11/19/2026 H Filed",
+     "caption": "Relating to requiring an applicant for a permit issued by the Texas Commission on Environmental Quality relating to the operation of a data center to notify the",
+     "themes": [
+      "data_centers"
+     ],
+     "filed": "2026-11-19",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1252"
+    },
+    {
+     "bill": "HB1255",
+     "author": "Lalani",
+     "last_action": "11/19/2026 H Filed",
+     "caption": "Relating to registration and community outreach requirements for large data centers.",
+     "themes": [
+      "data_centers"
+     ],
+     "filed": "2026-11-19",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1255"
+    },
+    {
+     "bill": "SB435",
+     "author": "Hall",
+     "last_action": "11/19/2026 S Filed",
+     "caption": "Relating to the permitting of renewable energy generation facilities; authorizing fees.",
+     "themes": [
+      "power_grid",
+      "permitting"
+     ],
+     "filed": "2026-11-19",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB435"
+    },
+    {
+     "bill": "HB1261",
+     "author": "Spencer",
+     "last_action": "11/20/2026 H Filed",
+     "caption": "Relating to the exercise of eminent domain for a demonstrated public necessity; limiting certain condemnation powers; requiring independent review, public heari",
+     "themes": [
+      "permitting"
+     ],
+     "filed": "2026-11-20",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1261"
+    },
+    {
+     "bill": "HB1262",
+     "author": "Isaac",
+     "last_action": "11/20/2026 H Filed",
+     "caption": "Relating to requirements that certain plats for the subdivision of land include evidence of groundwater supply.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-11-20",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1262"
+    },
+    {
+     "bill": "HB1271",
+     "author": "Castellano",
+     "last_action": "11/20/2026 H Filed",
+     "caption": "Relating to the repeal of the exemptions from sales and use taxes for property used in certain data centers and large data center projects.",
+     "themes": [
+      "data_centers"
+     ],
+     "filed": "2026-11-20",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1271"
+    },
+    {
+     "bill": "HB1272",
+     "author": "Castellano",
+     "last_action": "11/20/2026 H Filed",
+     "caption": "Relating to the public disclosure of local economic development agreements involving data centers.",
+     "themes": [
+      "data_centers"
+     ],
+     "filed": "2026-11-20",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1272"
+    },
+    {
+     "bill": "HB1273",
+     "author": "Castellano",
+     "last_action": "11/20/2026 H Filed",
+     "caption": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; esta",
+     "themes": [
+      "data_centers",
+      "permitting"
+     ],
+     "filed": "2026-11-20",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1273"
+    },
+    {
+     "bill": "HB1276",
+     "author": "Plesa",
+     "last_action": "11/23/2026 H Filed",
+     "caption": "Relating to disclosures and other requirements concerning virtual currency kiosk transactions; authorizing a fee.",
+     "themes": [
+      "crypto_digital"
+     ],
+     "filed": "2026-11-23",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1276"
+    },
+    {
+     "bill": "HB1283",
+     "author": "Money",
+     "last_action": "11/24/2026 H Filed",
+     "caption": "Relating to the exercise of the power of eminent domain by a political subdivision to acquire property outside the political subdivision's boundaries.",
+     "themes": [
+      "permitting"
+     ],
+     "filed": "2026-11-24",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1283"
+    },
+    {
+     "bill": "HB1285",
+     "author": "Ochoa",
+     "last_action": "11/24/2026 H Filed",
+     "caption": "Relating to seller's disclosures regarding flooding and other water-related issues with respect to residential real property.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-11-24",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1285"
+    },
+    {
+     "bill": "HB1312",
+     "author": "Plesa",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Relating to an exemption from ad valorem taxation of a portion of the appraised value of a property other than a residence homestead that is the primary residen",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1312"
+    },
+    {
+     "bill": "HB1318",
+     "author": "Childs",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Relating to the eligibility of land for appraisal for ad valorem tax purposes as qualified open-space land on the basis of its use as an urban farm.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1318"
+    },
+    {
+     "bill": "HB1321",
+     "author": "Oliverson",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Relating to the transfer and statutory novation of insurance policies from a transferring insurer to an assuming insurer through an insurance business transfer ",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1321"
+    },
+    {
+     "bill": "HB1322",
+     "author": "Pierson",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Relating to a local option exemption from ad valorem taxation by a taxing unit of all or part of the appraised value of the residence homestead of a peace offic",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1322"
+    },
+    {
+     "bill": "HJR81",
+     "author": "Plesa",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of a portion of the market value of a pro",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR81"
+    },
+    {
+     "bill": "HJR82",
+     "author": "Pierson",
+     "last_action": "12/01/2026 H Filed",
+     "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a political subdivision of all or part of the appraised va",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-01",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR82"
+    },
+    {
+     "bill": "HB1328",
+     "author": "Spencer",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to the removal of certain proposed reservoir sites from the state water plan.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1328"
+    },
+    {
+     "bill": "HB1336",
+     "author": "Gervin-Hawkins",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to a study on the impact of certain seed banks and seed preservation on access to food and the environment.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1336"
+    },
+    {
+     "bill": "HB1344",
+     "author": "Curry",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1344"
+    },
+    {
+     "bill": "HB1348",
+     "author": "Sethi",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to restrictive covenants regulating certain landscaping and water conservation practices.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1348"
+    },
+    {
+     "bill": "HB1351",
+     "author": "Sethi",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of ",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1351"
+    },
+    {
+     "bill": "HB1352",
+     "author": "Sethi",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of ",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1352"
+    },
+    {
+     "bill": "HB1355",
+     "author": "Sethi",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to a grant program and insurance discount for wildfire loss prevention measures for certain residential property.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1355"
+    },
+    {
+     "bill": "HB1358",
+     "author": "Sethi",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Relating to restrictions on the purchase of a single-family home by an investment firm.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1358"
+    },
+    {
+     "bill": "HR31",
+     "author": "Curry",
+     "last_action": "12/02/2026 H Filed",
+     "caption": "Congratulating Roy and Linda Ewing of Moody on visiting all 254 Texas counties.",
+     "themes": [
+      "permitting"
+     ],
+     "filed": "2026-12-02",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HR31"
+    },
+    {
+     "bill": "HB1368",
+     "author": "Martinez Fischer",
+     "last_action": "12/03/2026 H Filed",
+     "caption": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-03",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1368"
+    },
+    {
+     "bill": "HB1372",
+     "author": "Walle",
+     "last_action": "12/03/2026 H Filed",
+     "caption": "Relating to the response by a water or sewer utility to a billing inquiry from a customer who receives retail water or sewer utility service.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-03",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1372"
+    },
+    {
+     "bill": "SB477",
+     "author": "Flores",
+     "last_action": "12/03/2026 S Filed",
+     "caption": "Relating to the continuation of the water quality protection area pilot program.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-03",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB477"
+    },
+    {
+     "bill": "SB481",
+     "author": "Rehmet",
+     "last_action": "12/03/2026 S Filed",
+     "caption": "Relating to health care provider use of artificial intelligence systems for health care service billing.",
+     "themes": [
+      "ai_tech"
+     ],
+     "filed": "2026-12-03",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB481"
+    },
+    {
+     "bill": "SB485",
+     "author": "Rehmet",
+     "last_action": "12/03/2026 S Filed",
+     "caption": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers.",
+     "themes": [
+      "ai_tech",
+      "insurance"
+     ],
+     "filed": "2026-12-03",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB485"
+    },
+    {
+     "bill": "HB1374",
+     "author": "Plesa",
+     "last_action": "12/04/2026 H Filed",
+     "caption": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-04",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1374"
+    },
+    {
+     "bill": "HB1384",
+     "author": "Barry",
+     "last_action": "12/04/2026 H Filed",
+     "caption": "Relating to the required disclosure of a third-party litigation funding agreement in an action against an insurer or health maintenance organization.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-04",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1384"
+    }
+   ]
+  },
+  "federal_register": {
+   "since": "2026-12-04",
+   "count": 34,
+   "by_type": {
+    "Rule": 17,
+    "Proposed Rule": 17
+   },
+   "relevant": [
+    {
+     "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
+     "type": "Proposed Rule",
+     "date": "2026-12-10",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": null,
+     "themes": [
+      "water"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program"
+    },
+    {
+     "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
+     "type": "Rule",
+     "date": "2026-12-08",
+     "agencies": [
+      "Treasury Department",
+      "Financial Crimes Enforcement Network"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global"
+    },
+    {
+     "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+     "type": "Proposed Rule",
+     "date": "2026-12-07",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": true,
+     "themes": [
+      "oil_gas"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and"
+    },
+    {
+     "title": "AP1000 Design Certification Renewal; Withdrawal",
+     "type": "Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Nuclear Regulatory Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal"
+    },
+    {
+     "title": "Supplement to Commission Guidance Regarding Proxy Voting Responsibilities of Investment Advisers",
+     "type": "Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Securities and Exchange Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers"
+    },
+    {
+     "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+     "type": "Proposed Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Treasury Department",
+      "Financial Crimes Enforcement Network"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating"
+    },
+    {
+     "title": "Exemptions From Materials Licensing",
+     "type": "Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Nuclear Regulatory Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24612/exemptions-from-materials-licensing"
+    },
+    {
+     "title": "Updating the Water Quality Certification Regulations",
+     "type": "Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": false,
+     "themes": [
+      "water"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24610/updating-the-water-quality-certification-regulations"
+    },
+    {
+     "title": "Water Quality Standards To Protect Human Health in Florida",
+     "type": "Rule",
+     "date": "2026-12-04",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": true,
+     "themes": [
+      "water"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida"
+    }
+   ],
+   "source": "https://www.federalregister.gov/api/v1/documents.json"
+  },
+  "calendar": [
+   {
+    "state": "Texas",
+    "event": "90th Legislature convenes",
+    "date": "2027-01-12",
+    "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)"
+   },
+   {
+    "state": "Texas",
+    "event": "Unrestricted bill filing ends (60th day)",
+    "date": "2027-03-12",
+    "source": "Tex. Const. art. III, sec. 5(b); date computed from the 12 Jan start, verify on TLO"
+   },
+   {
+    "state": "Texas",
+    "event": "Regular session ends (140th day, sine die)",
+    "date": "2027-05-31",
+    "source": "Tex. Const. art. III, sec. 24(b); date computed from the 12 Jan start, verify on TLO"
+   }
+  ],
+  "upcoming": [
+   {
+    "state": "Texas",
+    "event": "90th Legislature convenes",
+    "date": "2027-01-12",
+    "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
+    "days_away": 32
+   }
+  ],
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1276 (Relating to disclosures and other requirements concerning virtual currency kiosk)",
+   "Federal Register: 2 significant rules from tracked agencies since 2026-12-04, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
+  ],
+  "gaps": [
+   "Texas 2026-12-03: report says 18 bills, parsed 17",
+   "Texas days still to read: 5",
+   "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
+   "Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
+  ]
+ },
+ "day_policy": {
+  "tx_new_tagged": [
+   {
+    "bill": "HB1276",
+    "caption": "Relating to disclosures and other requirements concerning virtual currency kiosk transactions; authorizing a fee.",
+    "themes": [
+     "crypto_digital"
+    ]
+   },
+   {
+    "bill": "HB1283",
+    "caption": "Relating to the exercise of the power of eminent domain by a political subdivision to acquire property outside the political subdivision's boundaries.",
+    "themes": [
+     "permitting"
+    ]
+   },
+   {
+    "bill": "HB1285",
+    "caption": "Relating to seller's disclosures regarding flooding and other water-related issues with respect to residential real property.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "HB1312",
+    "caption": "Relating to an exemption from ad valorem taxation of a portion of the appraised value of a property other than a residence homestead that is the primary residence of an adult who has an intellectual or developmental disability and who must be related to the owner or trustee of the property within a certain degree by consanguinity.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HB1318",
+    "caption": "Relating to the eligibility of land for appraisal for ad valorem tax purposes as qualified open-space land on the basis of its use as an urban farm.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HB1321",
+    "caption": "Relating to the transfer and statutory novation of insurance policies from a transferring insurer to an assuming insurer through an insurance business transfer plan; authorizing fees.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1322",
+    "caption": "Relating to a local option exemption from ad valorem taxation by a taxing unit of all or part of the appraised value of the residence homestead of a peace officer employed by the taxing unit or a state law enforcement agency.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HJR81",
+    "caption": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of a portion of the market value of a property that is the primary residence of an adult who has an intellectual or developmental disability and who must be related to the owner or trustee of the property within a certain degree by consanguinity.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HJR82",
+    "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a political subdivision of all or part of the appraised value of the residence homestead of a peace officer employed by the political subdivision or a state law enforcement agency.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HB1328",
+    "caption": "Relating to the removal of certain proposed reservoir sites from the state water plan.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "HB1336",
+    "caption": "Relating to a study on the impact of certain seed banks and seed preservation on access to food and the environment.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1344",
+    "caption": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HB1348",
+    "caption": "Relating to restrictive covenants regulating certain landscaping and water conservation practices.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "HB1351",
+    "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1352",
+    "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1355",
+    "caption": "Relating to a grant program and insurance discount for wildfire loss prevention measures for certain residential property.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1358",
+    "caption": "Relating to restrictions on the purchase of a single-family home by an investment firm.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HR31",
+    "caption": "Congratulating Roy and Linda Ewing of Moody on visiting all 254 Texas counties.",
+    "themes": [
+     "permitting"
+    ]
+   },
+   {
+    "bill": "HB1368",
+    "caption": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1372",
+    "caption": "Relating to the response by a water or sewer utility to a billing inquiry from a customer who receives retail water or sewer utility service.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "SB477",
+    "caption": "Relating to the continuation of the water quality protection area pilot program.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "SB481",
+    "caption": "Relating to health care provider use of artificial intelligence systems for health care service billing.",
+    "themes": [
+     "ai_tech"
+    ]
+   },
+   {
+    "bill": "SB485",
+    "caption": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers.",
+    "themes": [
+     "ai_tech",
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1374",
+    "caption": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1384",
+    "caption": "Relating to the required disclosure of a third-party litigation funding agreement in an action against an insurer or health maintenance organization.",
+    "themes": [
+     "insurance"
+    ]
+   }
+  ],
+  "tx_filed_total": 1855,
+  "fr_count": 34,
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1276 (Relating to disclosures and other requirements concerning virtual currency kiosk)",
+   "Federal Register: 2 significant rules from tracked agencies since 2026-12-04, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
+  ]
+ },
+ "mirror_built_utc": "2026-12-11T12:06Z"
+}

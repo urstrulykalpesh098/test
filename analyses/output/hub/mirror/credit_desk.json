@@ -1,0 +1,476 @@
+{
+ "meta_credit": {
+  "updated": "2026-12-11",
+  "version": "credit v1.1 (2026-11-26)",
+  "spreads": {
+   "BAMLH0A0HYM2": {
+    "label": "HY OAS",
+    "as_of": "2026-12-10",
+    "last": 3.76,
+    "chg_5": 28.0,
+    "chg_20": 56.0,
+    "pctile_3y": 98,
+    "z_3y": 2.3
+   },
+   "BAMLH0A1HYBB": {
+    "label": "BB OAS",
+    "as_of": "2026-12-10",
+    "last": 2.27,
+    "chg_5": 23.0,
+    "chg_20": 44.0,
+    "pctile_3y": 96,
+    "z_3y": 2.0
+   },
+   "BAMLH0A3HYC": {
+    "label": "CCC OAS",
+    "as_of": "2026-12-10",
+    "last": 13.81,
+    "chg_5": 31.0,
+    "chg_20": 67.0,
+    "pctile_3y": 99,
+    "z_3y": 3.28
+   },
+   "BAMLC0A0CM": {
+    "label": "IG OAS",
+    "as_of": "2026-12-10",
+    "last": 0.97,
+    "chg_5": 4.0,
+    "chg_20": 8.0,
+    "pctile_3y": 89,
+    "z_3y": 1.21
+   },
+   "BAMLC0A4CBBB": {
+    "label": "BBB OAS",
+    "as_of": "2026-12-10",
+    "last": 1.21,
+    "chg_5": 4.0,
+    "chg_20": 10.0,
+    "pctile_3y": 90,
+    "z_3y": 1.24
+   },
+   "NFCI": {
+    "label": "Chicago Fed NFCI",
+    "as_of": "2026-12-04",
+    "last": -0.422,
+    "chg_5": 0.0,
+    "chg_20": 0.1,
+    "pctile_3y": 71,
+    "z_3y": 0.41
+   },
+   "STLFSI4": {
+    "label": "St. Louis Fed stress index",
+    "as_of": "2026-12-04",
+    "last": -0.4519,
+    "chg_5": 0.1,
+    "chg_20": 0.2,
+    "pctile_3y": 47,
+    "z_3y": -0.27
+   },
+   "DCPF3M": {
+    "label": "3m AA financial CP",
+    "as_of": "2026-12-09",
+    "last": 4.16,
+    "chg_5": -28.0,
+    "chg_20": 8.0,
+    "pctile_3y": 48,
+    "z_3y": 0.28
+   },
+   "DTB3": {
+    "label": "3m T-bill",
+    "as_of": "2026-12-09",
+    "last": 4.26,
+    "chg_5": 4.0,
+    "chg_20": 20.0,
+    "pctile_3y": 65,
+    "z_3y": -0.07
+   },
+   "IORB": {
+    "label": "IORB",
+    "as_of": "2026-12-11",
+    "last": 4.15,
+    "chg_5": 25.0,
+    "chg_20": 25.0,
+    "pctile_3y": 60,
+    "z_3y": 0.33
+   },
+   "EFFR": {
+    "label": "EFFR",
+    "as_of": "2026-12-10",
+    "last": 4.14,
+    "chg_5": 25.0,
+    "chg_20": 26.0,
+    "pctile_3y": 41,
+    "z_3y": -0.38
+   },
+   "CCC minus BB": {
+    "label": "CCC minus BB",
+    "as_of": "2026-12-10",
+    "last": 11.540000000000001,
+    "chg_5": 8.0,
+    "chg_20": 23.0,
+    "pctile_3y": 99,
+    "z_3y": 3.13
+   },
+   "CP minus T-bill": {
+    "label": "CP minus T-bill",
+    "as_of": "2026-12-09",
+    "last": -0.09999999999999964,
+    "chg_5": -32.0,
+    "chg_20": -17.0,
+    "pctile_3y": 1,
+    "z_3y": -1.76
+   }
+  },
+  "funding": {
+   "sofr": {
+    "as_of": "2026-12-10",
+    "rate": 4.15,
+    "p1": 3.95,
+    "p99": 4.23,
+    "volume_bn": 3303,
+    "p99_minus_p1_bp": 28,
+    "minus_iorb_bp": 0,
+    "days_above_iorb_20": 0
+   },
+   "rrp_last_usd": 2645000000,
+   "srf_max_2w_usd": 41668000000
+  },
+  "deals": {
+   "as_of": "2026-12-04",
+   "days_in_baseline": 20,
+   "counts": {
+    "424B2": {
+     "count": 448,
+     "median_20d": 788.0,
+     "ratio": 0.57
+    },
+    "424B5": {
+     "count": 10,
+     "median_20d": 17.0,
+     "ratio": 0.59
+    },
+    "FWP": {
+     "count": 77,
+     "median_20d": 105.5,
+     "ratio": 0.73
+    },
+    "S-3ASR": {
+     "count": 2,
+     "median_20d": 2.5,
+     "ratio": 0.8
+    },
+    "RW": {
+     "count": 4,
+     "median_20d": 1.0,
+     "ratio": 4.0
+    }
+   },
+   "b5_3d_ratio": 0.43,
+   "daily": [
+    [
+     "2026-12-04",
+     {
+      "424B2": 448,
+      "424B5": 10,
+      "FWP": 77,
+      "S-3ASR": 2,
+      "RW": 4
+     }
+    ],
+    [
+     "2026-12-03",
+     {
+      "424B2": 537,
+      "424B5": 4,
+      "FWP": 134,
+      "S-3ASR": 2,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-12-02",
+     {
+      "424B2": 1339,
+      "424B5": 8,
+      "FWP": 194,
+      "S-3ASR": 1,
+      "RW": 5
+     }
+    ],
+    [
+     "2026-12-01",
+     {
+      "424B2": 760,
+      "424B5": 11,
+      "FWP": 168,
+      "S-3ASR": 0,
+      "RW": 3
+     }
+    ],
+    [
+     "2026-11-30",
+     {
+      "424B2": 807,
+      "424B5": 5,
+      "FWP": 143,
+      "S-3ASR": 5,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-27",
+     {
+      "424B2": 1372,
+      "424B5": 2,
+      "FWP": 146,
+      "S-3ASR": 3,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-25",
+     {
+      "424B2": 869,
+      "424B5": 6,
+      "FWP": 93,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-24",
+     {
+      "424B2": 1151,
+      "424B5": 7,
+      "FWP": 98,
+      "S-3ASR": 6,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-23",
+     {
+      "424B2": 806,
+      "424B5": 13,
+      "FWP": 67,
+      "S-3ASR": 2,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-20",
+     {
+      "424B2": 606,
+      "424B5": 28,
+      "FWP": 85,
+      "S-3ASR": 4,
+      "RW": 4
+     }
+    ],
+    [
+     "2026-11-19",
+     {
+      "424B2": 770,
+      "424B5": 34,
+      "FWP": 71,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-18",
+     {
+      "424B2": 601,
+      "424B5": 9,
+      "FWP": 86,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-17",
+     {
+      "424B2": 1034,
+      "424B5": 26,
+      "FWP": 50,
+      "S-3ASR": 0,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-16",
+     {
+      "424B2": 861,
+      "424B5": 23,
+      "FWP": 91,
+      "S-3ASR": 125,
+      "RW": 2
+     }
+    ],
+    [
+     "2026-11-13",
+     {
+      "424B2": 614,
+      "424B5": 10,
+      "FWP": 69,
+      "S-3ASR": 2,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-12",
+     {
+      "424B2": 885,
+      "424B5": 37,
+      "FWP": 170,
+      "S-3ASR": 8,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-10",
+     {
+      "424B2": 871,
+      "424B5": 25,
+      "FWP": 86,
+      "S-3ASR": 6,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-09",
+     {
+      "424B2": 693,
+      "424B5": 37,
+      "FWP": 113,
+      "S-3ASR": 5,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-06",
+     {
+      "424B2": 763,
+      "424B5": 21,
+      "FWP": 115,
+      "S-3ASR": 21,
+      "RW": 0
+     }
+    ],
+    [
+     "2026-11-05",
+     {
+      "424B2": 477,
+      "424B5": 25,
+      "FWP": 145,
+      "S-3ASR": 8,
+      "RW": 1
+     }
+    ],
+    [
+     "2026-11-04",
+     {
+      "424B2": 733,
+      "424B5": 22,
+      "FWP": 150,
+      "S-3ASR": 2,
+      "RW": 1
+     }
+    ]
+   ],
+   "withdrawals": [
+    "ASIA BROADBAND INC",
+    "C&K Group Ltd",
+    "Corvex, Inc.",
+    "Terra Property Trust, Inc."
+   ],
+   "withdrawals_5d": 16,
+   "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
+  },
+  "divergence": {
+   "now": {
+    "as_of": "2026-12-10",
+    "hy_widen_20_bp": 46,
+    "spx": 7046.57,
+    "spx_off_60d_high_pct": -9.88,
+    "firing": false
+   },
+   "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
+   "sample": {
+    "from": "2023-12-12",
+    "to": "2026-12-10",
+    "days": 752,
+    "fire_days": 16,
+    "episodes": 2,
+    "episode_dates": [
+     "2025-10-13",
+     "2026-09-28"
+    ]
+   },
+   "after_episodes": {
+    "5d": {
+     "n": 2,
+     "avg_pct": 1.19,
+     "pct_down": 0
+    },
+    "20d": {
+     "n": 2,
+     "avg_pct": 1.29,
+     "pct_down": 50
+    }
+   },
+   "all_days": {
+    "5d": {
+     "n": 747,
+     "avg_pct": 0.31,
+     "pct_down": 41
+    },
+    "20d": {
+     "n": 732,
+     "avg_pct": 1.25,
+     "pct_down": 31
+    }
+   },
+   "source": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+   ]
+  },
+  "flags": [
+   "HY spread +56bp in 20 days (to 3.76%)",
+   "HY spread at 98th pct of 3y range: wide",
+   "Standing repo facility used: up to $41.7B in 2 weeks",
+   "4 registration withdrawals on 2026-12-04"
+  ],
+  "gaps": [
+   "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
+   "Deals priced wide vs talk: not published free; EDGAR counts show activity only",
+   "FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
+  ],
+  "sources": [
+   "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<series>",
+   "https://markets.newyorkfed.org/api/rates/secured/sofr",
+   "https://markets.newyorkfed.org/api/rp/...",
+   "https://www.sec.gov/Archives/edgar/daily-index/YYYY/QTRQ/form.YYYYMMDD.idx"
+  ]
+ },
+ "day_credit": {
+  "hy_oas": 3.76,
+  "ig_oas": 0.97,
+  "ccc_oas": 13.81,
+  "spread_as_of": "2026-12-10",
+  "nfci": -0.422,
+  "stlfsi": -0.4519,
+  "sofr_minus_iorb_bp": 0,
+  "rw_count": 4,
+  "b5_ratio": 0.59,
+  "divergence_firing": false,
+  "flags": [
+   "HY spread +56bp in 20 days (to 3.76%)",
+   "HY spread at 98th pct of 3y range: wide",
+   "Standing repo facility used: up to $41.7B in 2 weeks",
+   "4 registration withdrawals on 2026-12-04"
+  ]
+ },
+ "mirror_built_utc": "2026-12-11T17:05Z"
+}
