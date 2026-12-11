@@ -77,7 +77,16 @@ def main(argv=None):
     res = {"lab": lab.run(), "multiasset": multiasset.run(), "playbook": playbook.run(), "ranges": ranges.run()}
     res["analysts"] = analysts.run() if a.with_analysts else archived_analysts()
     latest = ROOT / "analyses" / "output" / "research" / "latest.json"
-    if a.research or datetime.now(timezone.utc).weekday() == 6 or not latest.exists():
+    # GitHub fires scheduled runs hours late, so the Sunday run often lands on Monday UTC;
+    # also re-run whenever the last research is a week old.
+    stale = True
+    if latest.exists():
+        try:
+            last = datetime.strptime(json.loads(latest.read_text()).get("asof", "2000-01-01"), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+            stale = (datetime.now(timezone.utc) - last).days >= 7
+        except Exception:
+            stale = True
+    if a.research or datetime.now(timezone.utc).weekday() in (6, 0) or stale:
         res["research"] = research.run()
     else:
         res["research"] = json.loads(latest.read_text())
