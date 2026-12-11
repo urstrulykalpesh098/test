@@ -6,7 +6,7 @@
 <title>God's Eye View</title>
 <meta name="claude:search" content="A market weather observatory for the Eye View desk: a 20-day Monte Carlo cone for the S&P 500, VIX, 10-year yield and USD/CAD, odds of a VIX spike or a 5% drop, days in history that looked like today, a money-flow map of 19 markets and a shock simulator. Every forecast carries its walk-forward backtest score. Deep navy chart plate with sky-blue and pink marks. Analysis only, not investment advice.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: a financial paper's graphics desk, exact and calm, plain words
    IDEA a weather observatory's daily chart: what conditions are, what usually follows, how good the forecaster is
@@ -105,15 +105,220 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;l
 @media(max-width:860px){.figs4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr) 3.6em}.row .track{grid-column:1/-1;grid-row:2}.bar{grid-template-columns:minmax(0,1fr) 4em}.bar .t{grid-column:1/-1;grid-row:2}.rp{grid-template-columns:minmax(0,1fr) 6em}.rp .t{grid-column:1/-1;grid-row:2}table{font-size:13px}th,td{padding:6px 4px}.fig{min-height:320px}}
 @media(prefers-reduced-motion:no-preference){.cone{animation:grow 1s ease-out both}@keyframes grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+/* ===== Today: the Market Weather story (Rk 11 Dec: Weather is the main daily read) =====
+   VOICE warm weather presenter, one idea at a time; IDEA fear is the sky, causes are the wind;
+   TYPE Fraunces for headlines; LAYOUT one column of chapter cards, same on a phone */
+.wx{--card:#10304f;--card2:#0c2843;--acc:#ff7a3d;--calm:#8fd3ff;--good:#7be0b0;--warn:#ffd27a;max-width:700px;margin:0 auto;padding:8px max(14px,4vw) 30px;font-size:17px}
+.wx h1,.wx h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+.wx .date{font-size:14px;color:var(--mute);margin:18px 0 6px;letter-spacing:.02em}
+.wx h1{font-size:clamp(32px,8vw,50px);line-height:1.05;margin:0 0 12px}
+.wx h1 em{font-style:normal;color:var(--acc)}
+.wx .money{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:var(--mute);margin:0 0 8px}
+.wx .money b{font-family:Fraunces,serif;font-size:38px;color:var(--ink);font-variant-numeric:tabular-nums;line-height:1}
+.wx .fresh{font-size:13px;color:var(--mute);margin:0 0 6px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px 18px;margin:14px 0;opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.ch.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.ch{opacity:1;transform:none;transition:none}}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:0 0 6px}
+.wx h2{font-size:clamp(24px,6vw,30px);line-height:1.12;margin:0 0 10px}
+.big{font-size:17.5px;margin:0 0 12px}
+.ex{background:var(--card2);border-radius:14px;padding:11px 13px;font-size:15.5px;margin:12px 0 0}
+.ex b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--calm);margin-bottom:2px}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:99px;margin-right:6px;vertical-align:2px}
+.p-f{background:#24476b;color:var(--ink)}.p-r{background:#4a2414;color:var(--acc)}.p-g{background:#18324f;color:var(--calm)}
+.sky{position:relative;height:220px;border-radius:16px;overflow:hidden;margin:4px 0 12px;background:#7fb0ff}
+.sky canvas{position:absolute;inset:0;width:100%;height:100%}
+.sky .read{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;align-items:flex-end;color:#fff;text-shadow:0 1px 12px rgb(0 0 0 / .5)}
+.sky .read b{font-family:Fraunces,serif;font-size:52px;line-height:.9;font-variant-numeric:tabular-nums}
+.sky .read span{font-size:15px;font-weight:600;text-align:right}
+.ticks{position:relative;height:22px;font-size:12px;color:var(--mute)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
+.out>div{background:var(--card2);border-radius:14px;padding:10px 12px;font-size:14px;color:var(--mute);line-height:1.35}
+.out b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums;font-weight:600}
+.wbtn{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:15px;cursor:pointer}
+.wbtn.p{background:var(--ink);color:#0a2540;border-color:var(--ink)}
+.wrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 0}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:8px;margin:6px 0 10px}
+.days button{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:8px 6px;color:var(--ink);cursor:pointer;text-align:center;font-size:13px;line-height:1.3}
+.days button b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.days button[aria-pressed=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.days .up b{color:var(--good)}.days .dn b{color:var(--acc)}
+.dwhy{min-height:48px;font-size:16px;margin:0}
+.chain{list-style:none;margin:6px 0 0;padding:0}
+.chain li{position:relative;padding:11px 13px 11px 50px;border-radius:14px;margin:0 0 20px;background:var(--card2);transition:background .4s,transform .4s,box-shadow .4s;font-size:16px}
+.chain li::before{content:attr(data-n);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--line);color:var(--ink);transition:background .4s}
+.chain li:not(:last-child)::after{content:"";position:absolute;left:24px;bottom:-18px;width:2px;height:16px;background:var(--line)}
+.chain li.lit{background:#3a2016;transform:scale(1.01);box-shadow:0 0 0 2px var(--acc) inset}
+.chain li.lit::before{background:var(--acc);color:#fff}
+.chain small{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.evts{list-style:none;padding:0;margin:4px 0 0}
+.evts li{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.evts li:first-child{border-top:0}
+.evts .tm{font-weight:700;color:var(--calm);font-variant-numeric:tabular-nums;font-size:15px}
+.evts small{display:block;color:var(--mute);font-size:14.5px}
+.nw{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:10px 0 0}
+.nw>div{background:var(--card2);border-radius:14px;padding:10px 12px;font-size:13.5px;color:var(--mute);line-height:1.35}
+.nw b{display:block;font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+.rangebar{position:relative;height:46px;margin:14px 4px 4px}
+.rangebar .ln{position:absolute;left:0;right:0;top:20px;height:6px;border-radius:3px;background:var(--card2)}
+.rangebar .bd{position:absolute;top:16px;height:14px;border-radius:7px;background:linear-gradient(90deg,#4a2414,#18324f 50%,#173f37)}
+.rangebar .now{position:absolute;top:10px;width:3px;height:26px;background:var(--ink);border-radius:2px}
+.rangebar span{position:absolute;top:34px;font-size:12.5px;color:var(--mute);transform:translateX(-50%);white-space:nowrap}
+.thesis{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card2)}
+.thesis .call{font-family:Fraunces,serif;font-size:26px;line-height:1.1;margin:0 0 6px}
+.thesis .call.long{color:var(--good)}.thesis .call.short{color:var(--acc)}
+.why{list-style:none;padding:0;margin:8px 0}
+.why li{padding:8px 0;border-top:1px solid var(--line);font-size:15.5px}
+.why li:first-child{border-top:0}
+.why a{font-size:13px}
+.why .tg{font-size:11.5px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:4px;white-space:nowrap}
+.wrong{color:var(--warn);font-size:15px;margin:6px 0 0}
+.chk{font-size:15px;margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#18324f}
+.chk.bad{background:#3a2016}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+.res>div{background:var(--card2);border-radius:14px;padding:10px 12px;font-size:13.5px;color:var(--mute);line-height:1.35}
+.res b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.res .g b{color:var(--good)}.res .r b{color:var(--acc)}
+.trk{position:relative;height:210px;margin:8px 0 0}
+.trk svg{position:absolute;inset:0;width:100%;height:100%}
+.tlist{margin:10px 0 0}
+.tlist details{border-top:1px solid var(--line);padding:8px 0}
+.tlist summary{display:flex;justify-content:space-between;gap:10px;color:var(--ink);list-style:none}
+.tlist summary::-webkit-details-marker{display:none}
+.tlist summary b{font-variant-numeric:tabular-nums}
+.tlist .g{color:var(--good)}.tlist .r{color:var(--acc)}
+.sb{display:grid;gap:8px;margin:8px 0 0}
+.sb>div{display:grid;grid-template-columns:minmax(6em,9em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14.5px}
+.sb .t{height:10px;background:var(--card2);border-radius:5px;overflow:hidden}.sb .t i{display:block;height:100%;background:var(--good)}
+.loop{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 10px}
+.loop span{flex:1 1 28%;text-align:center;font-size:13.5px;font-weight:600;padding:9px 6px;border-radius:12px;background:var(--card2);color:var(--mute);transition:all .3s}
+.loop span.on{background:var(--ink);color:#0a2540}
+.ctab{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 0}
+.ctab td{padding:7px 4px;border-bottom:1px solid var(--line)}
+.ctab td.v{text-align:right;white-space:nowrap}
+.vw{font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;white-space:nowrap}
+.vw.wins{background:#173f37;color:var(--good)}.vw.loses{background:#24476b;color:var(--mute)}.vw.ties{background:#3d3620;color:var(--warn)}.vw.incumbent{background:#18324f;color:var(--calm)}
+.deeper{text-align:center;padding:8px 0 4px}
+.deeper a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:14px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none}
+.empty{color:var(--mute);font-size:15.5px;margin:4px 0}
+[data-term]{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;border-bottom:2px dotted var(--acc);line-height:inherit}
+#sheet{position:fixed;inset:0;z-index:50;pointer-events:none;visibility:hidden;transition:visibility 0s .32s}
+#sheet.on{visibility:visible;transition:none}
+#sheet .sh-back{position:absolute;inset:0;background:rgb(0 0 0 / .45);opacity:0;transition:opacity .25s}
+#sheet .sh-card{position:absolute;left:50%;bottom:0;width:min(560px,100%);transform:translate(-50%,105%);transition:transform .32s cubic-bezier(.2,.8,.2,1);background:#10304f;color:var(--ink);border-radius:22px 22px 0 0;padding:10px 22px max(22px,env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgb(0 0 0 / .35)}
+#sheet.on{pointer-events:auto}#sheet.on .sh-back{opacity:1}#sheet.on .sh-card{transform:translate(-50%,0)}
+.sh-grip{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 14px}
+#sheet h3{font-family:Fraunces,serif;font-size:22px;margin:0 0 6px;line-height:1.2}
+.sh-what{font-size:17px;margin:0 0 12px}
+.sh-row{margin:0 0 10px;font-size:15.5px}
+.sh-row b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#ff7a3d;margin-bottom:2px}
+.sh-close{width:100%;min-height:48px;border:0;border-radius:14px;background:var(--ink);color:#0a2540;font-weight:600;font-size:16px;margin-top:6px;cursor:pointer}
+@media(max-width:520px){.nw,.res{grid-template-columns:1fr 1fr}.nw>div:last-child,.res>div:last-child{grid-column:1/-1}}
 </style>
 </head>
 <body>
 <nav class="desk" aria-label="Desk pages"><a href="https://claude.ai/artifact/R7i5cJx8SC6fpW9oQm7ZcM">HQ</a><b>God's Eye</b><a href="https://claude.ai/artifact/NL7yQRq1UYSwBeSemnB6Dm">Desk Room</a><a href="https://claude.ai/artifact/TcxbaSnEiAddmETVgBKL8q">Daily</a><a href="https://claude.ai/artifact/7jU3VUdjX9x22fNqXoYbCL">Ledger</a><a href="https://claude.ai/artifact/M2T7uHbVzqydb38BcrRi8F">Scorecard</a><a href="https://claude.ai/artifact/T4gimQad24JCNFSKsCTbwM">Guide</a></nav>
-<nav class="secnav" aria-label="Sections"><a href="#weather">Weather</a><a href="#sight">What it can see</a><a href="#score">Scorecard</a><a href="#state">Where today sits</a><a href="#analogs">Look-alike days</a><a href="#map">Money map</a><a href="#bench">Bench</a><a href="#shock">Shock simulator</a><a href="#ask">Ask</a><a href="#method">Method</a></nav>
+<nav class="secnav" aria-label="Sections"><a href="#today">Today</a><a href="#weather">Observatory</a><a href="#sight">What it can see</a><a href="#score">Scorecard</a><a href="#state">Where today sits</a><a href="#analogs">Look-alike days</a><a href="#map">Money map</a><a href="#bench">Bench</a><a href="#shock">Shock simulator</a><a href="#ask">Ask</a><a href="#method">Method</a></nav>
+
+<div class="wx" id="today">
+  <header>
+    <p class="date" id="wxDate">Market weather</p>
+    <h1 id="wxHead">Loading today's story…</h1>
+    <p class="money" id="wxMoney"></p>
+    <p class="fresh" id="wxFresh"></p>
+  </header>
+
+  <section class="ch" id="c-sky">
+    <p class="kick">1 · The sky</p>
+    <h2 id="skyH">How scared is the market?</h2>
+    <div class="sky"><canvas id="wxCv" aria-hidden="true"></canvas><div class="read"><b id="wxV">–</b><span id="wxM"></span></div></div>
+    <input type="range" id="wxS" min="10" max="45" step="0.1" aria-label="Fear gauge level" style="width:100%">
+    <div class="ticks" id="wxTicks"></div>
+    <p class="big" id="skyP">The <button data-term="vix">fear gauge</button> is the price of protection against big moves. Drag it to see what each level means.</p>
+    <div class="out"><div><b id="wxO1">–</b>a typical day's move</div><div><b id="wxO2">–</b>on $1,000, each day</div></div>
+    <div class="wrow"><button class="wbtn" id="wxBack">Back to today</button></div>
+    <div class="ex"><b>Everyday example</b>Like flood insurance: when a storm is forecast, everyone wants cover, so the price jumps. Under 18 is calm, above 25 is stormy, above 30 is a real storm.</div>
+  </section>
+
+  <section class="ch" id="c-recap">
+    <p class="kick">2 · The last few days</p>
+    <h2>What happened, and why</h2>
+    <div class="days" id="wxDays"></div>
+    <p class="dwhy" id="wxDayWhy">Tap a day.</p>
+  </section>
+
+  <section class="ch" id="c-wind">
+    <p class="kick">3 · The wind</p>
+    <h2 id="windH">Why it moved: one push led to the next</h2>
+    <ol class="chain" id="wxChain"></ol>
+    <div class="wrow"><button class="wbtn p" id="wxPlay">Play the chain</button></div>
+    <p class="big" id="wxClue" style="margin-top:14px"></p>
+  </section>
+
+  <section class="ch" id="c-today">
+    <p class="kick">4 · Today</p>
+    <h2>What's on the calendar, and why it matters</h2>
+    <ul class="evts" id="wxToday"></ul>
+  </section>
+
+  <section class="ch" id="c-next">
+    <p class="kick">5 · The next few days</p>
+    <h2 id="nwH">Next week's weather</h2>
+    <p class="big" id="nwP"></p>
+    <div class="rangebar" id="nwBar"></div>
+    <div class="nw"><div><b id="nw1">–</b>a typical week's swing</div><div><b id="nw2">–</b>odds of at least one 2%+ day</div><div><b id="nw3">–</b>how often this range held, 2019 on</div></div>
+    <p class="small" id="nwNote" style="margin:10px 0 0"></p>
+    <h3 style="font-size:17px;margin:16px 0 4px">Dates to know</h3>
+    <ul class="evts" id="wxNext"></ul>
+  </section>
+
+  <section class="ch" id="c-thesis">
+    <p class="kick">6 · My paper trade, and why</p>
+    <h2>Not a forecast: a bet with its reasons written down</h2>
+    <div id="wxThesis"></div>
+    <div class="ex"><b>Why write the why?</b>You can win for the wrong reason, like guessing right on a test you didn't study for. Grading the reason, not just the money, is how the desk learns which reasons work.</div>
+  </section>
+
+  <section class="ch" id="c-record">
+    <p class="kick">7 · Yesterday's trade and the track record</p>
+    <h2 id="recH">How the paper book is doing</h2>
+    <div id="wxYest"></div>
+    <div class="trk"><svg id="wxTrk" role="img" aria-label="Paper book value vs simply holding the S&P 500"></svg></div>
+    <p class="small" id="trkCap"></p>
+    <div class="tlist" id="wxList"></div>
+    <h3 style="font-size:17px;margin:16px 0 2px">Which reasons work? <button data-term="reasons" style="font-size:14px">what's this</button></h3>
+    <div class="sb" id="wxSB"></div>
+  </section>
+
+  <section class="ch" id="c-learn">
+    <p class="kick">8 · How it learns</p>
+    <h2>Predict, wait, check, and only then trust</h2>
+    <div class="loop" id="wxLoop"><span>Predict</span><span>Wait</span><span>Check</span><span>Compare</span><span>Trust or bench</span></div>
+    <p class="big" id="wxLcap" style="min-height:72px"></p>
+    <div class="wrow"><button class="wbtn" id="wxLnext">Next step</button></div>
+    <h3 style="font-size:17px;margin:18px 0 4px">Tonight's lesson</h3>
+    <p class="big" id="wxLesson"></p>
+    <h3 style="font-size:17px;margin:18px 0 4px">This week's challengers <button data-term="challenger" style="font-size:14px">what's this</button></h3>
+    <p class="small" id="chNote" style="margin:0 0 4px"></p>
+    <table class="ctab"><tbody id="wxCh"></tbody></table>
+  </section>
+
+  <section class="ch" id="c-watch">
+    <p class="kick">9 · One thing to watch</p>
+    <h2 id="watchH"></h2>
+    <p class="big" id="watchP"></p>
+    <p class="small" id="wxSrc"></p>
+  </section>
+
+  <div class="deeper"><a href="#weather">Go deeper: the observatory</a></div>
+  <p class="small" style="text-align:center;margin:8px 0 0">For learning, not trade advice. Paper trades only, never real money.</p>
+</div>
 
 <section class="band" id="weather"><div class="wrap">
   <div class="top">
     <div>
+      <p class="kick" style="color:var(--sky)">The observatory</p>
       <h1>God's Eye View</h1>
       <p class="lede" id="finding">Loading the latest readings…</p>
       <p class="small" id="asof">&nbsp;</p>
@@ -475,6 +680,195 @@ async function boot(){
       if(G&&Array.isArray(L.snapshots)){const by=new Map(G.snapshots.map(s=>[weekKey(s.date),s]));L.snapshots.forEach(s=>{const k=weekKey(s.date),o=by.get(k);if(!o||s.date>o.date){by.set(k,s);changed=true}});G.snapshots=[...by.values()].sort((a,b)=>a.date<b.date?-1:1);if(L.as_of&&L.as_of>G.as_of)G.as_of=L.as_of;if(L.edges)G.edges=L.edges}
       if(changed){render();drawMap();const s=G?.snapshots?.at(-1);if(s)$('story').innerHTML=(s.story||[]).map(t=>`<li>${esc(t)}</li>`).join('')}}}}catch(e){}
   Promise.resolve(window.claude?.use?.('sample')).then(s=>{sampleFn=s||null;$('askB').disabled=!sampleFn;$('askNote').textContent=sampleFn?'':'Asking works when the page is open on claude.ai, signed in.'}).catch(()=>{$('askNote').textContent='Asking is not available in this view.'});
+}
+boot();
+}
+</script>
+<script>
+{
+/* Today: the Market Weather story. Data: story (morning run), trades (close run), oracle.nextweek + learn, challenger.
+   Seeds ship with the page (story.json, trades.json); the page db (godseye/story, godseye/trades, godseye/latest,
+   godseye/today) replaces them when newer. All text from data is escaped; [shown words](term:key) opens a word card. */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(x,d=0)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg=(v,d=1)=>(v>=0?'+':'−')+Math.abs(v).toFixed(d)+'%';
+const pc=x=>Math.round(x*100)+'%';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const timeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+const getJSON=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+const safeUrl=u=>/^https:\/\//.test(u||'')?u:null;
+const DOW=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const SHORT=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+
+const W={
+ vix:{t:'VIX, the fear gauge',what:'The price traders pay for protection against big S&P 500 moves over the next month, turned into one number.',why:'VIX stands for Volatility IndeX. Volatility just means how much prices jump around. The Cboe exchange calculates it.',ex:'Like flood insurance: when a storm is forecast, everyone wants a policy, so the price jumps.'},
+ vix9d:{t:'9-day VIX',what:'The same fear gauge, but for the next 9 days instead of the next 30.',why:'Same recipe as the VIX, shorter window, so it reacts faster to this week\'s worries.',ex:'The weather forecast for this week, not this month.'},
+ sp500:{t:'S&P 500',what:'One number that tracks 500 of the biggest US companies together.',why:'Named after Standard & Poor\'s, the company that picks the 500.',ex:'Like a class average: one score for how 500 students did today.'},
+ range:{t:'80% range',what:'A band the price should land inside 8 times out of 10.',why:'80% is the share of times it is meant to catch the real outcome.',ex:'A weather app saying "between 10° and 16°" and being right 8 days in 10.'},
+ swing:{t:'Typical swing',what:'How far the S&P usually moves in a week, up or down, right now.',why:'Statisticians call it one standard deviation: about two weeks in three stay inside it.',ex:'Your commute usually takes 30 minutes, give or take 5. The "give or take" is the swing.'},
+ long:{t:'Going long',what:'Owning something, so you make money if it goes up.',why:'An old trader\'s word: you are "long" the thing you hold.',ex:'Buying a concert ticket hoping its resale price rises.'},
+ short:{t:'Going short',what:'Betting something will fall: you sell it first (borrowed) and buy it back later.',why:'You are "short" because you owe the thing you sold.',ex:'Selling your friend\'s bike today for $300, planning to buy him the same model next week for $250.'},
+ spy:{t:'SPY',what:'A fund that holds all 500 S&P stocks, bought and sold like one share.',why:'Its ticker, short for SPDR S&P 500 ETF ("spider").',ex:'A fruit basket: one purchase, 500 pieces of fruit.'},
+ thesis:{t:'Thesis',what:'The reason behind a bet, written down before the outcome is known.',why:'From Greek, "a thing laid down": a claim you put on the table to be tested.',ex:'"I\'m taking an umbrella because the radar shows rain moving east." You can check that later.'},
+ reasons:{t:'Reason scoreboard',what:'Each trade\'s reasons carry a label (rates, fear, earnings, momentum, news). This counts how often each kind of reason turned out right.',why:'Over months it shows which kinds of thinking actually work, separate from luck in the money.',ex:'A coach tracking which plays score, not just whether the team won.'},
+ challenger:{t:'Challenger',what:'A new idea tested against the method the desk uses now, on years it never saw.',why:'Like a boxing challenger: it has to beat the champion, clearly, to take the title.',ex:'A new route to work only replaces your usual one if it\'s faster on most days, not just once.'},
+ basebuy:{t:'Buy and hold',what:'Simply owning the S&P and doing nothing.',why:'The yardstick every trading idea must beat, because it costs no effort.',ex:'Leaving money in a savings account: any clever plan has to beat it to be worth the trouble.'},
+ strain:{t:'Strain',what:'How unusual something is right now compared with its own last three years.',why:'Zero is normal; higher means more stress than usual.',ex:'Your heart rate compared with your own normal, not someone else\'s.'},
+};
+let S=null,T=null,NW=null,LN=null,CH=null,TODAY=null,O=null;
+
+/* text with [shown](term:key) links */
+function rich(s){return esc(s).replace(/\[([^\]]+)\]\(term:([a-z0-9_]+)\)/g,(m,a,k)=>`<button data-term="${k}">${a}</button>`)}
+
+/* word sheet */
+(function(){const s=document.createElement('div');s.id='sheet';s.setAttribute('role','dialog');s.setAttribute('aria-modal','true');s.setAttribute('aria-labelledby','sheet-t');
+ s.innerHTML='<div class="sh-back" data-close></div><div class="sh-card"><div class="sh-grip"></div><h3 id="sheet-t"></h3><p class="sh-what"></p><p class="sh-row"><b>Why it\'s called that</b><span class="sh-why"></span></p><p class="sh-row"><b>Everyday example</b><span class="sh-ex"></span></p><button class="sh-close" data-close>Got it</button></div>';
+ document.body.appendChild(s);let last=null;const close=()=>{s.classList.remove('on');last&&last.focus()};
+ s.addEventListener('click',e=>{if(e.target.closest('[data-close]'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('on'))close()});
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-term]');if(!b)return;const g=W[b.dataset.term]||(S&&S.words&&S.words[b.dataset.term]);if(!g)return;last=b;
+  s.querySelector('h3').textContent=g.t||'';s.querySelector('.sh-what').textContent=g.what||'';s.querySelector('.sh-why').textContent=g.why||'';s.querySelector('.sh-ex').textContent=g.ex||'';s.classList.add('on');s.querySelector('.sh-close').focus()});
+})();
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.dispatchEvent(new Event('show'))}}),{threshold:.2});
+document.querySelectorAll('.wx .ch').forEach(c=>io.observe(c));
+
+/* ---------- sky ---------- */
+const cv=$('wxCv'),cx=cv.getContext('2d');let V=20,drops=[],flash=0,run=false,vis=false;
+const lerp=(a,b,t)=>a+(b-a)*t,mix=(a,b,t)=>a.map((c,i)=>Math.round(lerp(c,b[i],t)));
+const mood=v=>v<18?'Calm':v<25?'Normal':v<30?'Stormy':'Storm warning';
+[[10,'10'],[18,'calm | normal'],[25,'stormy'],[30,'storm'],[45,'45']].forEach(([v,t])=>{const s=document.createElement('span');s.style.left=((v-10)/35*100)+'%';s.textContent=t;if(v===10)s.style.transform='none';if(v===45)s.style.transform='translateX(-100%)';$('wxTicks').appendChild(s)});
+const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);cv.width=r.width*d;cv.height=r.height*d;cx.setTransform(d,0,0,d,0,0)};
+function sky(){const w=cv.clientWidth,h=cv.clientHeight,t=Math.max(0,Math.min(1,(V-12)/26));
+ const g=cx.createLinearGradient(0,0,0,h);g.addColorStop(0,`rgb(${mix([86,156,240],[34,40,52],t)})`);g.addColorStop(1,`rgb(${mix([178,214,255],[78,86,100],t)})`);cx.fillStyle=g;cx.fillRect(0,0,w,h);
+ if(V<20){cx.globalAlpha=Math.max(0,(20-V)/10);cx.fillStyle='#ffe58a';cx.beginPath();cx.arc(w*.8,h*.28,28,0,7);cx.fill();cx.globalAlpha=1}
+ const n=Math.round(2+t*7);for(let i=0;i<n;i++){const x=(i*137+performance.now()*.006*(1+i%3))%(w+160)-80,y=18+(i*53)%Math.max(40,h*.45),r=34+(i%3)*14;
+  cx.fillStyle=`rgba(${mix([255,255,255],[60,66,78],t)},${.55+t*.35})`;cx.beginPath();cx.arc(x,y,r,0,7);cx.arc(x+r*.9,y+6,r*.8,0,7);cx.arc(x-r*.8,y+8,r*.7,0,7);cx.fill()}
+ const want=Math.max(0,Math.round((V-17)*10));while(drops.length<want)drops.push({x:Math.random()*w,y:Math.random()*h,s:6+Math.random()*6});drops.length=Math.min(drops.length,want);
+ cx.strokeStyle='rgba(210,225,255,.55)';cx.lineWidth=1.2;cx.beginPath();drops.forEach(d=>{cx.moveTo(d.x,d.y);cx.lineTo(d.x-2,d.y+d.s*1.6);if(!RM){d.y+=d.s;d.x-=.6;if(d.y>h){d.y=-10;d.x=Math.random()*w}}});cx.stroke();
+ if(V>=30&&!RM){if(Math.random()<.006*(V-29))flash=1;if(flash>0){cx.fillStyle=`rgba(255,255,255,${flash*.5})`;cx.fillRect(0,0,w,h);flash-=.08}}}
+const loop=()=>{if(!vis){run=false;return}sky();requestAnimationFrame(loop)};
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis&&!run&&!RM){run=true;loop()}else if(RM)sky()}).observe(cv);
+new ResizeObserver(()=>{size();sky()}).observe(cv);
+function setV(v){V=+v;$('wxV').textContent=V.toFixed(1);$('wxM').textContent=mood(V);const d=V/Math.sqrt(252);$('wxO1').textContent='±'+d.toFixed(1)+'%';$('wxO2').textContent='±$'+fmt(10*d);if(RM)sky()}
+$('wxS').addEventListener('input',e=>setV(e.target.value));
+$('wxBack').addEventListener('click',()=>{const v=liveVix();$('wxS').value=v;setV(v)});
+
+/* ---------- numbers of the day ---------- */
+function liveVix(){const c=[S&&{d:S.date,v:S.vix},TODAY&&{d:TODAY.date,v:TODAY.vix},O&&{d:O.as_of,v:O.weather&&O.weather.vix}].filter(x=>x&&x.v);c.sort((a,b)=>a.d<b.d?1:-1);return c.length?c[0].v:20}
+
+function hero(){
+ if(!S){$('wxHead').textContent='Today\'s story is not written yet.';return}
+ $('wxDate').textContent=`Market weather · ${DOW(S.date)}${S.kind==='morning'?', before the open':', after the close'}`;
+ const he=esc(S.headline||'');$('wxHead').innerHTML=S.headline_em?he.replace(esc(S.headline_em),`<em>${esc(S.headline_em)}</em>`):he;
+ if(S.spx&&S.spx_prev){const tgt=1000*S.spx/S.spx_prev;$('wxMoney').innerHTML=`<span>$1,000 in the <button data-term="sp500">S&amp;P 500</button> the day before is now</span> <b id="wxCnt">$1,000</b>`;
+  const el=$('wxCnt');if(RM)el.textContent='$'+fmt(tgt);else{const t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1600),e=1-Math.pow(1-k,3);el.textContent='$'+fmt(1000+(tgt-1000)*e);if(k<1)requestAnimationFrame(st)};setTimeout(()=>requestAnimationFrame(st),300)}}
+ $('wxFresh').textContent=`Written ${S.made_at?new Date(S.made_at).toLocaleString('en-US',{timeZone:'America/Toronto',weekday:'short',hour:'numeric',minute:'2-digit'})+' Toronto':''}${S.by?' by the '+S.by:''}. Facts and my reads are labelled.`;
+ const v=liveVix();$('wxS').value=v;setV(v);
+ if(S.vix&&S.vix_prev){const up=S.vix>S.vix_prev;$('skyH').textContent=up?'Fear has a price, and it rose':'Fear has a price, and it eased';
+  $('skyP').innerHTML=`The <button data-term="vix">fear gauge</button> went from ${fmt(S.vix_prev,1)} to ${fmt(S.vix,1)}. Drag it to see what each level means.`}
+}
+function recap(){const R=(S&&S.recap)||[];const box=$('wxDays');
+ if(!R.length){box.innerHTML='';$('wxDayWhy').textContent='No recap yet.';return}
+ box.innerHTML=R.map((r,i)=>`<button data-i="${i}" class="${r.chg_pct>=0?'up':'dn'}" aria-pressed="false">${esc(r.label||SHORT(r.date))}<b>${sg(r.chg_pct)}</b>${r.close?fmt(r.close):''}</button>`).join('');
+ const pick=i=>{box.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));$('wxDayWhy').innerHTML=rich(R[i].why||'')};
+ box.onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};pick(R.length-1)}
+function chain(){const C=(S&&S.chain)||[];
+ $('wxChain').innerHTML=C.map((c,i)=>`<li data-n="${i+1}"><span class="pill ${c.kind==='fact'?'p-f':'p-r'}">${c.kind==='fact'?'Fact':'My read'}</span>${rich(c.text)}${c.note?`<small>${rich(c.note)}</small>`:''}</li>`).join('')||'<li data-n="–">No story yet.</li>';
+ $('wxClue').innerHTML=S&&S.clue?rich(S.clue):'';if(S&&S.wind_title)$('windH').textContent=S.wind_title}
+const playChain=()=>{const L=[...document.querySelectorAll('#wxChain li')];L.forEach(l=>l.classList.remove('lit'));L.forEach((l,i)=>setTimeout(()=>l.classList.add('lit'),RM?0:i*600))};
+$('wxPlay').onclick=playChain;let cd=false;$('c-wind').addEventListener('show',()=>{if(!cd){cd=true;setTimeout(playChain,400)}});
+function evts(list,el,empty){el.innerHTML=(list||[]).map(e=>`<li><span class="tm">${esc(e.time||e.when||'')}</span><span>${rich(e.what)}${e.why?`<small>${rich(e.why)}</small>`:''}</span></li>`).join('')||`<li><span></span><span class="empty">${empty}</span></li>`}
+
+/* ---------- next week ---------- */
+function nextweek(){
+ if(!NW||NW.error){$('nwP').textContent='The next-week card will appear after the nightly build.';return}
+ let px=NW.spx,asof=NW.as_of,xv=NW.gauge_value,gauge=NW.gauge;
+ const t=TODAY&&TODAY.date>NW.as_of?TODAY:null;
+ if(t&&t.spx){px=t.spx;asof=t.date;if(t.vix9d){xv=t.vix9d;gauge='VIX9D'}else if(t.vix&&!/VIX9D$/.test(gauge)){xv=t.vix}}
+ const s5=NW.k*xv/100*Math.sqrt(5/252),sd=NW.k*xv/100/Math.sqrt(252),lo=px*Math.exp(-1.2816*s5),hi=px*Math.exp(1.2816*s5);
+ const N=x=>{const a=Math.abs(x)/Math.SQRT2,k=1/(1+.3275911*a),y=1-(((((1.061405429*k-1.453152027)*k)+1.421413741)*k-.284496736)*k+.254829592)*k*Math.exp(-a*a);return .5*(1+(x<0?-y:y))};
+ const p2=1-Math.pow(1-2*N(-.02/sd),5);
+ $('nwP').innerHTML=`From ${fmt(px)} on ${SHORT(asof)}, the S&amp;P's <button data-term="range">80% range</button> five trading days out is <b>${fmt(lo)} to ${fmt(hi)}</b>. Built from the <button data-term="vix9d">9-day VIX</button> (${fmt(xv,1)}), shrunk by its own record: it usually prices swings about ${Math.round((1-NW.k)*100)}% too big.`;
+ const L=Math.min(lo*.985),R=hi*1.015,x=v=>((v-L)/(R-L)*100).toFixed(1)+'%';
+ $('nwBar').innerHTML=`<div class="ln"></div><div class="bd" style="left:${x(lo)};width:calc(${x(hi)} - ${x(lo)})"></div><div class="now" style="left:${x(px)}"></div><span style="left:${x(lo)}">${fmt(lo)}</span><span style="left:${x(px)};top:-4px">now ${fmt(px)}</span><span style="left:${x(hi)}">${fmt(hi)}</span>`;
+ $('nw1').textContent='±'+(s5*100).toFixed(1)+'%';$('nw2').textContent=pc(p2);
+ const r=NW.record&&NW.record['2019'];$('nw3').textContent=r?pc(r.all.rate):'–';
+ const ad=r&&r.after_drop,old=NW.old_method&&NW.old_method['2019'];
+ $('nwNote').innerHTML=`Tested on 2019-2026, years it never trained on: the range held ${r?pc(r.all.rate):'–'} of the time (aim 80%)${old?`; the page's old way held ${pc(old.all)}`:''}. ${NW.after_drop?`<b>This is a week after a ${Math.abs(NW.week_move_pct).toFixed(1)}% drop.</b> After weeks like that, it held ${ad?pc(ad.rate):'–'} (${ad?ad.n:'–'} cases); the old way held ${old&&old.after_drop!=null?pc(old.after_drop):'–'}.`:''} The odds of a 2%+ day were honest too: it said ${r?pc(r.p2_said):'–'}, it happened ${r?pc(r.p2_happened):'–'}.${gauge!=='VIX9D'?' Today the 9-day VIX file was stale, so the 30-day VIX stands in.':''}`;
+}
+
+/* ---------- thesis and track record ---------- */
+const lastOpen=()=>T&&T.items?[...T.items].reverse().find(i=>!i.result):null;
+const lastDone=()=>T&&T.items?[...T.items].reverse().find(i=>i.result):null;
+function reasons(it){return `<ul class="why">${(it.reasons||[]).map(r=>{const u=safeUrl(r.url);return `<li>${rich(r.text)} ${r.tag?`<span class="tg">${esc(r.tag)}</span>`:''}${r.source?`<br><span class="small">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}${r.checked?' · checked '+esc(r.checked):''}</span>`:''}${r.held?`<br><span class="small">Held up? <b>${esc(r.held)}</b></span>`:''}</li>`}).join('')}</ul>`}
+function thesis(){const it=lastOpen(),box=$('wxThesis');
+ if(!it){box.innerHTML=`<p class="empty">The first paper trade with its reasons is written by the close run${T&&T.start?' starting '+SHORT(T.start):''}. Until then there's nothing open.</p>`;return}
+ const ck=S&&S.thesis_check&&S.thesis_for===it.for?S.thesis_check:null;
+ box.innerHTML=`<div class="thesis"><p class="small" style="margin:0">Decided ${SHORT(it.date)} at the close · held until the close of ${SHORT(it.for)}</p>
+  <p class="call ${it.call}">${it.call==='long'?'Long':'Short'} <button data-term="spy">SPY</button>${it.prob?` · ${pc(it.prob)} sure`:''}</p>
+  <p class="big" style="margin:0">${rich(it.thesis||'')}</p>${reasons(it)}
+  <p class="wrong"><b>What would prove it wrong:</b> ${rich(it.wrong_if||'')}</p>
+  ${ck?`<p class="chk ${ck.status==='holds'?'':'bad'}"><b>Morning check: ${esc(ck.status)}.</b> ${rich(ck.why||'')}</p>`:''}</div>`}
+function money(v){return (v<0?'−$':'+$')+fmt(Math.abs(v))}
+function record(){
+ const it=lastDone(),y=$('wxYest');
+ if(it){const r=it.result;y.innerHTML=`<p class="big">${SHORT(it.for)}: I was <b>${it.call}</b>. SPY ${sg(r.spy_pct,2)}. The reason ${r.reason_held==='yes'?'held up':r.reason_held==='no'?'was wrong':'partly held'}${(r.reason_held==='no'&&r.pnl>=0)||(r.reason_held==='yes'&&r.pnl<0)?' (the money and the reason disagree, so luck played a part)':''}.</p>
+  <div class="res"><div class="${r.pnl>=0?'g':'r'}"><b>${money(r.pnl)}</b>made that day</div><div><b>$${fmt(r.value)}</b>book value</div><div><b>${T.curve&&T.curve.length?money(T.curve.at(-1).book-T.curve.at(-1).spy):'–'}</b>vs <button data-term="basebuy">buy and hold</button></div></div>
+  ${r.lesson?`<p class="ex"><b>Lesson</b>${rich(r.lesson)}</p>`:''}`}
+ else y.innerHTML=`<p class="empty">No graded trades yet. The book starts with $${fmt((T&&T.start_value)||10000)} on paper${T&&T.start?' on '+SHORT(T.start):''}; the first grade appears the evening after the first trade.</p>`;
+ drawTrk();
+ const items=(T&&T.items||[]).filter(i=>i.result).slice(-30).reverse();
+ $('wxList').innerHTML=items.map(i=>`<details><summary><span>${SHORT(i.for)} · ${i.call}</span><b class="${i.result.pnl>=0?'g':'r'}">${money(i.result.pnl)}</b></summary><p class="big" style="margin:6px 0">${rich(i.thesis||'')}</p>${reasons(i)}<p class="small">Wrong if: ${rich(i.wrong_if||'')}. Outcome: SPY ${sg(i.result.spy_pct,2)}, reason ${esc(i.result.reason_held)}. ${rich(i.result.why||'')}</p></details>`).join('');
+ // reason scoreboard
+ const tally={};(T&&T.items||[]).forEach(i=>(i.reasons||[]).forEach(r=>{if(!r.tag||!r.held)return;const t=tally[r.tag]||(tally[r.tag]={n:0,ok:0});t.n++;t.ok+=r.held==='yes'?1:r.held==='partly'?.5:0}));
+ const ks=Object.keys(tally).sort((a,b)=>tally[b].n-tally[a].n);
+ $('wxSB').innerHTML=ks.length?ks.map(k=>{const t=tally[k];return `<div><span>${esc(k)}</span><span class="t"><i style="width:${t.ok/t.n*100}%"></i></span><span class="num">${Math.round(t.ok/t.n*100)}% of ${t.n}</span></div>`}).join('')+`<p class="small" style="margin:2px 0 0">${ks.some(k=>tally[k].n>=20)?'':'Too few graded reasons to trust any of these yet; about 20 each is where it starts to mean something.'}</p>`:'<p class="empty">Fills in as trades are graded.</p>';
+}
+function drawTrk(){const svg=$('wxTrk'),C=(T&&T.curve)||[];const w=svg.clientWidth,h=svg.clientHeight;
+ svg.parentNode.style.display=C.length<2?'none':'';if(C.length<2){$('trkCap').textContent='The chart starts after two trading days.';return}
+ const L=46,R=8,Tp=10,B=22,vals=C.flatMap(c=>[c.book,c.spy]),lo=Math.min(...vals),hi=Math.max(...vals),pad=(hi-lo)*.1||50;
+ const x=i=>L+i*(w-L-R)/(C.length-1),y=v=>Tp+(hi+pad-v)*(h-Tp-B)/(hi-lo+2*pad);
+ const line=(k,col,dash)=>`<polyline points="${C.map((c,i)=>x(i)+','+y(c[k])).join(' ')}" fill="none" stroke="${col}" stroke-width="2.2" ${dash?'stroke-dasharray="5 5"':''} stroke-linejoin="round"/>`;
+ let s='';[lo,hi].forEach(v=>s+=`<text x="${L-6}" y="${y(v)+4}" text-anchor="end">$${fmt(v)}</text>`);
+ s+=`<text x="${L}" y="${h-4}">${SHORT(C[0].date)}</text><text x="${w-R}" y="${h-4}" text-anchor="end">${SHORT(C.at(-1).date)}</text>`;
+ s+=line('spy','#a9bed3',true)+line('book','#ff7a3d');svg.innerHTML=s;
+ const e=C.at(-1);$('trkCap').innerHTML=`<span style="color:#ff7a3d">━</span> paper book $${fmt(e.book)} · <span style="color:#a9bed3">╍</span> simply holding the S&amp;P $${fmt(e.spy)}. Honest note: in tests since 2019, no daily signal beat simply holding.`}
+new ResizeObserver(drawTrk).observe($('wxTrk'));
+
+/* ---------- learning ---------- */
+const LS=['It writes down a forecast and a paper trade with its reasons before the market moves.','It waits: a day for the trade, a week for the range, a month for the weather.','It checks what really happened, using official closing prices.','It compares its score with a simple rule anyone could use, like "always own the S&P".','Only ideas that beat the simple rule, in years they never trained on, earn trust. The rest go on the bench and get retested every Sunday. Rule changes always wait for your yes.'];
+let li=-1;const lsp=[...document.querySelectorAll('#wxLoop span')];
+const lnext=()=>{li=(li+1)%5;lsp.forEach((s,i)=>s.classList.toggle('on',i===li));$('wxLcap').textContent=LS[li]};$('wxLnext').onclick=lnext;lnext();
+function learnBox(){
+ const l=LN&&LN.lessons&&LN.lessons.at(-1);
+ if(l){const ww=(l.went_wrong||[]).slice(0,2),hh=(l.held||[]).slice(0,1);
+  $('wxLesson').innerHTML=`<span class="small">Grading the forecast made ${SHORT(l.about)}:</span><br>${hh.map(x=>'✓ '+esc(x)).join('<br>')}${ww.length?'<br>'+ww.map(x=>'✗ '+esc(x)).join('<br>'):''}<br><span class="small">${l.proposal&&l.proposal.rule?'Proposed rule, waiting for your yes: '+esc(l.proposal.rule):esc((l.proposal&&l.proposal.why)||'')}</span>`}
+ else $('wxLesson').textContent='Tonight\'s lesson appears after the nightly build.';
+ if(!CH||!CH.contests){$('chNote').textContent='The first challenger round runs on Sunday.';$('wxCh').innerHTML='';return}
+ const nm={range:'Next week\'s range',call:'Daily paper call'},V={wins:'Wins: asks you',loses:'Loses',ties:'Tie',incumbent:'Today\'s method'};
+ $('chNote').textContent=`Tested on 2019-2026 and on both halves of it. Last run ${(CH.built_utc||'').slice(0,10)}. ${CH.proposals&&CH.proposals.length?CH.proposals.length+' winner(s) waiting for your yes.':'No challenger beat today\'s methods clearly, so nothing changes.'}`;
+ $('wxCh').innerHTML=Object.entries(CH.contests).map(([c,res])=>`<tr><td colspan="2" style="color:var(--calm);font-weight:600;padding-top:10px">${nm[c]||esc(c)}</td></tr>`+Object.values(res).map(r=>`<tr><td>${esc(r.label)}</td><td class="v"><span class="vw ${esc(r.verdict)}">${V[r.verdict]||esc(r.verdict)}</span></td></tr>`).join('')).join('');
+}
+function watch(){const w=S&&S.watch;$('watchH').textContent=w?w.title:'';$('watchP').innerHTML=w?rich(w.text):'';
+ const src=(S&&S.sources)||[];$('wxSrc').innerHTML=src.length?'Sources: '+src.map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)}).join(' · '):''}
+
+function render(){hero();recap();chain();evts(S&&S.today,$('wxToday'),'No big events listed.');evts(S&&S.next_days,$('wxNext'),'Nothing big on the calendar.');nextweek();thesis();record();learnBox();watch()}
+
+async function boot(){
+ const [s,t,o,c]=await Promise.all([getJSON('story.json'),getJSON('trades.json'),getJSON('oracle.json'),getJSON('challenger.json')]);
+ S=s;T=t;O=o;NW=o&&o.nextweek;LN=o&&o.learn;CH=c;render();
+ try{const db=await timeout(window.claude?.use?.('db'),9000);if(!db)return;
+  const get=async p=>{try{const d=await timeout(db.doc(p).get(),8000);return d&&d.exists?d.data():null}catch(e){return null}};
+  const [ds,dt,dl,dd]=await Promise.all([get('godseye/story'),get('godseye/trades'),get('godseye/latest'),get('godseye/today')]);
+  let ch=false;
+  if(ds&&(!S||(ds.date+(ds.made_at||''))>(S.date+(S.made_at||'')))){S=ds;ch=true}
+  if(dt&&(!T||(dt.updated||'')>(T.updated||''))){T=dt;ch=true}
+  if(dd){TODAY=dd;ch=true}
+  if(dl){try{const L=JSON.parse(dl.json||'{}');if(L.oracle&&(!O||L.oracle.as_of>=O.as_of)){O=L.oracle;if(L.oracle.nextweek)NW=L.oracle.nextweek;if(L.oracle.learn)LN=L.oracle.learn;ch=true}if(L.challenger&&(!CH||L.challenger.built_utc>CH.built_utc)){CH=L.challenger;ch=true}}catch(e){}}
+  if(ch)render()}catch(e){}
 }
 boot();
 }
