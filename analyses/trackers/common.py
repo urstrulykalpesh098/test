@@ -1,5 +1,5 @@
 """Shared helpers for the Eye View trackers (credit, policy). Standard library only."""
-import os, statistics as st, time, urllib.error, urllib.request
+import http.client, os, statistics as st, time, urllib.error, urllib.request
 
 UA = "eyeview-desk/1.0 (research script)"  # FRED stalls on browser-like agents
 # SEC asks automated clients for a descriptive User-Agent with a contact address. Set SEC_USER_AGENT to your own.
@@ -14,7 +14,8 @@ def get(url, timeout=40, tries=3, ua=UA):
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code < 500 or i == tries - 1: raise
-        except urllib.error.URLError:
+        except (urllib.error.URLError, http.client.HTTPException, OSError):
+            # URLError, dropped connections (RemoteDisconnected) and timeouts all get the retry
             if i == tries - 1: raise
         time.sleep(2 * (i + 1))
 

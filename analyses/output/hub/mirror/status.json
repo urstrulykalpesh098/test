@@ -8,9 +8,10 @@
    "last_line": "  gap: Direxion funds (SPXL, SPXS, TNA, TZA, SOXL, SOXS) are missing: direxion.com refuses automated requests. Single-stock leveraged ETFs are not covered."
   },
   "credit": {
-   "ok": false,
-   "seconds": 420,
-   "last_line": "timed out after 420s"
+   "ok": true,
+   "seconds": 134,
+   "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run",
+   "rerun_utc": "2026-12-11T17:05Z"
   },
   "auctions": {
    "ok": true,

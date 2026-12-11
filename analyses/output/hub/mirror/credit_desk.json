@@ -1,50 +1,136 @@
 {
  "meta_credit": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "HY OAS",
+    "as_of": "2026-12-10",
+    "last": 3.76,
+    "chg_5": 28.0,
+    "chg_20": 56.0,
+    "pctile_3y": 98,
+    "z_3y": 2.3
    },
    "BAMLH0A1HYBB": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "BB OAS",
+    "as_of": "2026-12-10",
+    "last": 2.27,
+    "chg_5": 23.0,
+    "chg_20": 44.0,
+    "pctile_3y": 96,
+    "z_3y": 2.0
    },
    "BAMLH0A3HYC": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "CCC OAS",
+    "as_of": "2026-12-10",
+    "last": 13.81,
+    "chg_5": 31.0,
+    "chg_20": 67.0,
+    "pctile_3y": 99,
+    "z_3y": 3.28
    },
    "BAMLC0A0CM": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "IG OAS",
+    "as_of": "2026-12-10",
+    "last": 0.97,
+    "chg_5": 4.0,
+    "chg_20": 8.0,
+    "pctile_3y": 89,
+    "z_3y": 1.21
    },
    "BAMLC0A4CBBB": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "BBB OAS",
+    "as_of": "2026-12-10",
+    "last": 1.21,
+    "chg_5": 4.0,
+    "chg_20": 10.0,
+    "pctile_3y": 90,
+    "z_3y": 1.24
    },
    "NFCI": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "Chicago Fed NFCI",
+    "as_of": "2026-12-04",
+    "last": -0.422,
+    "chg_5": 0.0,
+    "chg_20": 0.1,
+    "pctile_3y": 71,
+    "z_3y": 0.41
    },
    "STLFSI4": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "St. Louis Fed stress index",
+    "as_of": "2026-12-04",
+    "last": -0.4519,
+    "chg_5": 0.1,
+    "chg_20": 0.2,
+    "pctile_3y": 47,
+    "z_3y": -0.27
    },
    "DCPF3M": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "3m AA financial CP",
+    "as_of": "2026-12-09",
+    "last": 4.16,
+    "chg_5": -28.0,
+    "chg_20": 8.0,
+    "pctile_3y": 48,
+    "z_3y": 0.28
    },
    "DTB3": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "3m T-bill",
+    "as_of": "2026-12-09",
+    "last": 4.26,
+    "chg_5": 4.0,
+    "chg_20": 20.0,
+    "pctile_3y": 65,
+    "z_3y": -0.07
    },
    "IORB": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "IORB",
+    "as_of": "2026-12-11",
+    "last": 4.15,
+    "chg_5": 25.0,
+    "chg_20": 25.0,
+    "pctile_3y": 60,
+    "z_3y": 0.33
    },
    "EFFR": {
-    "error": "RemoteDisconnected: Remote end closed connection without response"
+    "label": "EFFR",
+    "as_of": "2026-12-10",
+    "last": 4.14,
+    "chg_5": 25.0,
+    "chg_20": 26.0,
+    "pctile_3y": 41,
+    "z_3y": -0.38
+   },
+   "CCC minus BB": {
+    "label": "CCC minus BB",
+    "as_of": "2026-12-10",
+    "last": 11.540000000000001,
+    "chg_5": 8.0,
+    "chg_20": 23.0,
+    "pctile_3y": 99,
+    "z_3y": 3.13
+   },
+   "CP minus T-bill": {
+    "label": "CP minus T-bill",
+    "as_of": "2026-12-09",
+    "last": -0.09999999999999964,
+    "chg_5": -32.0,
+    "chg_20": -17.0,
+    "pctile_3y": 1,
+    "z_3y": -1.76
    }
   },
   "funding": {
    "sofr": {
-    "as_of": "2026-12-09",
-    "rate": 3.91,
-    "p1": 3.85,
-    "p99": 3.99,
-    "volume_bn": 3255,
-    "p99_minus_p1_bp": 14
+    "as_of": "2026-12-10",
+    "rate": 4.15,
+    "p1": 3.95,
+    "p99": 4.23,
+    "volume_bn": 3303,
+    "p99_minus_p1_bp": 28,
+    "minus_iorb_bp": 0,
+    "days_above_iorb_20": 0
    },
    "rrp_last_usd": 2645000000,
    "srf_max_2w_usd": 41668000000
@@ -302,25 +388,61 @@
    "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
   },
   "divergence": {
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "now": {
+    "as_of": "2026-12-10",
+    "hy_widen_20_bp": 46,
+    "spx": 7046.57,
+    "spx_off_60d_high_pct": -9.88,
+    "firing": false
+   },
+   "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
+   "sample": {
+    "from": "2023-12-12",
+    "to": "2026-12-10",
+    "days": 752,
+    "fire_days": 16,
+    "episodes": 2,
+    "episode_dates": [
+     "2025-10-13",
+     "2026-09-28"
+    ]
+   },
+   "after_episodes": {
+    "5d": {
+     "n": 2,
+     "avg_pct": 1.19,
+     "pct_down": 0
+    },
+    "20d": {
+     "n": 2,
+     "avg_pct": 1.29,
+     "pct_down": 50
+    }
+   },
+   "all_days": {
+    "5d": {
+     "n": 747,
+     "avg_pct": 0.31,
+     "pct_down": 41
+    },
+    "20d": {
+     "n": 732,
+     "avg_pct": 1.25,
+     "pct_down": 31
+    }
+   },
+   "source": [
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+    "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500"
+   ]
   },
   "flags": [
+   "HY spread +56bp in 20 days (to 3.76%)",
+   "HY spread at 98th pct of 3y range: wide",
    "Standing repo facility used: up to $41.7B in 2 weeks",
    "4 registration withdrawals on 2026-12-04"
   ],
   "gaps": [
-   "FRED BAMLH0A0HYM2: RemoteDisconnected: Remote end closed connection without response",
-   "FRED BAMLH0A1HYBB: RemoteDisconnected: Remote end closed connection without response",
-   "FRED BAMLH0A3HYC: RemoteDisconnected: Remote end closed connection without response",
-   "FRED BAMLC0A0CM: RemoteDisconnected: Remote end closed connection without response",
-   "FRED BAMLC0A4CBBB: RemoteDisconnected: Remote end closed connection without response",
-   "FRED NFCI: RemoteDisconnected: Remote end closed connection without response",
-   "FRED STLFSI4: RemoteDisconnected: Remote end closed connection without response",
-   "FRED DCPF3M: RemoteDisconnected: Remote end closed connection without response",
-   "FRED DTB3: RemoteDisconnected: Remote end closed connection without response",
-   "FRED IORB: RemoteDisconnected: Remote end closed connection without response",
-   "FRED EFFR: RemoteDisconnected: Remote end closed connection without response",
-   "divergence: RemoteDisconnected: Remote end closed connection without response",
    "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
    "Deals priced wide vs talk: not published free; EDGAR counts show activity only",
    "FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
@@ -333,20 +455,22 @@
   ]
  },
  "day_credit": {
-  "hy_oas": null,
-  "ig_oas": null,
-  "ccc_oas": null,
-  "spread_as_of": null,
-  "nfci": null,
-  "stlfsi": null,
-  "sofr_minus_iorb_bp": null,
+  "hy_oas": 3.76,
+  "ig_oas": 0.97,
+  "ccc_oas": 13.81,
+  "spread_as_of": "2026-12-10",
+  "nfci": -0.422,
+  "stlfsi": -0.4519,
+  "sofr_minus_iorb_bp": 0,
   "rw_count": 4,
   "b5_ratio": 0.59,
-  "divergence_firing": null,
+  "divergence_firing": false,
   "flags": [
+   "HY spread +56bp in 20 days (to 3.76%)",
+   "HY spread at 98th pct of 3y range: wide",
    "Standing repo facility used: up to $41.7B in 2 weeks",
    "4 registration withdrawals on 2026-12-04"
   ]
  },
- "mirror_built_utc": "2026-12-10T21:17Z"
+ "mirror_built_utc": "2026-12-11T17:05Z"
 }
