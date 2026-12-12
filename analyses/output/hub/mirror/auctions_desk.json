@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-10",
   "recent": [
@@ -245,7 +245,29 @@
     "size_usd": 8000000000.0
    }
   },
-  "upcoming": [],
+  "upcoming": [
+   {
+    "date": "2026-12-22",
+    "type": "Bond",
+    "term": "19-Year 11-Month",
+    "size_usd": null,
+    "announced": "2026-12-17"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "Note",
+    "term": "1-Year 10-Month",
+    "size_usd": null,
+    "announced": "2026-12-17"
+   },
+   {
+    "date": "2026-12-23",
+    "type": "Note",
+    "term": "4-Year 10-Month",
+    "size_usd": null,
+    "announced": "2026-12-17"
+   }
+  ],
   "flags": [],
   "gaps": [
    "Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
@@ -259,5 +281,5 @@
   "held": [],
   "flags": []
  },
- "mirror_built_utc": "2026-12-11T12:06Z"
+ "mirror_built_utc": "2026-12-12T12:24Z"
 }

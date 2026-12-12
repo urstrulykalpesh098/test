@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -68,25 +68,25 @@
    },
    "DCPF3M": {
     "label": "3m AA financial CP",
-    "as_of": "2026-12-09",
-    "last": 4.16,
-    "chg_5": -28.0,
-    "chg_20": 8.0,
-    "pctile_3y": 48,
-    "z_3y": 0.28
+    "as_of": "2026-12-10",
+    "last": 4.36,
+    "chg_5": 18.0,
+    "chg_20": 31.0,
+    "pctile_3y": 62,
+    "z_3y": 0.4
    },
    "DTB3": {
     "label": "3m T-bill",
-    "as_of": "2026-12-09",
-    "last": 4.26,
-    "chg_5": 4.0,
-    "chg_20": 20.0,
-    "pctile_3y": 65,
-    "z_3y": -0.07
+    "as_of": "2026-12-10",
+    "last": 4.25,
+    "chg_5": 3.0,
+    "chg_20": 13.0,
+    "pctile_3y": 63,
+    "z_3y": -0.09
    },
    "IORB": {
     "label": "IORB",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "last": 4.15,
     "chg_5": 25.0,
     "chg_20": 25.0,
@@ -113,12 +113,12 @@
    },
    "CP minus T-bill": {
     "label": "CP minus T-bill",
-    "as_of": "2026-12-09",
-    "last": -0.09999999999999964,
-    "chg_5": -32.0,
-    "chg_20": -17.0,
-    "pctile_3y": 1,
-    "z_3y": -1.76
+    "as_of": "2026-12-10",
+    "last": 0.11000000000000032,
+    "chg_5": 15.0,
+    "chg_20": 6.0,
+    "pctile_3y": 57,
+    "z_3y": -0.11
    }
   },
   "funding": {
@@ -132,7 +132,7 @@
     "minus_iorb_bp": 0,
     "days_above_iorb_20": 0
    },
-   "rrp_last_usd": 2645000000,
+   "rrp_last_usd": 376000000,
    "srf_max_2w_usd": 41668000000
   },
   "deals": {
@@ -472,5 +472,5 @@
    "4 registration withdrawals on 2026-12-04"
   ]
  },
- "mirror_built_utc": "2026-12-11T17:05Z"
+ "mirror_built_utc": "2026-12-12T12:24Z"
 }
