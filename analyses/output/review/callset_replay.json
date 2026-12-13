@@ -1,0 +1,113 @@
+{
+ "period": [
+  "2010-02-04",
+  "2026-12-09"
+ ],
+ "updown": {
+  "up_rate": 0.5444,
+  "n": 4238,
+  "brier_054": 0.2481,
+  "brier_050": 0.25
+ },
+ "bands": {
+  "rule5_v5": {
+   "held": 0.7947,
+   "n": 4238,
+   "width_pct": 2.433,
+   "interval_score": 3.4996
+  },
+  "vix_formula": {
+   "held": 0.9033,
+   "n": 4238,
+   "width_pct": 2.973,
+   "interval_score": 3.5698
+  },
+  "hybrid": {
+   "held": 0.8568,
+   "n": 4238,
+   "width_pct": 2.659,
+   "interval_score": 3.4513
+  }
+ },
+ "bands_since_2023": {
+  "rule5_v5": {
+   "held": 0.7895,
+   "n": 988,
+   "width_pct": 2.213,
+   "interval_score": 3.2577
+  },
+  "vix_formula": {
+   "held": 0.9028,
+   "n": 988,
+   "width_pct": 2.826,
+   "interval_score": 3.3232
+  },
+  "hybrid": {
+   "held": 0.8543,
+   "n": 988,
+   "width_pct": 2.474,
+   "interval_score": 3.2075
+  }
+ },
+ "prob_for_rule5_band": {
+  "flat80": 0.1632,
+  "formula": 0.1766,
+  "half": 0.1605,
+  "by_era": {
+   "2010-14": {
+    "flat80": 0.1638,
+    "formula": 0.1744,
+    "held": 0.794,
+    "n": 1236
+   },
+   "2015-19": {
+    "flat80": 0.1697,
+    "formula": 0.1848,
+    "held": 0.784,
+    "n": 1258
+   },
+   "2020-22": {
+    "flat80": 0.1471,
+    "formula": 0.1608,
+    "held": 0.821,
+    "n": 756
+   },
+   "2023-26": {
+    "flat80": 0.1663,
+    "formula": 0.181,
+    "held": 0.789,
+    "n": 988
+   }
+  },
+  "when_formula_90plus": {
+   "n": 102,
+   "held": 0.98,
+   "formula_said": 0.939
+  }
+ },
+ "power": {
+  "sd_per_day": 0.1,
+  "rows": [
+   {
+    "edge": 0.005,
+    "days_needed": null,
+    "years": null
+   },
+   {
+    "edge": 0.01,
+    "days_needed": 1000,
+    "years": 4.0
+   },
+   {
+    "edge": 0.02,
+    "days_needed": 250,
+    "years": 1.0
+   },
+   {
+    "edge": 0.04,
+    "days_needed": 60,
+    "years": 0.2
+   }
+  ]
+ }
+}

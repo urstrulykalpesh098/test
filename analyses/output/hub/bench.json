@@ -1,0 +1,460 @@
+{
+ "built_utc": "2026-12-10T22:18Z",
+ "what": "Benched, never deleted; re-checked weekly on data each part never trained on.",
+ "items": [
+  {
+   "id": "link:fed_bs>rrp",
+   "kind": "map link",
+   "name": "Fed balance sheet to Reverse repo cushion",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.01, 2023-on r 0.2 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:fed_bs>repo",
+   "kind": "map link",
+   "name": "Fed balance sheet to Repo funding",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r -0.04, 2023-on r 0.02 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:rrp>repo",
+   "kind": "map link",
+   "name": "Reverse repo cushion to Repo funding",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.02, 2023-on r 0.06 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:auctions>repo",
+   "kind": "map link",
+   "name": "Treasury auctions to Repo funding",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:auctions>yields",
+   "kind": "map link",
+   "name": "Treasury auctions to 10y Treasury yield",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:fed_rate>yields",
+   "kind": "map link",
+   "name": "Fed policy rate to 10y Treasury yield",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.08, 2023-on r -0.03 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:oil>infl",
+   "kind": "map link",
+   "name": "Oil to Inflation expectations",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.05, 2023-on r 0.23 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:infl>yields",
+   "kind": "map link",
+   "name": "Inflation expectations to 10y Treasury yield",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.14, 2023-on r 0.04 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:yields>real",
+   "kind": "map link",
+   "name": "10y Treasury yield to Real yields",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.15, 2023-on r 0.15 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:real>ndx",
+   "kind": "map link",
+   "name": "Real yields to Nasdaq",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r -0.06, 2023-on r 0.08 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:yields>spx",
+   "kind": "map link",
+   "name": "10y Treasury yield to S&P 500",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r -0.1, 2023-on r 0.11 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:yields>dollar",
+   "kind": "map link",
+   "name": "10y Treasury yield to US dollar",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.05, 2023-on r 0.05 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:repo>fincond",
+   "kind": "map link",
+   "name": "Repo funding to Financial conditions",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.44, 2023-on r 0.05 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:fincond>credit",
+   "kind": "map link",
+   "name": "Financial conditions to Corporate credit",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r None, 2023-on r 0.15 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:credit>spx",
+   "kind": "map link",
+   "name": "Corporate credit to S&P 500",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r None, 2023-on r -0.05 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:credit>vol",
+   "kind": "map link",
+   "name": "Corporate credit to VIX curve",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r None, 2023-on r -0.07 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:vol>spx",
+   "kind": "map link",
+   "name": "VIX curve to S&P 500",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.07, 2023-on r -0.13 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:vol>positioning",
+   "kind": "map link",
+   "name": "VIX curve to Futures positioning",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:positioning>spx",
+   "kind": "map link",
+   "name": "Futures positioning to S&P 500",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:margin>spx",
+   "kind": "map link",
+   "name": "Margin debt to S&P 500",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:ndx>etf",
+   "kind": "map link",
+   "name": "Nasdaq to ETF flows",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:etf>ndx",
+   "kind": "map link",
+   "name": "ETF flows to Nasdaq",
+   "status": "bench",
+   "test": "theory only: no data test possible yet",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:dollar>cad",
+   "kind": "map link",
+   "name": "US dollar to Canada (USD/CAD)",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r -0.08, 2023-on r 0.07 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:oil>cad",
+   "kind": "map link",
+   "name": "Oil to Canada (USD/CAD)",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r -0.03, 2023-on r 0.09 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "link:spx>cad",
+   "kind": "map link",
+   "name": "S&P 500 to Canada (USD/CAD)",
+   "status": "bench",
+   "test": "warns ahead: before 2023 r 0.17, 2023-on r 0.32 (needs 0.20 then 0.15, same sign)",
+   "return_if": "Returns to the main map by itself when it warns ahead in the held-out check."
+  },
+  {
+   "id": "signal:after_down_day",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: after down day",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.00104, 0.00078]; paper 9.7%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "signal:after_big_drop",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: after big drop",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.0006, 0.00041]; paper 1.8%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "signal:vix_curve",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: vix curve",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.00046, 0.00032]; paper 1.6%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "signal:trend_200d",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: trend 200d",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.00017, 9e-05]; paper 12.1%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "signal:vix_25",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: vix 25",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.0002, 0.00014]; paper 12.0%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "signal:five_day_slide",
+   "kind": "daily signal",
+   "name": "Daily up/down signal: five day slide",
+   "status": "bench",
+   "test": "2023-on: Brier gap vs 'up 54%' [-0.00027, 0.00048]; paper 7.8%/yr vs holding 17.8%",
+   "return_if": "Brier gap interval above zero AND the paper book beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_2:1",
+   "kind": "shock rule",
+   "name": "After spx down 2: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.056% (t 0.44); 2023-on -0.614% on 13 events; book 15.3%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_2:5",
+   "kind": "shock rule",
+   "name": "After spx down 2: hold double for 5 days",
+   "status": "bench",
+   "test": "train excess 0.193% (t 0.73); 2023-on 1.107% on 13 events; book 22.6%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_2:20",
+   "kind": "shock rule",
+   "name": "After spx down 2: hold double for 20 days",
+   "status": "bench",
+   "test": "train excess 0.598% (t 1.22); 2023-on 1.0% on 12 events; book 22.9%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_3:1",
+   "kind": "shock rule",
+   "name": "After spx down 3: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.37% (t 1.4); 2023-on -0.474% on 3 events; book 17.1%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_3:5",
+   "kind": "shock rule",
+   "name": "After spx down 3: hold double for 5 days",
+   "status": "bench",
+   "test": "train excess 0.1% (t 0.17); 2023-on 1.967% on 3 events; book 19.2%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_down_3:20",
+   "kind": "shock rule",
+   "name": "After spx down 3: step aside for 20 days",
+   "status": "bench",
+   "test": "train excess -0.801% (t -0.68); 2023-on None% on 2 events; book 16.5%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:slide_5d_5:1",
+   "kind": "shock rule",
+   "name": "After slide 5d 5: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.425% (t 1.67); 2023-on -3.032% on 3 events; book 14.8%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:slide_5d_5:5",
+   "kind": "shock rule",
+   "name": "After slide 5d 5: hold double for 5 days",
+   "status": "bench",
+   "test": "train excess 0.678% (t 1.3); 2023-on 0.432% on 3 events; book 17.8%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:slide_5d_5:20",
+   "kind": "shock rule",
+   "name": "After slide 5d 5: hold double for 20 days",
+   "status": "bench",
+   "test": "train excess 0.48% (t 0.55); 2023-on None% on 2 events; book 20.8%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_jump_20:1",
+   "kind": "shock rule",
+   "name": "After vix jump 20: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.335% (t 2.11); 2023-on 0.048% on 14 events; book 17.9%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_jump_20:5",
+   "kind": "shock rule",
+   "name": "After vix jump 20: step aside for 5 days",
+   "status": "bench",
+   "test": "train excess -0.012% (t -0.03); 2023-on 0.798% on 14 events; book 13.0%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_jump_20:20",
+   "kind": "shock rule",
+   "name": "After vix jump 20: step aside for 20 days",
+   "status": "bench",
+   "test": "train excess -0.625% (t -0.88); 2023-on 0.608% on 13 events; book 12.9%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_cross_30:1",
+   "kind": "shock rule",
+   "name": "After vix cross 30: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.428% (t 1.35); 2023-on -0.291% on 4 events; book 17.2%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_cross_30:5",
+   "kind": "shock rule",
+   "name": "After vix cross 30: hold double for 5 days",
+   "status": "bench",
+   "test": "train excess 1.284% (t 2.02); 2023-on 2.282% on 4 events; book 20.3%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:vix_cross_30:20",
+   "kind": "shock rule",
+   "name": "After vix cross 30: hold double for 20 days",
+   "status": "bench",
+   "test": "train excess 0.157% (t 0.14); 2023-on 6.571% on 3 events; book 25.8%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_1y_high:1",
+   "kind": "shock rule",
+   "name": "After spx 1y high: hold double for 1 days",
+   "status": "bench",
+   "test": "train excess 0.016% (t 0.55); 2023-on -0.044% on 52 events; book 17.9%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_1y_high:5",
+   "kind": "shock rule",
+   "name": "After spx 1y high: step aside for 5 days",
+   "status": "bench",
+   "test": "train excess -0.063% (t -0.79); 2023-on -0.124% on 52 events; book 14.5%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "shock:spx_1y_high:20",
+   "kind": "shock rule",
+   "name": "After spx 1y high: step aside for 20 days",
+   "status": "bench",
+   "test": "train excess -0.399% (t -1.96); 2023-on -0.462% on 52 events; book 12.8%/yr",
+   "return_if": "t of 2+ before 2023, same sign after, and beats holding on return and Sharpe, then Rk decides."
+  },
+  {
+   "id": "oracle:dd5",
+   "kind": "forecast",
+   "name": "5% drop odds from the model",
+   "status": "bench",
+   "test": "2019-26 skill vs history's rate 0.004, 95% interval [-0.00552, 0.00621]",
+   "return_if": "Skill above 2% with the interval clear of zero in the weekly backtest; until then the page shows history's rate."
+  },
+  {
+   "id": "oracle:up",
+   "kind": "forecast",
+   "name": "Direction from the model",
+   "status": "bench",
+   "test": "2019-26 skill vs history's rate 0.0, 95% interval [0.0, 0.0]",
+   "return_if": "Skill above 2% with the interval clear of zero in the weekly backtest; until then the page shows history's rate."
+  },
+  {
+   "id": "monday_guess",
+   "kind": "desk part",
+   "name": "Monday Guess (Sunday forecast for Monday)",
+   "why": "Benched by Rk 10 Dec 2026: Brier 0.356 on 18 calls, worse than a coin flip.",
+   "return_if": "Needs Rk: a Sunday view would have to beat 'up 54%' on 20+ new weekend calls in a shadow test.",
+   "status": "bench",
+   "test": "benched by decision"
+  },
+  {
+   "id": "lab_analysts",
+   "kind": "desk part",
+   "name": "Seven one-feature lab analysts",
+   "why": "Archived 26 Nov 2026: none beat the up-rate over 1,951 days.",
+   "return_if": "nightly.py --with-analysts re-runs them; return if one beats the base rate on new data.",
+   "status": "bench",
+   "test": "benched by decision"
+  },
+  {
+   "id": "trend_day_shrink",
+   "kind": "rule",
+   "name": "Trend-day shrink (rule 4)",
+   "why": "Suspended 26 Nov 2026: its edge came from labelling calls with hindsight.",
+   "return_if": "The Sunday review may propose it again if it wins on prior-day labels over 20+ days.",
+   "status": "bench",
+   "test": "benched by decision"
+  },
+  {
+   "id": "lessons_L2_L4",
+   "kind": "lesson",
+   "name": "Lessons L2, L3, L4",
+   "why": "Retired 29 Nov 2026 (under 50% after 8 uses, or replaced by rules 2 and 5).",
+   "return_if": "A new miss autopsy candidate with chance under 0.05 that repeats on new calls.",
+   "status": "bench",
+   "test": "benched by decision"
+  }
+ ],
+ "changes": [],
+ "history": [
+  {
+   "at": "2026-12-10T22:18Z",
+   "bench": 55,
+   "active": 0,
+   "candidates": [],
+   "changes": []
+  }
+ ]
+}

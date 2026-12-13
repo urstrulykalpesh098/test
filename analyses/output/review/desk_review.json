@@ -1,0 +1,320 @@
+{
+ "n": 153,
+ "brier_all": 0.2256,
+ "coin": 0.25,
+ "before_v29": {
+  "brier": 0.2461,
+  "n": 123
+ },
+ "since_v29": {
+  "brier": 0.1417,
+  "n": 30
+ },
+ "close_since_v29": {
+  "brier": 0.1013,
+  "n": 21
+ },
+ "by_run": {
+  "briefing": {
+   "brier": 0.196,
+   "n": 7,
+   "hit_rate": 0.714
+  },
+  "close": {
+   "brier": 0.1814,
+   "n": 75,
+   "hit_rate": 0.613
+  },
+  "event": {
+   "brier": 0.2359,
+   "n": 9,
+   "hit_rate": 0.444
+  },
+  "monday": {
+   "brier": 0.3556,
+   "n": 18,
+   "hit_rate": 0.333
+  },
+  "preopen": {
+   "brier": 0.2452,
+   "n": 28,
+   "hit_rate": 0.321
+  },
+  "preview": {
+   "brier": 0.2642,
+   "n": 8,
+   "hit_rate": 0.5
+  },
+  "sim": {
+   "brier": 0.2541,
+   "n": 8,
+   "hit_rate": 0.375
+  }
+ },
+ "by_kind": {
+  "bigmove": {
+   "brier": 0.2319,
+   "n": 7,
+   "hit_rate": 0.286
+  },
+  "event": {
+   "brier": 0.2682,
+   "n": 9,
+   "hit_rate": 0.778
+  },
+  "other": {
+   "brier": 0.09,
+   "n": 1,
+   "hit_rate": 1.0
+  },
+  "range": {
+   "brier": 0.2073,
+   "n": 21,
+   "hit_rate": 0.714
+  },
+  "stock": {
+   "brier": 0.2133,
+   "n": 14,
+   "hit_rate": 0.5
+  },
+  "threshold": {
+   "brier": 0.2221,
+   "n": 42,
+   "hit_rate": 0.333
+  },
+  "updown": {
+   "brier": 0.2341,
+   "n": 34,
+   "hit_rate": 0.412
+  },
+  "vix": {
+   "brier": 0.2305,
+   "n": 25,
+   "hit_rate": 0.68
+  }
+ },
+ "by_kind_before": {
+  "bigmove": {
+   "brier": 0.3125,
+   "n": 2,
+   "hit_rate": 0.5
+  },
+  "event": {
+   "brier": 0.2634,
+   "n": 6,
+   "hit_rate": 0.833
+  },
+  "other": {
+   "brier": 0.09,
+   "n": 1,
+   "hit_rate": 1.0
+  },
+  "range": {
+   "brier": 0.2962,
+   "n": 14,
+   "hit_rate": 0.571
+  },
+  "stock": {
+   "brier": 0.2073,
+   "n": 13,
+   "hit_rate": 0.462
+  },
+  "threshold": {
+   "brier": 0.2221,
+   "n": 42,
+   "hit_rate": 0.333
+  },
+  "updown": {
+   "brier": 0.234,
+   "n": 27,
+   "hit_rate": 0.333
+  },
+  "vix": {
+   "brier": 0.3046,
+   "n": 18,
+   "hit_rate": 0.556
+  }
+ },
+ "by_kind_since": {
+  "bigmove": {
+   "brier": 0.1996,
+   "n": 5,
+   "hit_rate": 0.2
+  },
+  "event": {
+   "brier": 0.2777,
+   "n": 3,
+   "hit_rate": 0.667
+  },
+  "range": {
+   "brier": 0.0295,
+   "n": 7,
+   "hit_rate": 1.0
+  },
+  "stock": {
+   "brier": 0.2916,
+   "n": 1,
+   "hit_rate": 1.0
+  },
+  "updown": {
+   "brier": 0.2345,
+   "n": 7,
+   "hit_rate": 0.714
+  },
+  "vix": {
+   "brier": 0.04,
+   "n": 7,
+   "hit_rate": 1.0
+  }
+ },
+ "calibration": [
+  {
+   "bin": "0-30%",
+   "n": 29,
+   "said": 0.195,
+   "happened": 0.31
+  },
+  {
+   "bin": "30-50%",
+   "n": 43,
+   "said": 0.396,
+   "happened": 0.419
+  },
+  {
+   "bin": "50-70%",
+   "n": 30,
+   "said": 0.552,
+   "happened": 0.433
+  },
+  {
+   "bin": "70-85%",
+   "n": 48,
+   "said": 0.789,
+   "happened": 0.708
+  },
+  {
+   "bin": "85-100%",
+   "n": 3,
+   "said": 0.867,
+   "happened": 1.0
+  }
+ ],
+ "calibration_before": [
+  {
+   "bin": "0-30%",
+   "n": 29,
+   "said": 0.195,
+   "happened": 0.31
+  },
+  {
+   "bin": "30-50%",
+   "n": 35,
+   "said": 0.394,
+   "happened": 0.4
+  },
+  {
+   "bin": "50-70%",
+   "n": 22,
+   "said": 0.558,
+   "happened": 0.364
+  },
+  {
+   "bin": "70-85%",
+   "n": 35,
+   "said": 0.78,
+   "happened": 0.6
+  },
+  {
+   "bin": "85-100%",
+   "n": 2,
+   "said": 0.875,
+   "happened": 1.0
+  }
+ ],
+ "forecasters_since_v29": {
+  "prob": {
+   "brier": 0.1013,
+   "n": 21
+  },
+  "prob_raw": {
+   "brier": 0.1048,
+   "n": 21
+  },
+  "prob_adj": {
+   "brier": 0.1021,
+   "n": 7
+  },
+  "prob_base": {
+   "brier": 0.0953,
+   "n": 21
+  },
+  "prob_sim": {
+   "brier": 0.145,
+   "n": 14
+  }
+ },
+ "range_final_vs_formula": {
+  "gap": 0.0179,
+  "lo": 0.0135,
+  "hi": 0.0227,
+  "share_a_worse": 1.0,
+  "n": 7,
+  "days": 7
+ },
+ "updown_base_vs_sim": {
+  "gap": -0.0436,
+  "lo": -0.1059,
+  "hi": 0.023,
+  "share_a_worse": 0.114,
+  "n": 7,
+  "days": 7
+ },
+ "flips": [
+  {
+   "id": "ev-2026-12-01-ISM-above",
+   "raw": 0.55,
+   "final": 0.46,
+   "happened": 1,
+   "raw_was_right": true
+  },
+  {
+   "id": "mb27-up",
+   "raw": 0.52,
+   "final": 0.45,
+   "happened": 1,
+   "raw_was_right": true
+  },
+  {
+   "id": "mb27-vix",
+   "raw": 0.65,
+   "final": 0.42,
+   "happened": 1,
+   "raw_was_right": true
+  }
+ ],
+ "ranges_before": {
+  "held": 8,
+  "n": 14
+ },
+ "ranges_since": {
+  "held": 7,
+  "n": 7
+ },
+ "vix_before": {
+  "held": 7,
+  "n": 13
+ },
+ "vix_since": {
+  "held": 7,
+  "n": 7
+ },
+ "updown_before": {
+  "up_calls_over_50": 11,
+  "came_true": 4
+ },
+ "replay_range_formula": {
+  "desk": 0.0295,
+  "formula": 0.0115,
+  "n": 7
+ }
+}

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Market Deck: guess, then see</title>
+<meta name="claude:search" content="A swipeable deck of full-screen cards about the US stock market's week ahead, a companion to the Market Weather daily story. Set your own range for next week and compare it with the forecast, guess the odds of a big day, learn the fear-gauge rule of thumb with a slider, tap through the week's calendar (wholesale prices, retail sales, Micron's results, options expiry), spin a time machine to meet a past day like today, flip God's Eye View's report card, and learn one new word. Guesses are scored; every finance word opens a plain explanation of what it means and why it's called that.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a sharp friend getting you ready for the week: "here's what could happen, guess first"
+   IDEA Weather tells what happened; the Deck gets you ready for what's next, by playing
+   PICTURE glowing full-screen cards you swipe; every card is one toy: drag, slide, tap, flip, spin
+   COLOUR each card its own light (a soft mesh of two hues on near-black); white type; mint = right, coral = miss
+   TYPE Space Grotesk 700 for questions and big numbers, 500 for text
+   LAYOUT one card fills the phone; on a wide screen it sits centred like a phone */
+:root{color-scheme:light dark;--bg:light-dark(#ecebe6,#08080b);--ink:#fff;--soft:rgb(255 255 255 / .74);--glass:rgb(255 255 255 / .1);--gl2:rgb(255 255 255 / .18);--ok:#7cf0b4;--no:#ff9a7a;--acc:#ffd36b;--card:#16161c;--line:rgb(255 255 255 / .25);--sheet:light-dark(#ffffff,#1b1b22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);font:17px/1.45 "Space Grotesk",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+#sheet{--ink:light-dark(#141418,#f3f3f5);--line:light-dark(#ddd,#333);--acc:light-dark(#b8420f,#ffb36b);--bg:light-dark(#fff,#1b1b22)}
+.app{position:relative;height:100svh;max-width:500px;margin:0 auto;display:flex;flex-direction:column}
+@media(min-width:700px){.app{height:min(100svh - 32px,920px);margin:16px auto}.deck{border-radius:30px;box-shadow:0 30px 80px rgb(0 0 0 / .35)}}
+.bars{display:flex;gap:4px;padding:10px 14px;position:absolute;top:0;left:0;right:0;z-index:5;pointer-events:none}
+.bars i{flex:1;height:3px;border-radius:3px;background:rgb(255 255 255 / .28);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff;transition:width .35s}
+.deck{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;padding:40px 22px 18px;color:var(--ink);overflow-y:auto;overflow-x:hidden;isolation:isolate;background:#0b0b10}
+.card::before{content:"";position:absolute;inset:-20%;z-index:-1;background:var(--mesh);filter:blur(10px);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,-3%) scale(1.06)}}
+.lab{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:8px 0 0;display:flex;justify-content:space-between}
+h2{font-size:clamp(26px,7.2vw,34px);line-height:1.08;letter-spacing:-.02em;margin:10px 0 12px;font-weight:700;text-wrap:balance}
+p{margin:0 0 10px}
+.soft{color:var(--soft);font-size:15px}
+.card [data-term]{border-bottom-color:var(--acc);color:inherit}
+.glass{background:var(--glass);border:1px solid rgb(255 255 255 / .14);border-radius:18px;padding:14px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.big{font-size:clamp(58px,17vw,86px);font-weight:700;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.btn{min-height:52px;border-radius:16px;border:0;background:#fff;color:#111;font:inherit;font-weight:700;font-size:17px;padding:0 18px;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}.btn.ghost{background:var(--gl2);color:#fff}
+.btn:disabled{opacity:.6;cursor:default}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
+.nav .btn{min-height:48px;border-radius:99px;padding:0 22px;font-size:16px}
+.nav .back{min-width:48px;padding:0}
+.score{font-size:13.5px;color:var(--soft)}
+.reveal{display:none}.reveal.on{display:block;animation:up .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.verdict{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:99px;margin-bottom:8px}
+.verdict.ok{background:var(--ok);color:#043}.verdict.no{background:var(--no);color:#4a1200}
+.k0{--mesh:radial-gradient(60% 50% at 20% 20%,#ff6b2c 0,transparent 70%),radial-gradient(60% 60% at 85% 70%,#7b2cff 0,transparent 70%),#0d0b1a}
+.k1{--mesh:radial-gradient(70% 50% at 80% 10%,#1aa0ff 0,transparent 70%),radial-gradient(60% 50% at 10% 90%,#00d2a8 0,transparent 70%),#06131d}
+.k2{--mesh:radial-gradient(70% 50% at 15% 15%,#ff3d9a 0,transparent 70%),radial-gradient(60% 60% at 90% 85%,#6a3dff 0,transparent 70%),#140818}
+.k3{--mesh:radial-gradient(70% 55% at 85% 15%,#ffb02e 0,transparent 70%),radial-gradient(60% 50% at 10% 85%,#ff5a3d 0,transparent 70%),#170d05}
+.k4{--mesh:radial-gradient(70% 50% at 10% 10%,#19c48a 0,transparent 70%),radial-gradient(60% 50% at 90% 90%,#1e6dff 0,transparent 70%),#04140f}
+.k5{--mesh:radial-gradient(70% 55% at 85% 20%,#5b6cff 0,transparent 70%),radial-gradient(60% 50% at 10% 85%,#ff4d6d 0,transparent 70%),#0a0a1c}
+.k6{--mesh:radial-gradient(70% 50% at 20% 15%,#9b4dff 0,transparent 70%),radial-gradient(60% 55% at 85% 85%,#00d0ff 0,transparent 70%),#0d0716}
+.k7{--mesh:radial-gradient(70% 50% at 85% 10%,#3d8bff 0,transparent 70%),radial-gradient(70% 60% at 15% 95%,#3a4a6b 0,transparent 70%),#070b14}
+.k8{--mesh:radial-gradient(70% 50% at 15% 15%,#a6e22e 0,transparent 70%),radial-gradient(60% 50% at 90% 85%,#0f8a6e 0,transparent 70%),#08110a}
+.k9{--mesh:radial-gradient(70% 55% at 80% 15%,#ffcc4d 0,transparent 70%),radial-gradient(60% 50% at 10% 90%,#b0204e 0,transparent 70%),#160710}
+.k10{--mesh:radial-gradient(70% 55% at 50% 0%,#ff8a3d 0,transparent 70%),radial-gradient(60% 50% at 50% 100%,#ff3d6e 0,transparent 70%),#140a08}
+.k11{--mesh:radial-gradient(70% 50% at 85% 10%,#00c389 0,transparent 70%),radial-gradient(60% 55% at 10% 90%,#ffb02e 0,transparent 70%),#06120c}
+.trade{border-radius:18px;background:var(--glass);border:1px solid rgb(255 255 255 / .16);overflow:hidden}
+.trade>button{width:100%;display:flex;align-items:center;gap:12px;padding:12px 14px;background:none;border:0;color:#fff;font:inherit;text-align:left;cursor:pointer;min-height:60px}
+.trade .tag{flex:none;font-size:12px;font-weight:700;letter-spacing:.08em;padding:5px 9px;border-radius:99px;background:#fff;color:#0a3a26}
+.trade .tag.pend{background:var(--acc);color:#4a3000}
+.trade .nm{flex:1;font-weight:600}.trade .nm small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.trade .chev{font-size:24px;transition:transform .3s}.trade.open .chev{transform:rotate(90deg)}
+.tbody{display:none;padding:0 14px 14px}.trade.open .tbody{display:block;animation:up .35s both}
+.tabs{display:flex;gap:6px;margin:0 0 10px}
+.tabs button{flex:1;min-height:40px;border-radius:12px;border:1px solid rgb(255 255 255 / .2);background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:#111}
+.tp p{font-size:15.5px}
+.lvl{position:relative;height:190px;margin:18px 0 6px}
+.lvl .ln{position:absolute;left:0;right:0;height:0;border-top:2px solid;font-size:12px}
+.lvl .ln span{position:absolute;bottom:2px;background:rgb(0 0 0 / .45);padding:1px 6px;border-radius:6px;white-space:nowrap}
+.lvl .ln span:first-child{left:0}.lvl .ln span:last-child{right:0}
+.risk{height:12px;border-radius:8px;background:rgb(255 255 255 / .16);overflow:hidden;margin:4px 0 10px}
+.risk i{display:block;height:100%;width:0;background:var(--no);transition:width 1s}
+/* cover stack */
+.stack{position:relative;height:190px;margin:18px 0 8px}
+.stack div{position:absolute;left:50%;top:10px;width:62%;height:160px;border-radius:20px;background:var(--glass);border:1px solid rgb(255 255 255 / .2);backdrop-filter:blur(6px);display:flex;align-items:flex-end;padding:12px;font-weight:600;font-size:15px;transform-origin:50% 120%;animation:fan 1.2s cubic-bezier(.2,.8,.2,1) both}
+.stack div:nth-child(1){transform:translateX(-50%) rotate(-14deg);--r:-14deg;animation-delay:.1s}
+.stack div:nth-child(2){transform:translateX(-50%) rotate(-5deg);--r:-5deg;animation-delay:.2s}
+.stack div:nth-child(3){transform:translateX(-50%) rotate(5deg);--r:5deg;animation-delay:.3s}
+.stack div:nth-child(4){transform:translateX(-50%) rotate(14deg);--r:14deg;animation-delay:.4s;background:rgb(255 255 255 / .2)}
+@keyframes fan{from{transform:translateX(-50%) rotate(0) translateY(30px);opacity:0}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.chips span{font-size:13px;padding:5px 10px;border-radius:99px;background:var(--glass);border:1px solid rgb(255 255 255 / .16)}
+/* dual range */
+.axis{position:relative;height:96px;margin:18px 6px 4px}
+.axis .trk{position:absolute;left:0;right:0;top:44px;height:8px;border-radius:8px;background:rgb(255 255 255 / .16)}
+.axis .mine{position:absolute;top:44px;height:8px;border-radius:8px;background:#fff}
+.axis .fc{position:absolute;top:30px;height:36px;border-radius:12px;background:rgb(124 240 180 / .22);border:2px solid var(--ok);transform-origin:center;transform:scaleX(0);opacity:0;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.axis .fc.on{transform:none;opacity:1}
+.axis .now{position:absolute;top:22px;width:2px;height:52px;background:var(--acc)}
+.axis .now span{position:absolute;top:-20px;left:50%;transform:translateX(-50%);font-size:12px;white-space:nowrap;color:var(--acc);font-weight:600}
+.axis input{position:absolute;left:-14px;right:-14px;width:calc(100% + 28px);top:34px;height:28px;margin:0;pointer-events:none;-webkit-appearance:none;appearance:none;background:transparent}
+.axis input::-webkit-slider-runnable-track{background:transparent;height:28px}
+.axis input::-moz-range-track{background:transparent}
+.axis input::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:3px solid #1aa0ff;box-shadow:0 4px 14px rgb(0 0 0 / .4);cursor:grab}
+.axis input::-moz-range-thumb{pointer-events:auto;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #1aa0ff;cursor:grab}
+.axis .tk{position:absolute;top:76px;font-size:12px;color:var(--soft);transform:translateX(-50%)}
+.yours{display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-weight:600}
+.weeks{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:10px 0 4px}
+.weeks i{height:26px;border-radius:7px;background:rgb(255 255 255 / .14);transition:background .3s}
+.weeks i.in{background:var(--ok)}.weeks i.out{background:var(--no)}
+/* guess slider */
+.gs{width:100%;accent-color:#fff;height:40px}
+.gsv{font-size:46px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1}
+.hund{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin:10px 0}
+.hund i{height:16px;border-radius:3px;background:rgb(255 255 255 / .14);position:relative;overflow:hidden}
+.hund i.on{background:rgb(255 255 255 / .22)}
+.hund i.on::after{content:"";position:absolute;left:45%;width:10%;top:15%;bottom:15%;background:#fff;border-radius:2px}
+/* rule of thumb */
+.rt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.rt .glass b{display:block;font-size:34px;font-variant-numeric:tabular-nums;line-height:1.05}
+.rt .glass small{color:var(--soft);font-size:13px}
+.barz{display:flex;align-items:flex-end;gap:14px;height:110px;margin:6px 0 2px;padding:0 10px}
+.barz div{flex:1;border-radius:10px 10px 4px 4px;transition:height .5s cubic-bezier(.2,.8,.2,1);position:relative}
+.barz span{position:absolute;bottom:-22px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--soft)}
+/* week strip */
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:6px 0 12px}
+.days button{min-height:64px;border-radius:14px;border:1px solid rgb(255 255 255 / .16);background:var(--glass);color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 0;position:relative}
+.days button b{font-size:19px;line-height:1}
+.days button small{font-size:11px;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+.days button[aria-pressed=true]{background:#fff;color:#0b2a20}
+.days button[aria-pressed=true] small{color:#1a5a44}
+.days button i{position:absolute;bottom:6px;display:flex;gap:2px}
+.days button i u{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.85}
+.dayp h3{font-size:22px;margin:4px 0 2px}
+.dayp .when{font-size:13.5px;color:var(--soft);margin-bottom:8px}
+.dayp .why{border-left:3px solid var(--ok);padding-left:10px;margin-top:8px}
+/* choice */
+.opts{display:grid;gap:10px;margin:8px 0 14px}
+.opts button{min-height:56px;border-radius:16px;border:2px solid rgb(255 255 255 / .35);background:var(--glass);color:#fff;font:inherit;font-size:18px;font-weight:600;text-align:left;padding:0 18px;cursor:pointer;transition:background .2s,opacity .2s}
+.opts button.right{background:#fff;color:#111;border-color:#fff}
+.opts button.wrong{opacity:.45;text-decoration:line-through}
+.flow{display:flex;flex-direction:column;gap:6px;margin:6px 0}
+.flow div{padding:10px 12px;border-radius:12px;background:var(--glass);font-size:15.5px;opacity:0;transform:translateX(-14px);transition:opacity .4s,transform .4s}
+.flow div.on{opacity:1;transform:none}
+/* slot */
+.slot{height:64px;overflow:hidden;border-radius:16px;background:rgb(0 0 0 / .3);border:1px solid rgb(255 255 255 / .18);position:relative;margin:8px 0}
+.slot::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(0 0 0 / .45),transparent 30%,transparent 70%,rgb(0 0 0 / .45));pointer-events:none}
+.reel{will-change:transform}
+.reel div{height:64px;display:flex;flex-direction:column;justify-content:center;padding:0 16px;font-weight:600;font-size:17px;line-height:1.2}
+.reel div small{font-weight:500;color:var(--soft);font-size:12.5px}
+.twin svg{width:100%;height:auto;display:block}
+.twin .tags{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.twin .tags span{font-size:13.5px;padding:6px 10px;border-radius:10px;background:var(--glass);font-variant-numeric:tabular-nums}
+.tally{font-size:14px;color:var(--soft);min-height:20px}
+/* 35 dots */
+.d35{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:10px 0;max-width:300px}
+.d35 i{aspect-ratio:1;border-radius:50%;background:rgb(255 255 255 / .16);transition:background .25s,transform .25s}
+.d35 i.on{background:#7cc4ff;transform:scale(1.05)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair .glass b{display:block;font-size:28px}
+/* flip */
+.flips{display:grid;gap:10px;margin:6px 0}
+.flip{perspective:900px;height:118px;cursor:pointer;border:0;background:none;padding:0;color:inherit;font:inherit;text-align:left;width:100%}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;border-radius:18px;padding:12px 14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;border:1px solid rgb(255 255 255 / .16)}
+.flip .f{background:var(--glass)}
+.flip .b{transform:rotateY(180deg);background:rgb(255 255 255 / .92);color:#111}
+.flip .f small,.flip .b small{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.7}
+.flip .f b{font-size:21px}
+.flip .b p{margin:2px 0 0;font-size:14.5px;line-height:1.35}
+.flip .tap{font-size:12px;color:var(--soft);margin-top:2px}
+.st{display:inline-block;font-weight:700;font-size:12px;padding:2px 8px;border-radius:99px;margin-right:6px}
+.st.m{background:#ffd8cc;color:#7a1d00}.st.w{background:#fff0c2;color:#6a4b00}.st.h{background:#c9f6df;color:#0a5a36}
+.word{height:340px}
+.word .f b{font-size:clamp(40px,12vw,56px);line-height:1}
+.word .b{justify-content:flex-start;overflow:auto}
+.word .b h4{margin:2px 0 4px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.6}
+.word .b p{font-size:15.5px;margin:0 0 8px}
+/* watch */
+.todo{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:8px}
+.todo button{width:100%;min-height:54px;display:flex;align-items:center;gap:12px;text-align:left;border-radius:14px;border:1px solid rgb(255 255 255 / .16);background:var(--glass);color:#fff;font:inherit;font-size:15.5px;padding:8px 14px;cursor:pointer}
+.todo button i{flex:none;width:24px;height:24px;border-radius:8px;border:2px solid #fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+.todo button[aria-pressed=true] i{background:#fff;color:#111}
+.todo button[aria-pressed=true] span{opacity:.6;text-decoration:line-through}
+.links{display:grid;gap:8px}
+.links a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:16px;background:#fff;color:#111;font-weight:700;text-decoration:none}
+.links a.g{background:var(--gl2);color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,.card::before{animation:none!important;transition:none!important}}
+#sheet{position:fixed;inset:0;z-index:50;pointer-events:none}
+#sheet .sh-back{position:absolute;inset:0;background:rgb(0 0 0 / .35);opacity:0;transition:opacity .25s}
+#sheet .sh-card{position:absolute;left:50%;bottom:0;width:min(560px,100%);transform:translate(-50%,105%);transition:transform .32s cubic-bezier(.2,.8,.2,1);background:var(--sheet,var(--card));color:var(--ink);border-radius:22px 22px 0 0;padding:10px 22px max(22px,env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgb(0 0 0 / .25)}
+#sheet.on{pointer-events:auto}#sheet.on .sh-back{opacity:1}#sheet.on .sh-card{transform:translate(-50%,0)}
+.sh-grip{width:40px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 14px}
+#sheet h3{font-size:22px;margin:0 0 6px;line-height:1.2}
+.sh-what{font-size:17px;margin:0 0 14px;line-height:1.5}
+.sh-row{margin:0 0 12px;font-size:15.5px;line-height:1.5}
+.sh-row b{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:2px}
+.sh-close{width:100%;min-height:48px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);font:inherit;font-weight:600;font-size:16px;margin-top:6px;cursor:pointer}
+[data-term]{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;border-bottom:2px dotted var(--acc);line-height:inherit}
+@media(prefers-reduced-motion:reduce){#sheet .sh-card,#sheet .sh-back{transition:none}}
+
+</style>
+</head>
+<body>
+<div class="app">
+ <div class="bars" id="bars" aria-hidden="true"></div>
+ <div class="deck" id="deck">
+
+ <section class="card k0" aria-label="Cover">
+  <p class="lab"><span>Market Deck</span><span id="cvAsof"></span></p>
+  <h2 id="cvH">The week ahead, in cards</h2>
+  <p class="soft">Market Weather tells you what happened. This deck gets you ready for what could come next. Guess first, then see. Tap any underlined word to learn it.</p>
+  <div class="stack" aria-hidden="true"><div>My paper trades</div><div>Your range</div><div>A past twin</div><div>Report card</div></div>
+  <div class="chips" id="cvChips"></div>
+  <div class="nav"><span class="score" id="cvN"></span><button class="btn" data-next>Start</button></div>
+ </section>
+
+ <section class="card k11" id="c-book">
+  <p class="lab"><span>My paper trades</span><span>Tap a trade</span></p>
+  <h2 id="bh">My paper trades</h2>
+  <div class="rt"><div class="glass"><small>My paper book</small><b id="be">$10,000</b><small id="bed">start</small></div><div class="glass"><small>Just holding the S&amp;P (SPY)</small><b id="bs">$10,000</b><small id="bsd">start</small></div></div>
+  <p class="soft" style="font-size:14px;margin:0 0 8px">Pretend money, never advice. Each trade is written down with its reason <b>before</b> it happens, then graded. Beating plain holding is the bar.</p>
+  <div id="trades"></div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k1" id="c-range">
+  <p class="lab"><span>Your range</span><span>Guess</span></p>
+  <h2>Where will the S&amp;P be one week from now?</h2>
+  <p class="soft">Drag both handles. Make it wide enough that you'd be right about 8 weeks out of 10.</p>
+  <div class="axis" id="axis">
+   <div class="trk"></div><div class="mine" id="mine"></div><div class="fc" id="fc"></div>
+   <div class="now" id="now"><span id="nowL"></span></div>
+   <input type="range" id="lo" step="5" aria-label="Low end of your range">
+   <input type="range" id="hi" step="5" aria-label="High end of your range">
+  </div>
+  <div class="yours"><span id="ylo"></span><span id="yw" class="soft"></span><span id="yhi"></span></div>
+  <div style="margin-top:12px"><button class="btn" data-lock style="width:100%">Lock my range</button></div>
+  <div class="reveal">
+   <p style="margin-top:12px"><span class="verdict" id="rv"></span><br><strong id="rfc"></strong> <span id="rmsg"></span></p>
+   <div class="glass"><p style="margin:0 0 4px" id="rheld"></p><div class="weeks" id="weeks"></div><p class="soft" style="margin:0" id="rnote"></p></div><p class="soft" style="margin:0">Read its edges as soft, not walls.</p></div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k2" id="c-odds">
+  <p class="lab"><span>A big day</span><span>Guess</span></p>
+  <h2>Chance of at least one 2% day, up or down, in the next 5 trading days?</h2>
+  <p class="soft">2% of $1,000 is $20 in a single day.</p>
+  <div class="gsv"><span id="ov">25</span>%</div>
+  <input class="gs" id="os" type="range" min="0" max="100" value="25" aria-label="Your guess, in percent">
+  <button class="btn" data-lock style="width:100%">Lock my guess</button>
+  <div class="reveal">
+   <p style="margin-top:12px"><span class="verdict" id="ovd"></span><br><strong id="oans"></strong> <span id="omsg"></span></p>
+   <div class="hund" id="hund" aria-hidden="true"></div>
+   <p class="soft">Each block is one week; a white tick marks a week with a 2% day. On a calm week the chance is far lower.</p>
+  </div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k3">
+  <p class="lab"><span>A rule of thumb</span><span>Play</span></p>
+  <h2>Fear gauge ÷ 16 = the daily move people are paying for</h2>
+  <p class="soft">Why 16? There are about 256 trading days a year, and 16 × 16 = 256. Slide the gauge.</p>
+  <input class="gs" id="rs" type="range" min="10" max="45" step=".1" value="20" aria-label="Fear gauge level">
+  <div class="rt"><div class="glass"><small>Fear gauge</small><b id="r1">26.2</b></div><div class="glass"><small>÷ 16 = priced-in daily move</small><b id="r2">±1.6%</b></div></div>
+  <div class="barz" aria-hidden="true"><div id="bp" style="background:rgb(255 255 255 / .85)"><span>priced in</span></div><div id="ba" style="background:var(--acc)"><span>what usually came</span></div></div>
+  <p style="margin-top:28px" id="rtp">Real swings usually came in smaller than what was priced, about <b id="rk">0.8</b> of it (tested since 2012). Today that's about <b id="r3">±1.1%</b>, or <b id="r4">$11</b> on $1,000.</p>
+  <div class="glass soft" style="font-size:14.5px">Like insurance: buyers usually pay more than the damage, because no one knows which day the flood comes. That extra is what sellers of <button data-term="options">options</button> collect.</div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k4">
+  <p class="lab"><span>The week ahead</span><span>Tap a day</span></p>
+  <h2 id="wkH">The days that could move things</h2>
+  <div class="days" id="days" role="group" aria-label="Days"></div>
+  <div class="glass dayp" id="dayp" aria-live="polite"></div>
+  <p class="soft" style="font-size:13px;margin-top:8px">Dates from public calendars; they can shift. Times are Toronto time.</p>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k5" id="c-choice">
+  <p class="lab"><span>Cause and effect</span><span>Guess</span></p>
+  <h2 id="qQ"></h2>
+  <div class="opts" id="qO"></div>
+  <div class="reveal">
+   <p><strong id="qA"></strong> Follow the chain:</p>
+   <div class="flow" id="flow"></div>
+  </div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k6">
+  <p class="lab"><span>Time machine</span><span>Spin</span></p>
+  <h2>Meet a past twin of today</h2>
+  <p class="soft" id="twP"></p>
+  <div class="slot"><div class="reel" id="reel"></div></div>
+  <button class="btn" id="spin" style="width:100%">Spin the time machine</button>
+  <div class="twin" id="twin" style="margin-top:10px"></div>
+  <p class="tally" id="tally"></p>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k7" id="c-d35">
+  <p class="lab"><span>If fear crosses 30</span><span>Guess</span></p>
+  <h2 id="sQ"></h2>
+  <div class="gsv"><span id="dv">0</span> of <span id="dn">35</span></div>
+  <input class="gs" id="ds" type="range" min="0" max="35" value="17" aria-label="Your guess">
+  <button class="btn" data-lock style="width:100%">Lock my guess</button>
+  <div class="reveal">
+   <p style="margin-top:12px"><span class="verdict" id="dvd"></span><br><strong id="sA"></strong> Storms usually pass within a month.</p>
+   <div class="d35" id="d35" aria-hidden="true"></div>
+   <div class="pair"><div class="glass"><small class="soft">S&amp;P a month after a first cross</small><b id="s1"></b></div><div class="glass"><small class="soft">Any month, on average</small><b id="s2"></b></div></div>
+   <p class="soft" style="margin-top:8px" id="sN"></p>
+  </div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k8">
+  <p class="lab"><span>Report card</span><span>Tap to flip</span></p>
+  <h2>How God's Eye View's calls are doing</h2>
+  <div class="flips" id="flips"></div>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k9">
+  <p class="lab"><span>Word of the week</span><span>Tap to flip</span></p>
+  <button class="flip word" aria-label="Word of the week: tap to flip" id="wordF"></button>
+  <p class="soft" style="margin-top:12px" id="wordN"></p>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span class="score"></span><button class="btn" data-next>Next</button></div>
+ </section>
+
+ <section class="card k10" id="c-watch">
+  <p class="lab"><span>Your watch list</span><span>Tick as you go</span></p>
+  <div class="big" id="final">0/4</div>
+  <p class="soft" id="finalt">guesses right</p>
+  <ul class="todo" id="todo"></ul>
+  <div class="links"><a href="index.html#today">Read today's story: Market Weather</a><a class="g" href="index.html#weather">Open the observatory</a></div>
+  <p class="soft" style="font-size:12.5px;margin-top:10px" id="foot">For learning, not trade advice. Paper trades only. Ranges and odds come from God's Eye View's own tests on past data.</p>
+  <div class="nav"><button class="btn ghost back" data-prev aria-label="Previous card">‹</button><span></span><button class="btn" data-first>Start again</button></div>
+ </section>
+
+ </div>
+</div>
+<script>
+const G={
+
+ ppi:{t:"PPI, wholesale prices",what:"How much prices changed for what businesses pay: materials, parts, transport.",why:"Producer Price Index. Producers are the businesses that make things; an index is one number that sums up many prices.",ex:"If the bakery pays more for flour this month, your bread costs more next month. PPI is the flour price."},
+ retail:{t:"Retail sales",what:"How much Americans spent in shops, online and at restaurants last month.",why:"Retail comes from an old French word for cutting off a piece: selling in small pieces to people, not in bulk to businesses.",ex:"If people keep shopping even with prices high, the economy is strong, and the Fed has less reason to cut rates."},
+ witch:{t:"Triple witching",what:"The day three kinds of options and futures contracts on stocks and indexes all expire together.",why:"Three expiries at once, and 'witching hour' is folklore for the hour when strange things happen. The last hour of trading can get jumpy.",ex:"Like three exam deadlines on one day: everyone rushes to settle up, so the hallways get crowded."},
+ pv:{t:"Today's value of future money",what:"What money you'll get later is worth to you now, given what safe savings would pay in the meantime.",why:"Finance calls it 'present value': its value in the present. The rate used is called the 'discount rate' because future money is marked down, like a discount.",ex:"If the bank pays 5% a year, $100 promised in 10 years is worth only about $61 today, because $61 in the bank would grow to $100 by then."},
+ earn:{t:"Earnings report",what:"A company's report card for the last three months: sales, profit and what it expects next.",why:"Earnings is just another word for profit: what the company earned.",ex:"Micron makes memory chips for AI. If it says AI orders are still strong, today's chip scare may ease."},
+ options:{t:"Options",what:"Contracts that give the right, not the duty, to buy or sell something at a set price by a set date.",why:"You hold the 'option' to use it or let it go.",ex:"Paying a $100 deposit to hold a sofa at today's price for a month. If the price jumps, you use it. If not, you walk away."},
+ sp500:{t:"S&P 500",what:"One number that tracks 500 of the biggest US companies together.",why:"Named after Standard & Poor's, the company that picks the 500.",ex:"Like a class average: one score for how 500 students did today."},
+ nasdaq:{t:"Nasdaq",what:"A stock index heavy with tech companies like Apple, Nvidia and Microsoft.",why:"Named after the exchange where these stocks trade. It began as the National Association of Securities Dealers' quote system.",ex:"If the S&P 500 is the whole school, the Nasdaq is the computer club."},
+ vix:{t:"VIX, the fear gauge",what:"The price traders pay for protection against big S&P 500 moves over the next month, turned into one number.",why:"VIX stands for Volatility IndeX. Volatility just means how much prices jump around. The Cboe exchange calculates it.",ex:"Like flood insurance: when a storm is forecast, everyone wants a policy, so the price jumps."},
+ fed:{t:"The Fed",what:"America's central bank. It sets the base interest rate that most loans are built on.",why:"Short for Federal Reserve: federal because it serves the whole country, reserve because banks keep their spare money (reserves) there.",ex:"Like the landlord whose rent sets what everyone else on the street charges."},
+ infl:{t:"Inflation",what:"How fast prices rise. 3.7% means something that cost $100 a year ago costs about $103.70 now.",why:"From the Latin 'inflare', to blow up, like a balloon. Prices swell.",ex:"Your $5 coffee becomes $5.19 a year later."},
+ ten:{t:"10-year rate",what:"The interest the US government pays to borrow money for 10 years.",why:"The loan, called a bond, lasts 10 years. It sets the tone for mortgages and company loans.",ex:"On a scary day, people usually rush to lend to the safe government, so this rate falls. Today it didn't."},
+ bond:{t:"Bond",what:"A loan you give to a government or a company. They pay you interest and return your money later.",why:"An old word for a binding promise: the borrower is bound to pay you back.",ex:"Lending a friend $100 with a written promise of $105 next year."},
+ junk:{t:"Junk bonds",what:"Loans to companies with weaker finances, so they pay higher interest.",why:"Rating agencies grade them below 'investment grade'. The polite name is 'high yield', because they pay more.",ex:"Like a person with a shaky credit history paying a higher rate on a car loan."},
+ chips:{t:"Chip stocks",what:"Companies that design and make computer chips, like Nvidia and AMD.",why:"Named after the small silicon 'chips' cut from a wafer.",ex:"AI runs on chips, so when AI plans look shaky, chip makers feel it first."},
+ dc:{t:"AI data centre",what:"A huge building full of computers that train and run AI. They cost billions, mostly borrowed.",why:"A 'centre' where data is stored and processed.",ex:"Like building a factory on a loan before you've sold anything."},
+ range:{t:"80% range",what:"A band the price should land inside 8 days out of 10.",why:"80% is the share of days it's meant to catch.",ex:"A weather app saying 'between 10° and 16°' and being right 8 days in 10."},
+ strain:{t:"Strain",what:"How unusual the last four weeks are for something, compared with its own last three years.",why:"God's Eye View calls it 'pressure'. Zero is normal; higher means more strain than usual.",ex:"Like your heart rate compared with your own normal, not someone else's."},
+ storm:{t:"A storm (fear gauge past 30)",what:"God's Eye View's best forecast: the chance the fear gauge closes at 30 or higher within a month.",why:"Above 30 is when markets usually feel like a real storm, with daily swings near 2%.",ex:"A forecast that can't say sunny or rainy, but is good at saying whether a big storm is coming."}
+};
+function sheetInit(){
+ const s=document.createElement('div');s.id='sheet';s.setAttribute('role','dialog');s.setAttribute('aria-modal','true');s.setAttribute('aria-labelledby','sheet-t');
+ s.innerHTML='<div class="sh-back" data-close></div><div class="sh-card"><div class="sh-grip"></div><h3 id="sheet-t"></h3><p class="sh-what"></p><p class="sh-row"><b>Why it\'s called that</b><span class="sh-why"></span></p><p class="sh-row"><b>Everyday example</b><span class="sh-ex"></span></p><button class="sh-close" data-close>Got it</button></div>';
+ document.body.appendChild(s);
+ let last=null;
+ const close=()=>{s.classList.remove('on');if(last)last.focus()};
+ s.addEventListener('click',e=>{if(e.target.closest('[data-close]'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&s.classList.contains('on'))close()});
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-term]');if(!b)return;const g=G[b.dataset.term]||(window.SW||{})[b.dataset.term];if(!g)return;last=b;
+  s.querySelector('h3').textContent=g.t;s.querySelector('.sh-what').textContent=g.what;s.querySelector('.sh-why').textContent=g.why;s.querySelector('.sh-ex').textContent=g.ex;s.classList.add('on');s.querySelector('.sh-close').focus()});
+}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmt=(n,d=0)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sg=(v,d=1)=>(v>=0?'+':'−')+Math.abs(v).toFixed(d)+'%';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich=s=>esc(s).replace(/\[([^\]]+)\]\(term:([a-z0-9_]+)\)/g,(m,a,k)=>`<button data-term="${k}">${a}</button>`);
+const SHORT=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+const timeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+const getJSON=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+const Ncdf=x=>{const a=Math.abs(x)/Math.SQRT2,k=1/(1+.3275911*a),y=1-(((((1.061405429*k-1.453152027)*k)+1.421413741)*k-.284496736)*k+.254829592)*k*Math.exp(-a*a);return .5*(1+(x<0?-y:y))};
+G.thesis={t:'Thesis',what:'The reason behind a bet, written down before the outcome is known.',why:'From Greek, "a thing laid down": a claim put on the table to be tested.',ex:'"I\'m taking an umbrella because the radar shows rain moving east." You can check that later.'};
+G.spy={t:'SPY',what:'A fund that holds all 500 S&P stocks, bought and sold like one share.',why:'Its ticker, short for SPDR S&P 500 ETF ("spider").',ex:'A fruit basket: one purchase, 500 pieces of fruit.'};
+G.vix9d={t:'9-day VIX',what:'The fear gauge for the next 9 days instead of the next 30.',why:'Same recipe as the VIX, shorter window.',ex:'This week\'s weather forecast, not this month\'s.'};
+G.long={t:'Going long',what:'Owning something, so you make money if it goes up.',why:'You are "long" the thing you hold.',ex:'Buying a concert ticket hoping its resale price rises.'};
+G.short={t:'Going short',what:'Betting something will fall.',why:'You are "short" because you owe the thing you sold.',ex:'Selling a friend\'s bike for $300 today, planning to buy him the same model next week for $250.'};
+G.basebuy={t:'Buy and hold',what:'Simply owning the S&P and doing nothing.',why:'The yardstick every trading idea must beat.',ex:'Any clever plan has to beat leaving the money where it is.'};
+
+/* ---------- live data ---------- */
+async function load(){
+ let [O,S,T]=await Promise.all([getJSON('oracle.json'),getJSON('story.json'),getJSON('trades.json')]);let TD=null,db=null;
+ try{db=await timeout(window.claude?.use?.('db'),8000);if(db){const get=async p=>{try{const d=await timeout(db.doc(p).get(),7000);return d&&d.exists?d.data():null}catch(e){return null}};
+  const [ds,dt,dl,dd]=await Promise.all([get('godseye/story'),get('godseye/trades'),get('godseye/latest'),get('godseye/today')]);
+  if(ds&&(!S||(ds.date+(ds.made_at||''))>(S.date+(S.made_at||''))))S=ds;
+  if(dt&&(!T||(dt.updated||'')>(T.updated||'')))T=dt;TD=dd;
+  if(dl){try{const L=JSON.parse(dl.json||'{}');if(L.oracle&&(!O||L.oracle.as_of>=O.as_of))O=Object.assign({},O,L.oracle)}catch(e){}}}}catch(e){}
+ return {O,S:S||{},T:T||{items:[],curve:[]},TD,db};
+}
+
+function start(L){
+const {O,S,T,TD,db}=L;window.SW=S.words||{};
+const NW=(O&&O.nextweek)||{};const LN=(O&&O.learn)||{};
+const $=id=>document.getElementById(id);
+// today's numbers: the freshest of the close run's doc, the story and the model
+let px=NW.spx||S.spx||7000,vix=(O&&O.weather&&O.weather.vix)||S.vix||20,asof=NW.as_of||S.date||'',v9=NW.gauge==='VIX9D'?NW.gauge_value:null,chg=null;
+if(S.spx&&S.date>=asof){px=S.spx;vix=S.vix||vix;v9=S.vix9d||v9;chg=S.spx_prev?(S.spx/S.spx_prev-1)*100:null}
+if(TD&&TD.date>=asof&&TD.spx){px=TD.spx;vix=TD.vix||vix;v9=TD.vix9d||v9;asof=TD.date}
+const k=NW.k||.83,gv=v9||vix,s5=k*gv/100*Math.sqrt(5/252),sd1=k*gv/100/Math.sqrt(252);
+const FLO=Math.round(px*Math.exp(-1.2816*s5)),FHI=Math.round(px*Math.exp(1.2816*s5)),P2=Math.round((1-Math.pow(1-2*Ncdf(-.02/sd1),5))*100);
+const rec=NW.record&&NW.record['2019'],held=NW.after_drop&&rec?rec.after_drop.rate:rec?rec.all.rate:.8;
+
+/* drop cards that have no data today */
+const quiz=S.deck&&S.deck.quiz;if(!quiz||!quiz.q||!Array.isArray(quiz.options))$('c-choice').remove();
+const tw=NW.twins&&NW.twins.list&&NW.twins.list.length?NW.twins:null;if(!tw)document.querySelector('.card.k6').remove();
+const stm=NW.storm&&NW.storm.n?NW.storm:null;if(!stm)$('c-d35').remove();
+if(!((S.deck&&S.deck.days&&S.deck.days.length)||(S.today&&S.today.length)||(S.next_days&&S.next_days.length))){const dc=$('days')&&$('days').closest('section');if(dc)dc.remove()}
+
+sheetInit();
+const deck=$('deck'),cards=[...deck.children],bars=$('bars');
+cards.forEach((c,i)=>{const l=c.querySelector('.lab span');if(i>0&&l&&i<cards.length)l.textContent=i+' · '+l.textContent});
+const nGuess=['c-range','c-odds','c-choice','c-d35'].filter(id=>$(id)).length;
+$('cvH').textContent=`The week ahead, in ${cards.length-1} cards`;$('cvN').textContent=`${nGuess} guesses, ${cards.length-1-nGuess} tools`;
+$('cvAsof').textContent=asof?SHORT(asof)+' close':'';
+$('cvChips').innerHTML=`<span><button data-term="sp500">S&amp;P 500</button> ${fmt(px)}</span>${chg!=null?`<span>${sg(chg)} last day</span>`:''}<span><button data-term="vix">Fear gauge</button> ${fmt(vix,1)}</span>`;
+bars.innerHTML=cards.map(()=>'<i><b></b></i>').join('');
+let cur=0,score=0;const done=new Set(),answers={};
+const save=()=>{if(!db)return;try{db.doc('guesses/'+new Date().toISOString().slice(0,10)).set({at:new Date().toISOString(),asof,answers,score,of:done.size})}catch(e){}};
+const go=i=>{i=Math.max(0,Math.min(cards.length-1,i));deck.scrollTo({left:i*deck.clientWidth,behavior:RM?'auto':'smooth'})};
+const upScore=()=>document.querySelectorAll('.card .score').forEach((s,j)=>{if(j>0)s.textContent=done.size?`${score} of ${done.size} right`:''});
+let shown=-1;
+const onCard=i=>{cur=i;[...bars.children].forEach((b,j)=>b.firstChild.style.width=j<=i?'100%':'0');upScore();if(shown!==i){shown=i;cards[i].dispatchEvent(new Event('show'))}};
+let st;deck.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>onCard(Math.round(deck.scrollLeft/deck.clientWidth)),70)},{passive:true});
+deck.addEventListener('click',e=>{if(e.target.closest('[data-next]'))go(cur+1);else if(e.target.closest('[data-prev]'))go(cur-1);else if(e.target.closest('[data-first]'))go(0)});
+addEventListener('keydown',e=>{if(document.getElementById('sheet')?.classList.contains('on'))return;if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+addEventListener('resize',()=>deck.scrollLeft=cur*deck.clientWidth);
+const mark=(c,ok,vEl,okText,noText,ans)=>{done.add(c);if(ok)score++;answers[c]={ans,ok};if(vEl){vEl.className='verdict '+(ok?'ok':'no');vEl.textContent=ok?okText:noText}upScore();save()};
+const later=(f,ms)=>setTimeout(f,RM?0:ms);
+onCard(0);
+
+/* paper book, from the close run's thesis log */
+const C=T.curve||[],last=C.at(-1)||{book:T.start_value||10000,spy:T.start_value||10000},start0=T.start_value||10000;
+const pctTxt=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(1)+'%';
+$('be').textContent='$'+fmt(last.book);$('bs').textContent='$'+fmt(last.spy);
+$('bed').textContent=last.book===start0?'start'+(T.start?', '+SHORT(T.start):''):pctTxt((last.book/start0-1)*100);
+$('bsd').textContent=last.spy===start0?'start':pctTxt((last.spy/start0-1)*100);
+const items=(T.items||[]).slice(-10).reverse();
+if(items.some(t=>t.result))$('bh').textContent='How my trades did';else if(!items.length)$('bh').textContent='My first trade is written at the close';
+$('trades').innerHTML=items.length?items.map((t,i)=>`<div class="trade" data-t="${i}"><button class="th" aria-expanded="false"><span class="tag ${t.result?'':'pend'}">${t.result?(t.result.pnl>=0?'WIN':'LOSS'):'OPEN'}</span><span class="nm">${t.call==='long'?'Long':'Short'} SPY<small>${SHORT(t.date)} close to ${SHORT(t.for)} close${t.result?' · '+(t.result.pnl<0?'−$':'+$')+fmt(Math.abs(t.result.pnl)):''}</small></span><span class="chev" aria-hidden="true">›</span></button>
+ <div class="tbody"><div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="why">Why</button><button role="tab" aria-selected="false" data-tab="wrong">If wrong</button><button role="tab" aria-selected="false" data-tab="res">Result</button></div><div class="tp"></div></div></div>`).join(''):'<p class="soft">Nothing yet. The close run writes the first trade and its reasons this evening.</p>';
+const reasons=t=>(t.reasons||[]).map(r=>{const u=/^https:\/\//.test(r.url||'')?r.url:null;return `<p style="font-size:15px;margin:0 0 6px">• ${rich(r.text)}${r.source?` <span class="soft" style="font-size:13px">(${u?`<a style="color:inherit" href="${esc(u)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)})</span>`:''}${r.held?` <b>${r.held==='yes'?'✓':r.held==='no'?'✗':'~'}</b>`:''}</p>`}).join('');
+const TAB={why:t=>`<p>${rich(t.thesis||'')}</p>${reasons(t)}${t.prob?`<p class="soft" style="font-size:14px">${Math.round(t.prob*100)}% sure. Most daily calls sit near the 54% base rate: a coin flip with a slight lean.</p>`:''}`,
+ wrong:t=>`<p>${rich(t.wrong_if||'')}</p><p class="soft" style="font-size:14px">Held from one close to the next with the whole paper book. Pretend money, never advice.</p>`,
+ res:t=>t.result?`<p><b>${t.result.pnl>=0?'Made':'Lost'} $${fmt(Math.abs(t.result.pnl))}.</b> SPY ${sg(t.result.spy_pct,2)}. The reason ${t.result.reason_held==='yes'?'held up':t.result.reason_held==='no'?'was wrong':'partly held'}.</p><p>${rich(t.result.why||'')}</p>${t.result.lesson?`<p class="soft">Lesson: ${rich(t.result.lesson)}</p>`:''}`:`<p><b>Not graded yet.</b> It's graded at the ${SHORT(t.for)} close.</p>`};
+$('trades').addEventListener('click',e=>{const box=e.target.closest('.trade');if(!box||e.target.closest('a,[data-term]'))return;const t=items[+box.dataset.t],tb=e.target.closest('[data-tab]');
+ if(tb){box.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',b===tb));box.querySelector('.tp').innerHTML=TAB[tb.dataset.tab](t);return}
+ const hd=e.target.closest('.th');if(hd){const o=box.classList.toggle('open');hd.setAttribute('aria-expanded',o);if(o&&!box.querySelector('.tp').innerHTML)box.querySelector('.tp').innerHTML=TAB.why(t)}});
+
+/* range guess */
+const span=Math.max(px*.07,(FHI-FLO)*1.1),A0=Math.round((px-span)/50)*50,A1=Math.round((px+span)/50)*50,pc=v=>(v-A0)/(A1-A0)*100,lo=$('lo'),hi=$('hi'),c1=$('c-range');
+lo.min=hi.min=A0;lo.max=hi.max=A1;lo.value=Math.round(px*.99/5)*5;hi.value=Math.round(px*1.01/5)*5;
+const step=Math.round((A1-A0)/4/50)*50||100;for(let v=Math.ceil(A0/step)*step;v<=A1;v+=step){const t=document.createElement('span');t.className='tk';t.style.left=pc(v)+'%';t.textContent=fmt(v);$('axis').appendChild(t)}
+$('now').style.left=pc(px)+'%';$('nowL').textContent='today '+fmt(px);
+const drawMine=()=>{let a=+lo.value,b=+hi.value;if(a>b-20){if(document.activeElement===lo){a=b-20;lo.value=a}else{b=a+20;hi.value=b}}
+ $('mine').style.left=pc(a)+'%';$('mine').style.width=(pc(b)-pc(a))+'%';$('ylo').textContent=fmt(a);$('yhi').textContent=fmt(b);$('yw').textContent=fmt(b-a)+' points wide'};
+lo.addEventListener('input',drawMine);hi.addEventListener('input',drawMine);drawMine();
+$('fc').style.left=pc(FLO)+'%';$('fc').style.width=(pc(FHI)-pc(FLO))+'%';
+$('rfc').textContent=`The forecast: ${fmt(FLO)} to ${fmt(FHI)}.`;
+const nIn=Math.round(held*10);
+$('rheld').innerHTML=`It's an <button data-term="range">80% range</button>, built from the <button data-term="vix9d">9-day VIX</button>. ${NW.after_drop?'After a week that fell this much':'On years it never trained on'}, ranges like it caught the real price about <b>${nIn} weeks in 10</b>.`;
+$('rnote').textContent='Each square is one week. Wide is honest: a narrow range feels precise but misses more.';
+$('weeks').innerHTML='<i></i>'.repeat(10);
+c1.querySelector('[data-lock]').addEventListener('click',e=>{if(done.has('range'))return;const a=+lo.value,b=+hi.value,w=b-a,fw=FHI-FLO,ov=Math.max(0,Math.min(b,FHI)-Math.max(a,FLO)),ok=ov>=.75*fw&&w<=1.6*fw;
+ mark('range',ok,$('rv'),'Good range',w<.75*fw?'Too narrow':'Off target',[a,b]);lo.disabled=hi.disabled=true;e.target.disabled=true;e.target.textContent=`Your range: ${fmt(a)} to ${fmt(b)}`;
+ $('rmsg').textContent=`That's ${fmt(fw)} points wide; yours was ${fmt(w)}. ${w<.75*fw?'Most people guess too narrow.':ok?'Good instinct.':'Wide enough, but shifted to one side.'}`;
+ c1.querySelector('.reveal').classList.add('on');$('fc').classList.add('on');
+ [...$('weeks').children].forEach((d,i)=>later(()=>d.className=i<nIn?'in':'out',600+i*120))});
+
+/* odds guess */
+const os=$('os'),c2=$('c-odds');os.addEventListener('input',()=>$('ov').textContent=os.value);
+$('hund').innerHTML='<i></i>'.repeat(100);
+$('oans').textContent=`About ${P2}%${Math.abs(P2-50)<=8?', close to a coin flip':''}.`;
+$('omsg').textContent=`That's what today's fear gauge implies, shrunk to its own record. Tested since 2019, it said ${rec?Math.round(rec.p2_said*100):'–'}% on average and it happened ${rec?Math.round(rec.p2_happened*100):'–'}% of the time.`;
+c2.querySelector('[data-lock]').addEventListener('click',e=>{if(done.has('odds'))return;const g=+os.value,ok=Math.abs(g-P2)<=10;mark('odds',ok,$('ovd'),`You said ${g}%. Close!`,`You said ${g}%`,g);os.disabled=true;e.target.disabled=true;
+ c2.querySelector('.reveal').classList.add('on');
+ const order=[...Array(100).keys()].sort((a,b)=>((a*37)%101)-((b*37)%101));const on=new Set(order.slice(0,P2));
+ [...$('hund').children].forEach((d,i)=>later(()=>d.classList.toggle('on',on.has(i)),i*12))});
+
+/* rule of thumb */
+const rs=$('rs');rs.value=vix;$('rk').textContent=k.toFixed(2);
+const rt=()=>{const v=+rs.value,p=v/16,a=p*k;$('r1').textContent=v.toFixed(1);$('r2').textContent='±'+p.toFixed(1)+'%';$('r3').textContent='±'+a.toFixed(1)+'%';$('r4').textContent='$'+Math.round(a*10);
+ $('bp').style.height=Math.min(100,p/3*100)+'%';$('ba').style.height=Math.min(100,a/3*100)+'%'};rs.addEventListener('input',rt);rt();
+
+/* week ahead: the morning story's calendar */
+const parseWhen=w=>{const m=String(w||'').match(/([A-Za-z]{3})\w*\s+(\d{1,2})/);return m?{d:m[1],n:+m[2]}:null};
+let DAYS=(S.deck&&Array.isArray(S.deck.days)&&S.deck.days.length)?S.deck.days:[];
+if(!DAYS.length){const td=S.date?new Date(S.date+'T12:00:00Z'):null;
+ (S.today||[]).forEach(e=>{if(td)DAYS.push({d:td.toLocaleDateString('en-US',{weekday:'short',timeZone:'UTC'}),n:td.getUTCDate(),lv:2,t:e.what,w:e.time||'',x:e.why||'',y:''})});
+ (S.next_days||[]).forEach(e=>{const p=parseWhen(e.when);if(p)DAYS.push({d:p.d,n:p.n,lv:2,t:e.what,w:'',x:e.why||'',y:''})})}
+const wk=document.querySelector('.card.k4');
+if(!$('days')){}
+else if(!DAYS.length){$('days').innerHTML='';$('dayp').innerHTML='<p style="margin:0">The morning story fills in the week\'s calendar.</p>'}
+else{$('wkH').textContent=DAYS.length===1?'One day that could move things':`${DAYS.length} moments that could move things`;
+ $('days').style.gridTemplateColumns=`repeat(${Math.min(6,DAYS.length)},1fr)`;
+ $('days').innerHTML=DAYS.map((d,i)=>`<button aria-pressed="false" data-i="${i}"><small>${esc(d.d)}</small><b>${esc(d.n)}</b><i>${'<u></u>'.repeat(Math.max(1,Math.min(3,d.lv||1)))}</i></button>`).join('');
+ const pick=i=>{const d=DAYS[i];[...$('days').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  $('dayp').innerHTML=`<div class="when">${esc(d.d)} ${esc(d.n)}${d.w?' · '+esc(d.w):''}</div><h3>${d.term?`<button data-term="${esc(d.term)}">${esc(d.t)}</button>`:rich(d.t)}</h3><p style="margin:0">${rich(d.x||'')}</p>${d.y?`<p class="why" style="margin-bottom:0">${rich(d.y)}</p>`:''}`;
+  if(!RM)$('dayp').animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:300,easing:'ease-out'})};
+ $('days').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b)pick(+b.dataset.i)});pick(0)}
+
+/* cause and effect */
+if($('c-choice')){const c5=$('c-choice');$('qQ').innerHTML=rich(quiz.q);
+ $('qO').innerHTML=quiz.options.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('');$('qA').innerHTML=rich(quiz.answer_text||('It usually: '+quiz.options[quiz.answer]));
+ $('flow').innerHTML=(quiz.flow||[]).map(f=>`<div>${rich(f)}</div>`).join('');
+ const ob=[...$('qO').children];ob.forEach(b=>b.addEventListener('click',()=>{if(done.has('choice'))return;const ok=+b.dataset.i===quiz.answer;mark('choice',ok,null,'','',+b.dataset.i);ob.forEach(x=>x.classList.add(+x.dataset.i===quiz.answer?'right':'wrong'));c5.querySelector('.reveal').classList.add('on');
+  [...$('flow').children].forEach((d,i)=>later(()=>d.classList.add('on'),300+i*450))}))}
+
+/* time machine */
+if(tw){const MATCHES=tw.list,ctx=(S.deck&&S.deck.twin_ctx)||{};
+ MATCHES.forEach(m=>m.ctx=ctx[m.date]||`S&P ${sg(m.day)}, fear ${m.vix.toFixed(0)}`);
+ $('twP').textContent=`${MATCHES.length} days since 2010 looked most like the last one: a ${Math.abs(tw.today.day).toFixed(1)}% ${tw.today.day<0?'fall':'rise'} with fear at ${tw.today.vix.toFixed(0)}. Spin to meet one and watch its next month.`;
+ const reel=$('reel');let spins=0,seen=new Set(),pos=0;const H=64,N=MATCHES.length;
+ const lbl=m=>`<div>${esc(m.ctx)}<small>${new Date(m.date+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}</small></div>`;
+ let order=[];for(let q=0;q<8;q++)order=order.concat(MATCHES);reel.innerHTML=order.map(lbl).join('');
+ $('spin').addEventListener('click',()=>{const left=MATCHES.map((m,i)=>i).filter(i=>!seen.has(i));const pool=left.length?left:MATCHES.map((m,i)=>i);const t=pool[Math.floor(Math.random()*pool.length)];seen.add(t);spins++;
+  pos=Math.min(order.length-N,(Math.floor(pos/N)+3)*N)+t;if(pos>=order.length)pos=t+N;
+  reel.style.transition=RM?'none':'transform 1.8s cubic-bezier(.12,.75,.15,1)';reel.style.transform=`translateY(${-pos*H}px)`;$('spin').disabled=true;
+  later(()=>{showTwin(MATCHES[t]);$('spin').disabled=false;$('spin').textContent='Spin again';reel.style.transition='none';pos=t+N;reel.style.transform=`translateY(${-pos*H}px)`},1850)});
+ reel.style.transform=`translateY(${-N*H}px)`;pos=N;
+ function showTwin(m){const W=320,Hh=130,lo=Math.min(-12,...m.path)-1,hi=Math.max(11,...m.path)+1,x=q=>8+q*(W-16)/21,y=v=>8+(hi-v)*(Hh-16)/(hi-lo);
+  const d=m.path.map((v,q)=>(q?'L':'M')+x(q).toFixed(1)+' '+y(v).toFixed(1)).join('');const col=m.m1>=0?'#7cf0b4':'#ff9a7a';
+  $('twin').innerHTML=`<p style="margin:0 0 4px">That day the S&amp;P ${m.day<0?'fell':'rose'} <b>${Math.abs(m.day).toFixed(1)}%</b> and fear hit <b>${m.vix.toFixed(1)}</b>. Then:</p>
+  <svg viewBox="0 0 ${W} ${Hh}" aria-label="S&amp;P path over the next month"><line x1="8" x2="${W-8}" y1="${y(0)}" y2="${y(0)}" stroke="rgb(255 255 255 / .35)" stroke-dasharray="3 4"/><text x="${W-8}" y="${y(0)-5}" text-anchor="end" font-size="11" fill="rgb(255 255 255 / .6)">start</text><path id="tp" d="${d}" fill="none" stroke="${col}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle id="tc" r="5" fill="${col}" cx="${x(21)}" cy="${y(m.path[21])}"/></svg>
+  <div class="tags"><span>1 week: S&amp;P ${sg(m.w1)}</span><span>1 month: S&amp;P ${sg(m.m1)}</span><span>Fear a week later: ${m.vw1<0?'lower':'higher'}</span></div>`;
+  const p=$('tp'),Lp=p.getTotalLength();if(!RM){p.style.strokeDasharray=Lp;p.style.strokeDashoffset=Lp;$('tc').style.opacity=0;p.getBoundingClientRect();p.style.transition='stroke-dashoffset 1.6s ease-out';p.style.strokeDashoffset=0;setTimeout(()=>{$('tc').style.transition='opacity .3s';$('tc').style.opacity=1},1500)}
+  $('tally').textContent=spins>=3?`You've met ${seen.size} of ${N}. Across all ${N}: fear lower a week later in ${tw.fear_lower_1w}, S&P higher a month later in ${tw.higher_1m}. ${tw.fear_lower_1w>=.7*N?'Fear usually fades; ':''}${Math.abs(tw.higher_1m-N/2)<=1?'direction looks like a coin flip.':'but '+N+' examples is a small sample.'}`:`Met ${seen.size} of ${N}. Spin a few more to see the pattern.`}}
+
+/* storms */
+if(stm){const c7=$('c-d35'),ds=$('ds');ds.max=stm.n;ds.value=Math.round(stm.n/2);$('dv').textContent=ds.value;$('dn').textContent=stm.n;
+ $('sQ').textContent=`The gauge is at ${vix.toFixed(0)}. Since ${stm.since} it has first crossed 30, after a calm stretch, ${stm.n} times. How often was it back under 25 within a month?`;
+ $('sA').textContent=`${stm.back_under_25} of ${stm.n}.`;$('s1').textContent=sg(stm.spx_1m_after);$('s2').textContent=sg(stm.spx_1m_any);
+ $('sN').textContent=`With ${stm.n} cases, a gap like that could be luck. It's a clue, not a rule. The last first-cross was ${new Date(stm.last+'T12:00').toLocaleDateString('en-US',{month:'short',year:'numeric'})}.`;
+ ds.addEventListener('input',()=>$('dv').textContent=ds.value);$('d35').innerHTML='<i></i>'.repeat(stm.n);
+ c7.querySelector('[data-lock]').addEventListener('click',e=>{if(done.has('d35'))return;const g=+ds.value,ok=Math.abs(g-stm.back_under_25)<=Math.max(3,Math.round(stm.n*.12));mark('d35',ok,$('dvd'),`You said ${g}. Close!`,`You said ${g}`,g);ds.disabled=true;e.target.disabled=true;c7.querySelector('.reveal').classList.add('on');
+  [...$('d35').children].forEach((d,i)=>later(()=>d.classList.toggle('on',i<stm.back_under_25),200+i*60))})}
+
+/* report card from the page's own scorecard */
+const flips=[];const rcn=(LN.recent||[]).filter(r=>r.graded&&r.graded.ret!=null).at(-1);
+if(rcn)flips.push([`The 20-day range made ${SHORT(rcn.d)}`,`${sg(rcn.lo)} to ${sg(rcn.hi)}`,rcn.graded.ret>=rcn.lo&&rcn.graded.ret<=rcn.hi?'h':'m',rcn.graded.ret>=rcn.lo&&rcn.graded.ret<=rcn.hi?'Held':'Missed',`The S&P did ${sg(rcn.graded.ret)}.`]);
+flips.push(['Next week\'s 80% range',`${fmt(FLO)} to ${fmt(FHI)}`,'w','Not graded yet',`A close inside it ${asof?'five sessions after '+SHORT(asof):'next week'} is a pass. Tested since 2019 it held ${rec?Math.round(rec.all.rate*100):'–'}%.`]);
+const lb=LN.labels||{};if(lb.dd5)flips.push(['Chance of a 5% drop',`Said about ${Math.round(lb.dd5.said*100)}%`,'h','Honest',`When it said about ${Math.round(lb.dd5.said*100)}%, drops came ${Math.round(lb.dd5.happened*100)}% of the time, over ${lb.dd5.n} checks. Honest, but no sharper than history's average.`]);
+const rcd=LN.record&&LN.record.replay;if(rcd)flips.push(['The 20-day range, last year',`Held ${rcd.range_held_n} of ${rcd.n}`,rcd.range_held>.75?'h':'w',rcd.range_held>.75?'Good':'So-so',`Aim is 8 in 10. Swing size landed within 25% in ${rcd.rv_within25_n} of ${rcd.n}.`]);
+$('flips').innerHTML=flips.slice(0,4).map(f=>`<button class="flip"><div class="in"><div class="f"><small>${esc(f[0])}</small><b>${esc(f[1])}</b><span class="tap">Tap to see the result</span></div><div class="b"><small>Result</small><p><span class="st ${f[2]}">${esc(f[3])}</span>${esc(f[4])}</p></div></div></button>`).join('');
+
+/* word of the week */
+const wd=(S.deck&&S.deck.word)||(()=>{const ks=['range','vix','options','bond','junk','pv','earn','strain','fed','infl'];const g=G[ks[Math.floor(Date.now()/6048e5)%ks.length]];return g})();
+$('wordF').innerHTML=`<div class="in"><div class="f" style="justify-content:space-between"><small>${esc(wd.when||'Word of the week')}</small><b>${esc(wd.t)}</b><span class="tap">Tap to learn it</span></div><div class="b"><h4>What it is</h4><p>${esc(wd.what)}</p><h4>Why it's called that</h4><p>${esc(wd.why)}</p><h4>Everyday example</h4><p>${esc(wd.ex)}</p></div></div>`;
+$('wordN').textContent=wd.note||'';
+document.querySelectorAll('.flip').forEach(f=>f.addEventListener('click',e=>{if(e.target.closest('[data-term]'))return;f.classList.toggle('on')}));
+
+/* watch list */
+let TODO=(S.deck&&Array.isArray(S.deck.todo)&&S.deck.todo.length)?S.deck.todo:[`Next week's close: inside ${fmt(FLO)} to ${fmt(FHI)}?`,`Fear gauge: under 20, or up through 30?`,...(S.next_days||[]).slice(0,3).map(e=>`${e.when}: ${String(e.what).replace(/\[([^\]]+)\]\(term:[a-z0-9_]+\)/g,'$1')}`)];
+$('todo').innerHTML=TODO.map(t=>`<li><button aria-pressed="false"><i aria-hidden="true">✓</i><span>${esc(t)}</span></button></li>`).join('');
+$('todo').addEventListener('click',e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+$('c-watch').addEventListener('show',()=>{$('final').textContent=`${score}/${nGuess}`;$('finalt').textContent=done.size<nGuess?`guesses right so far (${nGuess-done.size} skipped)`:score===nGuess?'guesses right. Sharp week ahead.':'guesses right'});
+}
+load().then(start);
+</script></body></html>

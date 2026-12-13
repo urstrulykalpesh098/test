@@ -1,0 +1,129 @@
+{
+ "week_of": "2026-12-07",
+ "made_at": "2026-12-10T23:45:00Z",
+ "kind": "seed",
+ "label": "Thursday 10 December 2026, after the close",
+ "title": "A cold snap hit the orchard. The youngest trees lost the most.",
+ "title_em": "youngest trees",
+ "money_label": "$1,000 in the [S&P 500](term:sp500) Thursday morning is now",
+ "spx_chg": -2.89,
+ "rate": 4.93,
+ "rate_start": 3.1,
+ "trees": [
+  {
+   "name": "Steady trees",
+   "sub": "Food, soap and power companies",
+   "old": 1,
+   "txt": "Fruit this year. Everyday-goods companies fell less than half as much as tech on Thursday, on average."
+  },
+  {
+   "name": "Steady trees",
+   "sub": "Big companies with profits now",
+   "old": 1,
+   "txt": "Frost costs them little: their fruit is close."
+  },
+  {
+   "name": "Chip makers",
+   "sub": "The whole chip group",
+   "m": -5.1
+  },
+  {
+   "name": "Nvidia",
+   "sub": "The biggest AI chip maker",
+   "m": -5.5
+  },
+  {
+   "name": "AMD",
+   "sub": "Another AI chip maker",
+   "m": -6.9
+  },
+  {
+   "name": "An AI data centre project",
+   "sub": "Lost its funding Thursday",
+   "stake": 1,
+   "txt": "Its stake, the borrowed money holding it up, was pulled."
+  }
+ ],
+ "steps_title": "Five things happened, one after the other",
+ "steps": [
+  {
+   "kind": "fact",
+   "text": "[Inflation](term:infl) came in at 3.7%, as expected.",
+   "note": "No surprise, yet the gardeners still worried.",
+   "fx": "rate"
+  },
+  {
+   "kind": "fact",
+   "text": "Traders bet [the Fed](term:fed) may raise rates again in January.",
+   "note": "That's a forecast of more frost, for longer.",
+   "fx": "cloud"
+  },
+  {
+   "kind": "read",
+   "text": "Fruit far away looks worth less today.",
+   "note": "The young trees' gold outlines shrink.",
+   "fx": "droop"
+  },
+  {
+   "kind": "fact",
+   "text": "An AI [data centre](term:dc) project lost its funding.",
+   "note": "One young tree lost its stake, the money holding it up.",
+   "fx": "stake"
+  },
+  {
+   "kind": "fact",
+   "text": "[Chip stocks](term:chips) fell most: Nvidia −5.5%, AMD −6.9%.",
+   "note": "Steady everyday-goods companies fell less than half as much as tech companies, on average.",
+   "fx": "tip"
+  }
+ ],
+ "weeds": {
+  "title": "Risky borrowing is growing like weeds",
+  "from_date": "2026-12-01",
+  "from": 0.89,
+  "to_date": "2026-12-08",
+  "to": 1.36,
+  "note": "A score of [strain](term:strain): 0 is normal, higher means more stress. Riskier companies now pay 3.6 points more than the government to borrow, the most in three years for the very riskiest.",
+  "guess": "AI data centres are often built with borrowed money. If the weeds keep growing, more young trees could lose their stakes."
+ },
+ "twin_ctx": {
+  "2022-04-22": "Fed signals bigger rate hikes",
+  "2021-05-12": "A hot inflation report",
+  "2018-10-24": "Tech sell-off and rising rates",
+  "2010-02-04": "Europe debt fears (Greece)",
+  "2016-01-07": "China market turmoil, falling oil",
+  "2018-03-22": "US-China tariff fight begins",
+  "2019-08-14": "Bond market recession warning",
+  "2011-10-31": "Europe debt worries return",
+  "2021-09-28": "Rising bond rates hit tech",
+  "2010-04-27": "Greece and Portugal downgraded",
+  "2025-03-10": "Recession and tariff worries",
+  "2015-09-28": "China growth fears",
+  "2010-06-29": "Europe debt crisis",
+  "2022-02-17": "Fears of war in Ukraine",
+  "2018-04-02": "US-China tariff fight begins",
+  "2015-12-11": "Oil slump, a junk-bond fund froze"
+ },
+ "near": [
+  "2022-04-22",
+  "2021-05-12",
+  "2018-10-24",
+  "2021-09-28"
+ ],
+ "near_why": "rising rates or inflation fears",
+ "watch": {
+  "title": "Do the weeds reach the young trees?",
+  "text": "A frost from rates can pass in days. A money problem that spreads to risky borrowing tends to last longer.",
+  "items": [
+   {
+    "d": "Tue 15",
+    "text": "8:30am: [wholesale prices](term:ppi). Hotter prices mean more frost."
+   },
+   {
+    "d": "Thu 17",
+    "text": "After the close: Micron, a big chip maker, reports its [results](term:earn). A young tree shows its fruit."
+   }
+  ]
+ },
+ "words": {}
+}
