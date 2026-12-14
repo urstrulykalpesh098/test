@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -29,7 +29,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -56,7 +57,8 @@
     "2026-12-08": 18,
     "2026-12-09": 41,
     "2026-12-10": 28,
-    "2026-12-11": 23
+    "2026-12-11": 23,
+    "2026-12-14": 0
    },
    "filed_total": 1990,
    "tagged_total": 286,
@@ -1403,7 +1405,7 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-05",
+   "since": "2026-12-07",
    "count": 29,
    "by_type": {
     "Proposed Rule": 17,
@@ -1531,12 +1533,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 31
+    "days_away": 29
    }
   ],
   "flags": [
-   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. SB489 (Relating to a fee charged by the Texas Department of Licensing and Regulation on)",
-   "Federal Register: 1 significant rules from tracked agencies since 2026-12-05, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
+   "Federal Register: 1 significant rules from tracked agencies since 2026-12-07, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1544,105 +1545,12 @@
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [
-   {
-    "bill": "HB1401",
-    "caption": "Relating to groundwater management and planning by groundwater conservation districts.",
-    "themes": [
-     "water"
-    ]
-   },
-   {
-    "bill": "HJR85",
-    "caption": "Proposing a constitutional amendment providing that a residence homestead is not subject to seizure or sale for delinquent ad valorem taxes.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HB1404",
-    "caption": "Relating to the licensing of facilities providing care to children based on the immigration status of the child or the child's parent and the suspension of laws relating to the licensing of residential child-care facilities.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "HB1408",
-    "caption": "Relating to a limitation on increases in the appraised value of real property for ad valorem tax purposes.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HJR86",
-    "caption": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property for ad valorem tax purposes.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HB1422",
-    "caption": "Relating to eligibility for the exemption from ad valorem taxation of the residence homestead of the surviving spouse of certain first responders.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HB1424",
-    "caption": "Relating to a study by the comptroller of public accounts on the establishment by this state of a state bank.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "HJR87",
-    "caption": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "SB489",
-    "caption": "Relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of that money to the state highway fund; authorizing a fee.",
-    "themes": [
-     "power_grid"
-    ]
-   },
-   {
-    "bill": "SB495",
-    "caption": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verification of employment authorization program, or E-verify, and authorizing the suspension or revocation of certain licenses held by private employers for certain conduct in relation to the employment of persons not lawfully present.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "HB1451",
-    "caption": "Relating to an exemption from ad valorem taxation of the amount of the appraised value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HB1468",
-    "caption": "Relating to reducing school district maintenance and operations ad valorem taxes through the use of certain surplus state revenue.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "SB517",
-    "caption": "Relating to regulation of the instructional use of artificial intelligence by a faculty member employed by a public institution of higher education; authorizing administrative penalties.",
-    "themes": [
-     "ai_tech"
-    ]
-   }
-  ],
+  "tx_new_tagged": [],
   "tx_filed_total": 1990,
   "fr_count": 29,
   "flags": [
-   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. SB489 (Relating to a fee charged by the Texas Department of Licensing and Regulation on)",
-   "Federal Register: 1 significant rules from tracked agencies since 2026-12-05, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
+   "Federal Register: 1 significant rules from tracked agencies since 2026-12-07, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
   ]
  },
- "mirror_built_utc": "2026-12-12T12:24Z"
+ "mirror_built_utc": "2026-12-14T10:03Z"
 }

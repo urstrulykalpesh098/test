@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -225,5 +225,5 @@
    "BoC changed its rate +25bp to 2.75% on 2026-12-10"
   ]
  },
- "mirror_built_utc": "2026-12-12T12:24Z"
+ "mirror_built_utc": "2026-12-14T10:03Z"
 }

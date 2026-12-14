@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-10",
  "split": "2022-01-01",
  "hypotheses": [
   {
    "id": "rule5_spx_1.6x",
    "belief": "80% S&P ranges should be 1.6x the VIX-implied move (rule 5, lesson L3).",
    "in_sample": 0.9797,
-   "out_of_sample": 0.983,
-   "n_out": 1238,
+   "out_of_sample": 0.9823,
+   "n_out": 1240,
    "target": "0.75-0.85",
    "verdict": "reject",
    "plain": "Over years of data a 1.6x range held 98% of the time since 2022, far more than 80%. It is right for a shock month like November 2026 but far too wide in normal times. Proposal: size ranges from recent realized volatility (the adaptive band) instead of a fixed 1.6x."
@@ -16,8 +16,8 @@
    "id": "rule5_vix_25pct",
    "belief": "80% VIX bands should be +/-25% of the prior close for one day (rule 5).",
    "in_sample": 0.9914,
-   "out_of_sample": 0.9898,
-   "n_out": 1272,
+   "out_of_sample": 0.989,
+   "n_out": 1274,
    "target": "0.75-0.85",
    "verdict": "reject",
    "plain": "A +/-25% one-day VIX band held 99% of days since 2022. Too wide in normal markets; the adaptive band keeps close to 80% and still widens in a storm."
@@ -26,12 +26,12 @@
    "id": "adaptive_spx_band",
    "belief": "Size 80% S&P ranges from half VIX + half recent realized vol, width fitted before 2022.",
    "k": 0.801,
-   "out_of_sample": 0.769,
-   "last_15_days": 0.7333,
-   "n_out": 1238,
+   "out_of_sample": 0.7685,
+   "last_15_days": 0.6667,
+   "n_out": 1240,
    "target": "0.75-0.85",
    "verdict": "adopt",
-   "plain": "Fitted on 2016-2021, it held 77% from 2022 on, close to the 80% target. But it held only 73% in the last 15 days, so in a shock it still runs narrow. Proposal: use the wider of the adaptive band and the VIX-implied band once VIX is above 25."
+   "plain": "Fitted on 2016-2021, it held 77% from 2022 on, close to the 80% target. But it held only 67% in the last 15 days, so in a shock it still runs narrow. Proposal: use the wider of the adaptive band and the VIX-implied band once VIX is above 25."
   },
   {
    "id": "lesson_L4_falling_tape",
@@ -49,7 +49,7 @@
     "out": {
      "n": 181,
      "p_up": 0.5249,
-     "base": 0.5255,
+     "base": 0.5254,
      "ci95": [
       0.4524,
       0.5963
@@ -71,7 +71,7 @@
     "out": {
      "n_inverted": 72,
      "realized_over_vix_inverted": 0.8592,
-     "realized_over_vix_other": 0.7142
+     "realized_over_vix_other": 0.7146
     }
    },
    "verdict": "adopt",

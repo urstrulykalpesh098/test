@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -137,35 +137,35 @@
   },
   "deals": {
    "as_of": "2026-12-04",
-   "days_in_baseline": 20,
+   "days_in_baseline": 19,
    "counts": {
     "424B2": {
      "count": 448,
-     "median_20d": 788.0,
-     "ratio": 0.57
+     "median_20d": 806,
+     "ratio": 0.56
     },
     "424B5": {
      "count": 10,
-     "median_20d": 17.0,
-     "ratio": 0.59
+     "median_20d": 13,
+     "ratio": 0.77
     },
     "FWP": {
      "count": 77,
-     "median_20d": 105.5,
-     "ratio": 0.73
+     "median_20d": 98,
+     "ratio": 0.79
     },
     "S-3ASR": {
      "count": 2,
-     "median_20d": 2.5,
-     "ratio": 0.8
+     "median_20d": 3,
+     "ratio": 0.67
     },
     "RW": {
      "count": 4,
-     "median_20d": 1.0,
+     "median_20d": 1,
      "ratio": 4.0
     }
    },
-   "b5_3d_ratio": 0.43,
+   "b5_3d_ratio": 0.56,
    "daily": [
     [
      "2026-12-04",
@@ -366,16 +366,6 @@
       "S-3ASR": 8,
       "RW": 1
      }
-    ],
-    [
-     "2026-11-04",
-     {
-      "424B2": 733,
-      "424B5": 22,
-      "FWP": 150,
-      "S-3ASR": 2,
-      "RW": 1
-     }
     ]
    ],
    "withdrawals": [
@@ -463,7 +453,7 @@
   "stlfsi": -0.4519,
   "sofr_minus_iorb_bp": 0,
   "rw_count": 4,
-  "b5_ratio": 0.59,
+  "b5_ratio": 0.77,
   "divergence_firing": false,
   "flags": [
    "HY spread +56bp in 20 days (to 3.76%)",
@@ -472,5 +462,5 @@
    "4 registration withdrawals on 2026-12-04"
   ]
  },
- "mirror_built_utc": "2026-12-12T12:24Z"
+ "mirror_built_utc": "2026-12-14T10:03Z"
 }
