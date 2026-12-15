@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -1405,13 +1405,39 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-07",
-   "count": 29,
+   "since": "2026-12-08",
+   "count": 26,
    "by_type": {
-    "Proposed Rule": 17,
-    "Rule": 12
+    "Rule": 11,
+    "Proposed Rule": 15
    },
    "relevant": [
+    {
+     "title": "Advisory Committee on Reactor Safeguards; Correction",
+     "type": "Proposed Rule",
+     "date": "2026-12-15",
+     "agencies": [
+      "Nuclear Regulatory Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25489/advisory-committee-on-reactor-safeguards-correction"
+    },
+    {
+     "title": "Advisory Committee on Reactor Safeguards; Correction",
+     "type": "Rule",
+     "date": "2026-12-15",
+     "agencies": [
+      "Nuclear Regulatory Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25488/advisory-committee-on-reactor-safeguards-correction"
+    },
     {
      "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
      "type": "Proposed Rule",
@@ -1490,19 +1516,6 @@
       "banking_finance"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global"
-    },
-    {
-     "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
-     "type": "Proposed Rule",
-     "date": "2026-12-07",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": true,
-     "themes": [
-      "oil_gas"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1533,13 +1546,14 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 29
+    "days_away": 28
    }
   ],
-  "flags": [
-   "Federal Register: 1 significant rules from tracked agencies since 2026-12-07, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
-  ],
+  "flags": [],
   "gaps": [
+   "Texas 2026-12-14: URLError: <urlopen error [Errno 111] Connection refused>",
+   "Texas 2026-12-15: URLError: <urlopen error [Errno 111] Connection refused>",
+   "Texas days still to read: 1",
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
    "Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
   ]
@@ -1547,10 +1561,8 @@
  "day_policy": {
   "tx_new_tagged": [],
   "tx_filed_total": 1990,
-  "fr_count": 29,
-  "flags": [
-   "Federal Register: 1 significant rules from tracked agencies since 2026-12-07, e.g. Additional Reconsideration Standards of Performance for New, Reconstructed, and "
-  ]
+  "fr_count": 26,
+  "flags": []
  },
- "mirror_built_utc": "2026-12-14T10:03Z"
+ "mirror_built_utc": "2026-12-15T16:54Z"
 }

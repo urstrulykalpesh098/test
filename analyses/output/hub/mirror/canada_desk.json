@@ -1,88 +1,88 @@
 {
  "meta_canada": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
    "usdcad": {
     "label": "USD/CAD (CAD per USD)",
-    "as_of": "2026-12-11",
-    "last": 1.4371,
-    "chg_1": -0.05,
-    "chg_5": 1.11,
-    "chg_20": 0.8,
+    "as_of": "2026-12-14",
+    "last": 1.4428,
+    "chg_1": 0.4,
+    "chg_5": 1.33,
+    "chg_20": 0.91,
     "chg_unit": "%",
-    "pctile_3y": 96
+    "pctile_3y": 99
    },
    "policy": {
     "label": "BoC target overnight rate",
-    "as_of": "2026-12-10",
-    "last": 2.75,
-    "chg_1": 25.0,
-    "chg_5": 25.0,
-    "chg_20": 25.0,
+    "as_of": "2026-12-14",
+    "last": 2.5,
+    "chg_1": -25.0,
+    "chg_5": 0.0,
+    "chg_20": 0.0,
     "chg_unit": "bp",
-    "pctile_3y": 60
+    "pctile_3y": 42
    },
    "corra": {
     "label": "CORRA",
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-14",
     "last": 2.75,
-    "chg_1": 25.0,
-    "chg_5": 21.0,
-    "chg_20": 22.0,
+    "chg_1": 0.0,
+    "chg_5": 25.0,
+    "chg_20": 20.0,
     "chg_unit": "bp",
     "pctile_3y": 49
    },
    "ca2y": {
     "label": "Canada 2-year",
-    "as_of": "2026-12-10",
-    "last": 3.19,
-    "chg_1": -4.0,
-    "chg_5": -26.0,
-    "chg_20": -14.0,
+    "as_of": "2026-12-14",
+    "last": 3.14,
+    "chg_1": -1.0,
+    "chg_5": -22.0,
+    "chg_20": -16.0,
     "chg_unit": "bp",
-    "pctile_3y": 67
+    "pctile_3y": 65
    },
    "ca5y": {
     "label": "Canada 5-year",
-    "as_of": "2026-12-10",
-    "last": 3.33,
+    "as_of": "2026-12-14",
+    "last": 3.26,
     "chg_1": -3.0,
-    "chg_5": -28.0,
-    "chg_20": -20.0,
+    "chg_5": -25.0,
+    "chg_20": -27.0,
     "chg_unit": "bp",
-    "pctile_3y": 73
+    "pctile_3y": 68
    },
    "ca10y": {
     "label": "Canada 10-year",
-    "as_of": "2026-12-10",
-    "last": 3.59,
-    "chg_1": -3.0,
-    "chg_5": -25.0,
-    "chg_20": -19.0,
+    "as_of": "2026-12-14",
+    "last": 3.55,
+    "chg_1": -4.0,
+    "chg_5": -20.0,
+    "chg_20": -26.0,
     "chg_unit": "bp",
-    "pctile_3y": 82
+    "pctile_3y": 77
    },
    "us2y": {
     "label": "US 2-year",
-    "as_of": "2026-12-10",
-    "last": 4.78,
-    "chg_1": 0.0,
-    "chg_5": -8.0,
-    "chg_20": 5.0,
+    "as_of": "2026-12-11",
+    "last": 4.74,
+    "chg_1": -4.0,
+    "chg_5": -5.0,
+    "chg_20": -12.0,
     "chg_unit": "bp",
-    "pctile_3y": 91
+    "pctile_3y": 89
    },
    "us10y": {
     "label": "US 10-year",
-    "as_of": "2026-12-10",
-    "last": 4.93,
-    "chg_1": 1.0,
-    "chg_5": -15.0,
-    "chg_20": -5.0,
+    "as_of": "2026-12-11",
+    "last": 4.88,
+    "chg_1": -5.0,
+    "chg_5": -13.0,
+    "chg_20": -22.0,
     "chg_unit": "bp",
-    "pctile_3y": 93
+    "pctile_3y": 92
    },
    "wti": {
     "label": "WTI crude",
@@ -96,23 +96,18 @@
    }
   },
   "fx": {
-   "rv20_pct": 4.44,
-   "rv1y_pct": 4.12,
-   "move20_sigma": 0.69,
-   "corr_spx_60d": 0.0,
-   "corr_spx_1y": -0.1,
+   "rv20_pct": 4.53,
+   "rv1y_pct": 4.14,
+   "move20_sigma": 0.78,
+   "corr_spx_60d": -0.01,
+   "corr_spx_1y": -0.11,
    "corr_wti_60d": -0.16,
    "corr_wti_1y": -0.02
   },
   "boc": {
-   "rate": 2.75,
-   "as_of": "2026-12-10",
+   "rate": 2.5,
+   "as_of": "2026-12-14",
    "changes": [
-    {
-     "date": "2024-10-24",
-     "rate": 3.75,
-     "chg_bp": -50
-    },
     {
      "date": "2024-12-12",
      "rate": 3.25,
@@ -147,15 +142,20 @@
      "date": "2026-12-10",
      "rate": 2.75,
      "chg_bp": 25
+    },
+    {
+     "date": "2026-12-14",
+     "rate": 2.5,
+     "chg_bp": -25
     }
    ],
    "change_dates_note": "first business day at the new rate (announcement is the day before)",
    "last_change": {
-    "date": "2026-12-10",
-    "rate": 2.75,
-    "chg_bp": 25
+    "date": "2026-12-14",
+    "rate": 2.5,
+    "chg_bp": -25
    },
-   "two_year_minus_policy_bp": 44,
+   "two_year_minus_policy_bp": 64,
    "market_lean": "hikes",
    "next_decisions": [
     {
@@ -174,29 +174,30 @@
   },
   "spreads": {
    "Canada minus US 2-year": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "bp": -159,
-    "chg_20_bp": -11
+    "chg_20_bp": -6
    },
    "Canada minus US 10-year": {
-    "as_of": "2026-12-10",
-    "bp": -134,
-    "chg_20_bp": -8
+    "as_of": "2026-12-11",
+    "bp": -129,
+    "chg_20_bp": 3
    },
    "Canada 10y minus 2y": {
-    "as_of": "2026-12-10",
-    "bp": 40,
-    "chg_20_bp": -5
+    "as_of": "2026-12-14",
+    "bp": 41,
+    "chg_20_bp": -10
    },
    "CORRA minus BoC target": {
-    "as_of": "2026-12-10",
-    "bp": 0,
-    "chg_20_bp": -3
+    "as_of": "2026-12-14",
+    "bp": 25,
+    "chg_20_bp": 20
    }
   },
   "flags": [
-   "USD/CAD 1.4371 at the 96th percentile of 3 years (weak CAD extreme)",
-   "BoC changed its rate +25bp to 2.75% on 2026-12-10"
+   "USD/CAD 1.4428 at the 99th percentile of 3 years (weak CAD extreme)",
+   "BoC changed its rate -25bp to 2.5% on 2026-12-14",
+   "CORRA +25bp from the BoC target: Canadian overnight funding off target"
   ],
   "gaps": [
    "TSX: no free primary daily source reachable (TMX, Yahoo, Stooq blocked; MarketData.app kept for option chains)",
@@ -209,21 +210,22 @@
   ]
  },
  "day_canada": {
-  "usdcad": 1.4371,
-  "usdcad_as_of": "2026-12-11",
-  "usdcad_chg_1_pct": -0.05,
-  "usdcad_move20_sigma": 0.69,
-  "boc_rate": 2.75,
-  "ca2y": 3.19,
-  "ca10y": 3.59,
+  "usdcad": 1.4428,
+  "usdcad_as_of": "2026-12-14",
+  "usdcad_chg_1_pct": 0.4,
+  "usdcad_move20_sigma": 0.78,
+  "boc_rate": 2.5,
+  "ca2y": 3.14,
+  "ca10y": 3.55,
   "ca_us_2y_bp": -159,
-  "ca_us_10y_bp": -134,
+  "ca_us_10y_bp": -129,
   "market_lean": "hikes",
   "next_boc": "2027-01-27",
   "flags": [
-   "USD/CAD 1.4371 at the 96th percentile of 3 years (weak CAD extreme)",
-   "BoC changed its rate +25bp to 2.75% on 2026-12-10"
+   "USD/CAD 1.4428 at the 99th percentile of 3 years (weak CAD extreme)",
+   "BoC changed its rate -25bp to 2.5% on 2026-12-14",
+   "CORRA +25bp from the BoC target: Canadian overnight funding off target"
   ]
  },
- "mirror_built_utc": "2026-12-14T10:03Z"
+ "mirror_built_utc": "2026-12-15T16:54Z"
 }

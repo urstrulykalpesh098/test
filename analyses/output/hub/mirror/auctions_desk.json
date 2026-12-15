@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-10",
   "recent": [
@@ -281,5 +281,5 @@
   "held": [],
   "flags": []
  },
- "mirror_built_utc": "2026-12-14T10:03Z"
+ "mirror_built_utc": "2026-12-15T16:54Z"
 }
