@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -68,25 +68,25 @@
    },
    "DCPF3M": {
     "label": "3m AA financial CP",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-14",
     "last": 4.38,
-    "chg_5": 16.0,
-    "chg_20": 0.0,
+    "chg_5": 14.0,
+    "chg_20": 29.0,
     "pctile_3y": 63,
     "z_3y": 0.41
    },
    "DTB3": {
     "label": "3m T-bill",
-    "as_of": "2026-12-11",
-    "last": 4.26,
-    "chg_5": 3.0,
-    "chg_20": 12.0,
-    "pctile_3y": 65,
-    "z_3y": -0.07
+    "as_of": "2026-12-14",
+    "last": 4.28,
+    "chg_5": 2.0,
+    "chg_20": 15.0,
+    "pctile_3y": 66,
+    "z_3y": -0.03
    },
    "IORB": {
     "label": "IORB",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "last": 4.15,
     "chg_5": 0.0,
     "chg_20": 25.0,
@@ -113,12 +113,12 @@
    },
    "CP minus T-bill": {
     "label": "CP minus T-bill",
-    "as_of": "2026-12-11",
-    "last": 0.1200000000000001,
-    "chg_5": 13.0,
-    "chg_20": -27.0,
-    "pctile_3y": 62,
-    "z_3y": -0.03
+    "as_of": "2026-12-14",
+    "last": 0.09999999999999964,
+    "chg_5": 12.0,
+    "chg_20": 4.0,
+    "pctile_3y": 50,
+    "z_3y": -0.19
    }
   },
   "funding": {
@@ -132,27 +132,27 @@
     "minus_iorb_bp": -1,
     "days_above_iorb_20": 0
    },
-   "rrp_last_usd": 329000000,
-   "srf_max_2w_usd": 34010000000
+   "rrp_last_usd": 332000000,
+   "srf_max_2w_usd": 2604000000
   },
   "deals": {
-   "as_of": "2026-12-14",
+   "as_of": "2026-12-15",
    "days_in_baseline": 20,
    "counts": {
     "424B2": {
-     "count": 514,
-     "median_20d": 687.0,
-     "ratio": 0.75
+     "count": 740,
+     "median_20d": 683.0,
+     "ratio": 1.08
     },
     "424B5": {
-     "count": 9,
+     "count": 6,
      "median_20d": 10.0,
-     "ratio": 0.9
+     "ratio": 0.6
     },
     "FWP": {
-     "count": 46,
+     "count": 39,
      "median_20d": 83.0,
-     "ratio": 0.55
+     "ratio": 0.47
     },
     "S-3ASR": {
      "count": 1,
@@ -160,13 +160,23 @@
      "ratio": 0.5
     },
     "RW": {
-     "count": 3,
-     "median_20d": 1.0,
-     "ratio": 3.0
+     "count": 4,
+     "median_20d": 1.5,
+     "ratio": 2.67
     }
    },
-   "b5_3d_ratio": 1.23,
+   "b5_3d_ratio": 0.97,
    "daily": [
+    [
+     "2026-12-15",
+     {
+      "424B2": 740,
+      "424B5": 6,
+      "FWP": 39,
+      "S-3ASR": 1,
+      "RW": 4
+     }
+    ],
     [
      "2026-12-14",
      {
@@ -366,24 +376,15 @@
       "S-3ASR": 125,
       "RW": 2
      }
-    ],
-    [
-     "2026-11-13",
-     {
-      "424B2": 614,
-      "424B5": 10,
-      "FWP": 69,
-      "S-3ASR": 2,
-      "RW": 0
-     }
     ]
    ],
    "withdrawals": [
-    "Green Circle Decarbonize Technology Ltd",
-    "Propanc Biopharma, Inc.",
-    "Waton Financial Ltd"
+    "Agape ATP Corp",
+    "Chicago Atlantic Real Estate Finance, Inc.",
+    "FundX Investment Trust",
+    "NEXROC Group, Inc."
    ],
-   "withdrawals_5d": 4,
+   "withdrawals_5d": 8,
    "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
   },
   "divergence": {
@@ -438,8 +439,8 @@
   "flags": [
    "HY spread +51bp in 20 days (to 3.85%)",
    "HY spread at 98th pct of 3y range: wide",
-   "Standing repo facility used: up to $34.0B in 2 weeks",
-   "3 registration withdrawals on 2026-12-14"
+   "Standing repo facility used: up to $2.6B in 2 weeks",
+   "4 registration withdrawals on 2026-12-15"
   ],
   "gaps": [
    "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
@@ -461,15 +462,15 @@
   "nfci": -0.422,
   "stlfsi": -0.4519,
   "sofr_minus_iorb_bp": -1,
-  "rw_count": 3,
-  "b5_ratio": 0.9,
+  "rw_count": 4,
+  "b5_ratio": 0.6,
   "divergence_firing": false,
   "flags": [
    "HY spread +51bp in 20 days (to 3.85%)",
    "HY spread at 98th pct of 3y range: wide",
-   "Standing repo facility used: up to $34.0B in 2 weeks",
-   "3 registration withdrawals on 2026-12-14"
+   "Standing repo facility used: up to $2.6B in 2 weeks",
+   "4 registration withdrawals on 2026-12-15"
   ]
  },
- "mirror_built_utc": "2026-12-15T16:54Z"
+ "mirror_built_utc": "2026-12-16T10:17Z"
 }

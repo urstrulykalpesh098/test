@@ -1,6 +1,6 @@
 {
  "meta_flows": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "version": "flows v1.1 (2026-11-26)",
   "positioning": {
    "S&P 500": {
@@ -139,35 +139,35 @@
    "error": "ModuleNotFoundError: No module named 'openpyxl'"
   },
   "ivv": {
-   "as_of": "2026-12-14",
-   "shares_out": 1116000000.0,
+   "as_of": "2026-12-15",
+   "shares_out": 1112450000.0,
    "aum_usd": null,
    "flow_usd": null,
    "flow_since": null
   },
   "lev": {
    "per_1pct_usd": {
-    "Nasdaq-100": 2044872467,
-    "S&P 500": 435061311,
-    "Russell 2000": 20374341
+    "Nasdaq-100": 2025638361,
+    "S&P 500": 425272891,
+    "Russell 2000": 20338901
    },
    "last_session": {
     "Nasdaq-100": {
-     "flow": -2910554078,
-     "as_of": "2026-12-14",
-     "index_ret_pct": -1.38,
+     "flow": -1797941186,
+     "as_of": "2026-12-15",
+     "index_ret_pct": -0.87,
      "n": 4
     },
     "S&P 500": {
-     "flow": -513960370,
-     "as_of": "2026-12-14",
-     "index_ret_pct": -1.16,
+     "flow": -569446439,
+     "as_of": "2026-12-15",
+     "index_ret_pct": -1.31,
      "n": 4
     },
     "Russell 2000": {
-     "flow": -19772329,
-     "as_of": "2026-12-14",
-     "index_ret_pct": -0.96,
+     "flow": -27295559,
+     "as_of": "2026-12-15",
+     "index_ret_pct": -1.33,
      "n": 2
     }
    },
@@ -175,72 +175,72 @@
     {
      "t": "TQQQ",
      "L": 3,
-     "aum": 27062193847.0,
-     "as_of": "2026-12-14",
-     "flow": -2333477119
+     "aum": 26525398999.0,
+     "as_of": "2026-12-15",
+     "flow": -1421444960
     },
     {
      "t": "SQQQ",
      "L": -3,
-     "aum": 1557800806.0,
-     "as_of": "2026-12-14",
-     "flow": -247380156
+     "aum": 1689733700.0,
+     "as_of": "2026-12-15",
+     "flow": -172108683
     },
     {
      "t": "QLD",
      "L": 2,
-     "aum": 10900223723.0,
-     "as_of": "2026-12-14",
-     "flow": -307915924
+     "aum": 10701111211.0,
+     "as_of": "2026-12-15",
+     "flow": -189414525
     },
     {
      "t": "QID",
      "L": -2,
-     "aum": 270004409.0,
-     "as_of": "2026-12-14",
-     "flow": -21780879
+     "aum": 288735884.0,
+     "as_of": "2026-12-15",
+     "flow": -14973018
     },
     {
      "t": "UPRO",
      "L": 3,
-     "aum": 4057473554.0,
-     "as_of": "2026-12-14",
-     "flow": -292595276
+     "aum": 3903360058.0,
+     "as_of": "2026-12-15",
+     "flow": -318921912
     },
     {
      "t": "SPXU",
      "L": -3,
-     "aum": 410134246.0,
-     "as_of": "2026-12-14",
-     "flow": -55328205
+     "aum": 414770989.0,
+     "as_of": "2026-12-15",
+     "flow": -62879679
     },
     {
      "t": "SSO",
      "L": 2,
-     "aum": 5827142263.0,
-     "as_of": "2026-12-14",
-     "flow": -136661950
+     "aum": 5658679094.0,
+     "as_of": "2026-12-15",
+     "flow": -151635797
     },
     {
      "t": "SDS",
      "L": -2,
-     "aum": 430899044.0,
-     "as_of": "2026-12-14",
-     "flow": -29374939
+     "aum": 468753121.0,
+     "as_of": "2026-12-15",
+     "flow": -36009051
     },
     {
      "t": "URTY",
      "L": 3,
-     "aum": 218191343.0,
-     "as_of": "2026-12-14",
-     "flow": -12947071
+     "aum": 209501814.0,
+     "as_of": "2026-12-15",
+     "flow": -17347813
     },
     {
      "t": "SRTY",
      "L": -3,
-     "aum": 60690500.0,
-     "as_of": "2026-12-14",
-     "flow": -6825258
+     "aum": 64739931.0,
+     "as_of": "2026-12-15",
+     "flow": -9947746
     }
    ]
   },
@@ -265,27 +265,27 @@
  },
  "day_flows": {
   "lev_close_usd": {
-   "Nasdaq-100": -2910554078,
-   "S&P 500": -513960370,
-   "Russell 2000": -19772329
+   "Nasdaq-100": -1797941186,
+   "S&P 500": -569446439,
+   "Russell 2000": -27295559
   },
   "lev_index_ret_pct": {
-   "Nasdaq-100": -1.38,
-   "S&P 500": -1.16,
-   "Russell 2000": -0.96
+   "Nasdaq-100": -0.87,
+   "S&P 500": -1.31,
+   "Russell 2000": -1.33
   },
-  "lev_as_of": "2026-12-14",
+  "lev_as_of": "2026-12-15",
   "lev_per_1pct_usd": {
-   "Nasdaq-100": 2044872467,
-   "S&P 500": 435061311,
-   "Russell 2000": 20374341
+   "Nasdaq-100": 2025638361,
+   "S&P 500": 425272891,
+   "Russell 2000": 20338901
   },
   "spy_flow_1d_usd": null,
   "spy_flow_5d_usd": null,
   "spy_flow_5d_z": null,
   "spy_as_of": null,
   "ivv_flow_usd": null,
-  "ivv_as_of": "2026-12-14",
+  "ivv_as_of": "2026-12-15",
   "flags": [
    "Hedge funds S&P 500 futures net at 96th percentile of 3 years (least short / most long), CFTC 2026-12-08",
    "Hedge funds Nasdaq-100 futures net at 95th percentile of 3 years (least short / most long), CFTC 2026-12-08",
@@ -293,5 +293,5 @@
    "Margin debt fell -6.05% in 2026-11 (FINRA): deleveraging"
   ]
  },
- "mirror_built_utc": "2026-12-15T16:54Z"
+ "mirror_built_utc": "2026-12-16T10:17Z"
 }

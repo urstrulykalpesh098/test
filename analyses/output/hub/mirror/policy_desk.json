@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -30,7 +30,9 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -58,10 +60,12 @@
     "2026-12-09": 41,
     "2026-12-10": 28,
     "2026-12-11": 23,
-    "2026-12-14": 0
+    "2026-12-14": 0,
+    "2026-12-15": 17,
+    "2026-12-16": 0
    },
-   "filed_total": 1990,
-   "tagged_total": 286,
+   "filed_total": 2007,
+   "tagged_total": 292,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -326,6 +330,12 @@
     ],
     "HB1468": [
      "property_tax"
+    ],
+    "HB1498": [
+     "banking_finance"
+    ],
+    "HB1499": [
+     "power_grid"
     ],
     "HB155": [
      "banking_finance"
@@ -739,6 +749,9 @@
     "HJR87": [
      "property_tax"
     ],
+    "HJR89": [
+     "banking_finance"
+    ],
     "HR31": [
      "permitting"
     ],
@@ -925,6 +938,16 @@
     "SB517": [
      "ai_tech"
     ],
+    "SB523": [
+     "oil_gas",
+     "water"
+    ],
+    "SB525": [
+     "crypto_digital"
+    ],
+    "SB526": [
+     "ai_tech"
+    ],
     "SB59": [
      "water"
     ],
@@ -947,86 +970,19 @@
    },
    "by_theme": {
     "property_tax": 86,
-    "banking_finance": 39,
-    "water": 37,
+    "banking_finance": 41,
+    "water": 38,
     "insurance": 31,
     "data_centers": 26,
-    "power_grid": 24,
+    "power_grid": 25,
+    "ai_tech": 25,
     "permitting": 24,
-    "ai_tech": 24,
-    "oil_gas": 12,
-    "crypto_digital": 5,
+    "oil_gas": 13,
+    "crypto_digital": 6,
     "esg_boycott": 1
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "HB1272",
-     "author": "Castellano",
-     "last_action": "11/20/2026 H Filed",
-     "caption": "Relating to the public disclosure of local economic development agreements involving data centers.",
-     "themes": [
-      "data_centers"
-     ],
-     "filed": "2026-11-20",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1272"
-    },
-    {
-     "bill": "HB1273",
-     "author": "Castellano",
-     "last_action": "11/20/2026 H Filed",
-     "caption": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; esta",
-     "themes": [
-      "data_centers",
-      "permitting"
-     ],
-     "filed": "2026-11-20",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1273"
-    },
-    {
-     "bill": "HB1276",
-     "author": "Plesa",
-     "last_action": "11/23/2026 H Filed",
-     "caption": "Relating to disclosures and other requirements concerning virtual currency kiosk transactions; authorizing a fee.",
-     "themes": [
-      "crypto_digital"
-     ],
-     "filed": "2026-11-23",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1276"
-    },
-    {
-     "bill": "HB1283",
-     "author": "Money",
-     "last_action": "11/24/2026 H Filed",
-     "caption": "Relating to the exercise of the power of eminent domain by a political subdivision to acquire property outside the political subdivision's boundaries.",
-     "themes": [
-      "permitting"
-     ],
-     "filed": "2026-11-24",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1283"
-    },
-    {
-     "bill": "HB1285",
-     "author": "Ochoa",
-     "last_action": "11/24/2026 H Filed",
-     "caption": "Relating to seller's disclosures regarding flooding and other water-related issues with respect to residential real property.",
-     "themes": [
-      "water"
-     ],
-     "filed": "2026-11-24",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1285"
-    },
-    {
-     "bill": "HB1312",
-     "author": "Plesa",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Relating to an exemption from ad valorem taxation of a portion of the appraised value of a property other than a residence homestead that is the primary residen",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1312"
-    },
     {
      "bill": "HB1318",
      "author": "Childs",
@@ -1401,17 +1357,97 @@
      ],
      "filed": "2026-12-11",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB517"
+    },
+    {
+     "bill": "HB1498",
+     "author": "Ward Johnson",
+     "last_action": "12/15/2026 H Filed",
+     "caption": "Relating to requirements for the physical presence of a borrower for signing certain documents related to a home equity loan.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1498"
+    },
+    {
+     "bill": "HB1499",
+     "author": "Walle",
+     "last_action": "12/15/2026 H Filed",
+     "caption": "Relating to the establishment of the Electric Truck Advisory Council.",
+     "themes": [
+      "power_grid"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1499"
+    },
+    {
+     "bill": "HJR89",
+     "author": "Ward Johnson",
+     "last_action": "12/15/2026 H Filed",
+     "caption": "Proposing a constitutional amendment authorizing the legislature to provide for exceptions to the requirement that a home equity loan be closed only at the offi",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR89"
+    },
+    {
+     "bill": "SB523",
+     "author": "Perry",
+     "last_action": "12/15/2026 S Filed",
+     "caption": "Relating to the sampling, testing, and reporting requirements for produced water used or transferred for beneficial use.",
+     "themes": [
+      "oil_gas",
+      "water"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB523"
+    },
+    {
+     "bill": "SB525",
+     "author": "Rehmet",
+     "last_action": "12/15/2026 S Filed",
+     "caption": "Relating to requiring the placement of signs on or near virtual currency kiosks warning of certain risks of virtual currency kiosk transactions; authorizing a f",
+     "themes": [
+      "crypto_digital"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB525"
+    },
+    {
+     "bill": "SB526",
+     "author": "Rehmet",
+     "last_action": "12/15/2026 S Filed",
+     "caption": "Relating to disclosures about certain automated posts on social media platforms.",
+     "themes": [
+      "ai_tech"
+     ],
+     "filed": "2026-12-15",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB526"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-08",
-   "count": 26,
+   "since": "2026-12-09",
+   "count": 25,
    "by_type": {
-    "Rule": 11,
-    "Proposed Rule": 15
+    "Proposed Rule": 16,
+    "Rule": 9
    },
    "relevant": [
+    {
+     "title": "Reporting of Securities Loans",
+     "type": "Proposed Rule",
+     "date": "2026-12-16",
+     "agencies": [
+      "Securities and Exchange Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans"
+    },
     {
      "title": "Advisory Committee on Reactor Safeguards; Correction",
      "type": "Proposed Rule",
@@ -1502,20 +1538,6 @@
       "water"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program"
-    },
-    {
-     "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date",
-     "type": "Rule",
-     "date": "2026-12-08",
-     "agencies": [
-      "Treasury Department",
-      "Financial Crimes Enforcement Network"
-     ],
-     "significant": null,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1546,23 +1568,68 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 28
+    "days_away": 27
    }
   ],
-  "flags": [],
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1499 (Relating to the establishment of the Electric Truck Advisory Council.)"
+  ],
   "gaps": [
-   "Texas 2026-12-14: URLError: <urlopen error [Errno 111] Connection refused>",
-   "Texas 2026-12-15: URLError: <urlopen error [Errno 111] Connection refused>",
-   "Texas days still to read: 1",
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
    "Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [],
-  "tx_filed_total": 1990,
-  "fr_count": 26,
-  "flags": []
+  "tx_new_tagged": [
+   {
+    "bill": "HB1498",
+    "caption": "Relating to requirements for the physical presence of a borrower for signing certain documents related to a home equity loan.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1499",
+    "caption": "Relating to the establishment of the Electric Truck Advisory Council.",
+    "themes": [
+     "power_grid"
+    ]
+   },
+   {
+    "bill": "HJR89",
+    "caption": "Proposing a constitutional amendment authorizing the legislature to provide for exceptions to the requirement that a home equity loan be closed only at the office of the lender, an attorney at law, or a title company.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "SB523",
+    "caption": "Relating to the sampling, testing, and reporting requirements for produced water used or transferred for beneficial use.",
+    "themes": [
+     "oil_gas",
+     "water"
+    ]
+   },
+   {
+    "bill": "SB525",
+    "caption": "Relating to requiring the placement of signs on or near virtual currency kiosks warning of certain risks of virtual currency kiosk transactions; authorizing a fee.",
+    "themes": [
+     "crypto_digital"
+    ]
+   },
+   {
+    "bill": "SB526",
+    "caption": "Relating to disclosures about certain automated posts on social media platforms.",
+    "themes": [
+     "ai_tech"
+    ]
+   }
+  ],
+  "tx_filed_total": 2007,
+  "fr_count": 25,
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1499 (Relating to the establishment of the Electric Truck Advisory Council.)"
+  ]
  },
- "mirror_built_utc": "2026-12-15T16:54Z"
+ "mirror_built_utc": "2026-12-16T10:17Z"
 }
