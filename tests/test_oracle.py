@@ -107,3 +107,27 @@ class TestLearn(unittest.TestCase):
         wrong, ok = learn.judge(e)
         self.assertEqual(len(wrong), 4)
         self.assertIn("2.5 times", wrong[0])
+
+
+class StormCheckTest(unittest.TestCase):
+    def test_synthetic(self):
+        from analyses.godseye import stormcheck
+        # 400 days: VIX 20 flat, spikes to 35 every 100 days; S&P drifts, one -3% day near the end
+        s, v = {}, {}
+        px = 100.0
+        for i in range(400):
+            d = f"{2000 + i // 336}-{1 + (i // 28) % 12:02d}-{1 + i % 28:02d}"
+            px *= 0.97 if i == 397 else 1.001
+            s[d], v[d] = px, (35.0 if i % 100 == 50 else 24.0)
+        out = stormcheck.build(s, v)
+        self.assertNotIn("error", out)
+        self.assertEqual(out["cuts"][0]["label"], "Any day")
+        for c in out["cuts"]:
+            if c["n"]:
+                self.assertTrue(0 <= c["rate"] <= 1)
+                self.assertLessEqual(c["ci95"][0], c["rate"])
+        self.assertTrue(any("2%+ drop" in c["label"] for c in out["cuts"]))
+
+    def test_episodes_count_once(self):
+        from analyses.godseye import stormcheck
+        self.assertEqual(stormcheck._episodes([1, 2, 3, 30, 31, 60]), [1, 30, 60])
