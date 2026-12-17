@@ -220,6 +220,28 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;l
 .sh-row b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#ff7a3d;margin-bottom:2px}
 .sh-close{width:100%;min-height:48px;border:0;border-radius:14px;background:var(--ink);color:#0a2540;font-weight:600;font-size:16px;margin-top:6px;cursor:pointer}
 @media(max-width:520px){.nw,.res{grid-template-columns:1fr 1fr}.nw>div:last-child,.res>div:last-child{grid-column:1/-1}}
+/* 60-second briefing (v3, 17 Dec 2026): insights first, everything else folded */
+.brief{margin:16px 0 6px}
+.brief>h2{font-size:clamp(22px,5.5vw,26px);margin:0 0 4px}
+.brief .sub{font-size:14px;color:var(--mute);margin:0 0 10px}
+.bc{display:grid;grid-template-columns:34px 1fr;gap:0 12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 16px;margin:10px 0}
+.bc .n{grid-row:span 3;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.bc .k{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--calm);margin:0 0 2px}
+.bc .i{font-size:18.5px;line-height:1.38;margin:0;font-weight:600}
+.bc .e{font-size:15px;color:var(--mute);margin:6px 0 0;line-height:1.45}
+.bc .e b{color:var(--ink);font-weight:600}
+.bc .e.tbl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-variant-numeric:tabular-nums}
+.bc .e.tbl span:nth-child(2n){text-align:right;color:var(--ink)}
+details.fold{margin:14px 0;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--card) 55%,transparent)}
+details.fold>summary{list-style:none;cursor:pointer;padding:16px 18px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-size:17px}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary small{display:block;font-weight:400;color:var(--mute);font-size:14px;margin-top:2px}
+details.fold>summary::after{content:"+";font-size:26px;line-height:1;color:var(--acc);flex:none}
+details.fold[open]>summary::after{content:"−"}
+details.fold>.fb{padding:0 12px 12px}
+details.fold.deep{max-width:700px;margin:14px auto 40px;--card:#10304f;--acc:#ff7a3d;--calm:#8fd3ff}
+details.fold.deep[open]{max-width:none;border-radius:0;border-left:0;border-right:0}
+details.fold.deep>.fb{padding:0}
 </style>
 </head>
 <body>
@@ -235,6 +257,13 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;l
     <div class="wxgo"><a class="p" href="deck.html"><b>▶ Play the week</b><span>Guess the range, meet a past twin, 2 minutes</span></a><a href="orchard.html"><b>The big picture</b><span>The orchard: the week told as a story</span></a></div>
   </header>
 
+  <section class="brief" id="brief" aria-labelledby="briefH">
+    <h2 id="briefH">The 60-second read</h2>
+    <p class="sub">Five things worth knowing today. Underlined words open a plain meaning.</p>
+    <div id="briefCards"><p class="empty">Loading…</p></div>
+  </section>
+
+  <details class="fold" id="full"><summary><span>The full story<small>Nine short chapters: the sky, the days, why it moved, the calendar, the bet, the record</small></span></summary><div class="fb">
   <section class="ch" id="c-sky">
     <p class="kick">1 · The sky</p>
     <h2 id="skyH">How scared is the market?</h2>
@@ -317,9 +346,11 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;l
     <p class="small" id="wxSrc"></p>
   </section>
 
-  <div class="deeper"><a href="#weather">Go deeper: the observatory</a></div>
+  </div></details>
   <p class="small" style="text-align:center;margin:8px 0 0">For learning, not trade advice. Paper trades only, never real money.</p>
 </div>
+
+<details class="fold deep" id="deep"><summary><span>Go deeper: the observatory<small>What it can see, scorecard, look-alike days, money map, bench, shock simulator, method</small></span></summary><div class="fb">
 
 <section class="band" id="weather"><div class="wrap">
   <div class="top">
@@ -434,6 +465,7 @@ details{border-top:1px solid var(--line);padding:10px 0}summary{cursor:pointer;l
     </div>
   </div>
 </div></section>
+</div></details>
 
 <script>
 {
@@ -720,6 +752,8 @@ const W={
  reasons:{t:'Reason scoreboard',what:'Each trade\'s reasons carry a label (rates, fear, earnings, momentum, news). This counts how often each kind of reason turned out right.',why:'Over months it shows which kinds of thinking actually work, separate from luck in the money.',ex:'A coach tracking which plays score, not just whether the team won.'},
  challenger:{t:'Challenger',what:'A new idea tested against the method the desk uses now, on years it never saw.',why:'Like a boxing challenger: it has to beat the champion, clearly, to take the title.',ex:'A new route to work only replaces your usual one if it\'s faster on most days, not just once.'},
  basebuy:{t:'Buy and hold',what:'Simply owning the S&P and doing nothing.',why:'The yardstick every trading idea must beat, because it costs no effort.',ex:'Leaving money in a savings account: any clever plan has to beat it to be worth the trouble.'},
+ stake:{t:'Sizing by confidence',what:'How much of the book goes on a bet: 2 x (2p - 1), where p is how sure the desk is. The rest stays in cash.',why:'A sure bet gets more money, a coin toss gets almost none.',ex:'54% sure puts 16% in ($1,600 of $10,000); 60% puts 40% in; 75% or more goes all in.'},
+ storm:{t:'Storm odds',what:'The chance the fear gauge (VIX) closes above 30 at least once in the next 20 trading days, about a month.',why:'Above 30 is where markets usually feel like a real storm: 2-3% days become common.',ex:'Like a forecast of a 30% chance of thunderstorms this month: worth packing an umbrella, not cancelling plans.'},
  strain:{t:'Strain',what:'How unusual something is right now compared with its own last three years.',why:'Zero is normal; higher means more stress than usual.',ex:'Your heart rate compared with your own normal, not someone else\'s.'},
 };
 let S=null,T=null,NW=null,LN=null,CH=null,TODAY=null,O=null;
@@ -822,7 +856,7 @@ function money(v){return (v<0?'−$':'+$')+fmt(Math.abs(v))}
 function record(){
  const it=lastDone(),y=$('wxYest');
  if(it){const r=it.result;y.innerHTML=`<p class="big">${SHORT(it.for)}: I was <b>${it.call}</b>. SPY ${sg(r.spy_pct,2)}. The reason ${r.reason_held==='yes'?'held up':r.reason_held==='no'?'was wrong':'partly held'}${(r.reason_held==='no'&&r.pnl>=0)||(r.reason_held==='yes'&&r.pnl<0)?' (the money and the reason disagree, so luck played a part)':''}.</p>
-  <div class="res"><div class="${r.pnl>=0?'g':'r'}"><b>${money(r.pnl)}</b>made that day</div><div><b>$${fmt(r.value)}</b>book value</div><div><b>${T.curve&&T.curve.length?money(T.curve.at(-1).book-T.curve.at(-1).spy):'–'}</b>vs <button data-term="basebuy">buy and hold</button></div></div>
+  <div class="res"><div class="${r.pnl>=0?'g':'r'}"><b>${money(r.pnl)}</b>made that day${it.stake!=null?` (stake ${pc(it.stake)})`:''}</div><div><b>${(()=>{const b=bookSplit();return b?money(b.trade-b.spy):'–'})()}</b>up/down trades vs <button data-term="basebuy">buy and hold</button></div><div><b>${(()=>{const b=bookSplit();return b&&b.side!=null?money(b.side):'–'})()}</b>from the $100 range bets</div></div>
   ${r.lesson?`<p class="ex"><b>Lesson</b>${rich(r.lesson)}</p>`:''}`}
  else y.innerHTML=`<p class="empty">No graded trades yet. The book starts with $${fmt((T&&T.start_value)||10000)} on paper${T&&T.start?' on '+SHORT(T.start):''}; the first grade appears the evening after the first trade.</p>`;
  drawTrk();
@@ -841,7 +875,7 @@ function drawTrk(){const svg=$('wxTrk'),C=(T&&T.curve)||[];const w=svg.clientWid
  let s='';[lo,hi].forEach(v=>s+=`<text x="${L-6}" y="${y(v)+4}" text-anchor="end">$${fmt(v)}</text>`);
  s+=`<text x="${L}" y="${h-4}">${SHORT(C[0].date)}</text><text x="${w-R}" y="${h-4}" text-anchor="end">${SHORT(C.at(-1).date)}</text>`;
  s+=line('spy','#a9bed3',true)+line('book','#ff7a3d');svg.innerHTML=s;
- const e=C.at(-1);$('trkCap').innerHTML=`<span style="color:#ff7a3d">━</span> paper book $${fmt(e.book)} · <span style="color:#a9bed3">╍</span> simply holding the S&amp;P $${fmt(e.spy)}. Honest note: in tests since 2019, no daily signal beat simply holding.`}
+ const e=C.at(-1),bs=bookSplit();$('trkCap').innerHTML=`<span style="color:#ff7a3d">━</span> paper book $${fmt(e.book)} · <span style="color:#a9bed3">╍</span> simply holding the S&amp;P $${fmt(e.spy)}.${bs&&bs.side!=null?` Of the gap, ${money(bs.trade-bs.spy)} came from the up/down trades and ${money(bs.side)} from the $100 range bets.`:''} Honest note: in tests since 2019, no daily signal beat simply holding.`}
 new ResizeObserver(drawTrk).observe($('wxTrk'));
 
 /* ---------- learning ---------- */
@@ -861,7 +895,64 @@ function learnBox(){
 function watch(){const w=S&&S.watch;$('watchH').textContent=w?w.title:'';$('watchP').innerHTML=w?rich(w.text):'';
  const src=(S&&S.sources)||[];$('wxSrc').innerHTML=src.length?'Sources: '+src.map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)}).join(' · '):''}
 
-function render(){hero();recap();chain();evts(S&&S.today,$('wxToday'),'No big events listed.');evts(S&&S.next_days,$('wxNext'),'Nothing big on the calendar.');nextweek();thesis();record();learnBox();watch()}
+
+/* ---------- 60-second briefing (v3, 17 Dec 2026): storm tracker first, direction small ---------- */
+function nwCalc(){
+ if(!NW||NW.error)return null;
+ let px=NW.spx,asof=NW.as_of,xv=NW.gauge_value,gauge=NW.gauge;
+ const t=TODAY&&TODAY.date>NW.as_of?TODAY:null;
+ if(t&&t.spx){px=t.spx;asof=t.date;if(t.vix9d){xv=t.vix9d;gauge='VIX9D'}else if(t.vix&&!/VIX9D$/.test(gauge)){xv=t.vix}}
+ const s5=NW.k*xv/100*Math.sqrt(5/252),sd=NW.k*xv/100/Math.sqrt(252);
+ const N=x=>{const a=Math.abs(x)/Math.SQRT2,k=1/(1+.3275911*a),y=1-(((((1.061405429*k-1.453152027)*k)+1.421413741)*k-.284496736)*k+.254829592)*k*Math.exp(-a*a);return .5*(1+(x<0?-y:y))};
+ const r=NW.record&&NW.record['2019'];
+ return {px,asof,xv,s5,lo:px*Math.exp(-1.2816*s5),hi:px*Math.exp(1.2816*s5),p2:1-Math.pow(1-2*N(-.02/sd),5),held:r&&r.all&&r.all.rate};
+}
+const first=t=>{const m=String(t||'').match(/^.*?[.!?](\s|$)/);return m?m[0].trim():String(t||'')};
+const oneIn=p=>{if(p==null)return '–';const n=Math.round(1/p);return p>=.45&&p<=.55?'about even odds':n<=1?'very likely':`about 1 in ${n}`};
+/* the daily book: split the up/down trade from the $100 side bets, so luck on one never reads as skill on the other */
+function bookSplit(){
+ const it=(T&&T.items||[]).filter(i=>i.result);if(!it.length)return null;
+ const start=(T&&T.start_value)||10000;let spy=start,trade=start;
+ it.forEach(i=>{const st=i.stake!=null?i.stake:1,dir=i.call==='short'?-1:1;spy*=1+i.result.spy_pct/100;trade*=1+st*dir*i.result.spy_pct/100});
+ const last=it.at(-1).result.value,side=last!=null?last-start-it.reduce((a,i)=>a+(i.result.pnl||0),0):null;
+ return {n:it.length,start,spy,trade,side,last,since:it[0].date}
+}
+/* stake by confidence (Rk 17 Dec): 2 x (2p - 1) of the book, capped at 100%, rest in cash */
+const stakeOf=it=>it.stake!=null?it.stake:(it.prob!=null?Math.min(1,Math.max(0,2*(2*Math.max(it.prob,1-it.prob)-1))):null);
+function brief(){
+ const box=$('briefCards');const C=[];
+ const v=liveVix(),d=v/Math.sqrt(252),nw=nwCalc();
+ C.push({k:'How rough it gets',i:`Expect ${v<18?'calm':v<25?'normal-to-bumpy':v<30?'stormy':'very stormy'} days: a typical day moves about ±${d.toFixed(1)}%, or ±$${fmt(10*d)} on $1,000.`,
+  e:`That comes from the <button data-term="vix">fear gauge</button> at ${fmt(v,1)} (${mood(v).toLowerCase()}). Under 18 is calm, above 25 is stormy, above 30 is a real storm.`+
+   (nw?`<br><b>Next week:</b> 8 weeks in 10 the S&amp;P ends between <b>${fmt(nw.lo)}</b> and <b>${fmt(nw.hi)}</b> (±${(nw.s5*100).toFixed(1)}%). Odds of at least one 2%+ day: <b>${pc(nw.p2)}</b>.${nw.held?` This kind of range held ${pc(nw.held)} of the time since 2019.`:''}`:'')});
+ const st=O&&O.storm,w=O&&O.weather;
+ if(w||st){const c=st&&!st.error?st.cuts:[];const mod=w?w.vix30:null,hist=c[1]&&c[1].rate;
+  C.push({k:'Storm odds',i:`A <button data-term="storm">real storm</button> (VIX above 30) within a month: ${mod!=null?`${pc(mod)}, ${oneIn(mod)}`:'–'}.${hist!=null?` On days like this since 1990 it happened ${pc(hist)} of the time.`:''}`,
+   tbl:c.map(x=>`<span>${esc(x.label)}${x.n<40?' <i>(too few to trust)</i>':''}</span><span>${x.rate!=null?pc(x.rate):'–'} of ${x.n}</span>`).join(''),
+   e:`Possible, not likely. Different ways of picking "days like today" give different answers, so all of them are shown with how many cases each rests on.`})}
+ if(S){const R=S.recap||[],last=R.at(-1);
+  C.push({k:'What moved it',i:rich(first(last&&last.why||S.headline||'')),e:S.clue?`<b>The clue:</b> ${rich(S.clue)}`:''})}
+ const days=(S&&S.deck&&S.deck.days||[]).slice().sort((a,b)=>(b.lv||0)-(a.lv||0)).slice(0,2).sort((a,b)=>(a.n||0)-(b.n||0));
+ const up=days.length?days.map(x=>`<b>${esc(x.d)} ${esc(String(x.n||''))}:</b> ${rich(x.t)}. ${rich(first(x.y||x.x))}`):(S&&S.next_days||[]).slice(0,2).map(x=>`<b>${esc(x.when||x.time||'')}:</b> ${rich(first(x.what))}`);
+ if(up.length)C.push({k:'What could shake it',i:up[0],e:up.slice(1).join('<br>')});
+ const it=lastOpen(),b=bookSplit();
+ if(it||b){let i='',e='';
+  if(it){const sk=stakeOf(it);i=`Direction: a small ${it.call==='long'?'up':'down'} bet, only ${pc(it.prob)} sure. ${it.prob<.6&&it.prob>.4?'That is close to a coin toss, so it is a learning bet, not a view.':'A real lean, still kept small.'}`;
+   e=sk!=null?`${it.stake!=null?'<button data-term="stake">Stake</button>':'<button data-term="stake">Sized by confidence</button> it would be'} ${pc(sk)} of the book, about $${fmt(sk*((b&&b.last)||10000))}.`:''}
+  if(b){const tr=(b.trade/b.start-1)*100,sp=(b.spy/b.start-1)*100;
+   e+=`${e?'<br>':''}<b>Since ${SHORT(b.since)}:</b> up/down trades ${sg(tr)}, simply holding the S&amp;P ${sg(sp)}`+(Math.abs(tr-sp)<.05?' (identical: every bet was the full book, long)':'')+
+    (b.side!=null&&Math.abs(b.side)>=1?`. The $100 range bets added ${money(b.side)}. Those test whether the stated odds are honest; they say nothing about picking direction.`:'.')}
+  C.push({k:'The small bet',i,e})}
+ box.innerHTML=C.map((c,n)=>`<div class="bc"><span class="n">${n+1}</span><div><p class="k">${c.k}</p><p class="i">${c.i}</p>${c.tbl?`<div class="e tbl">${c.tbl}</div>`:''}${c.e?`<p class="e">${c.e}</p>`:''}</div></div>`).join('')+
+  ((it&&it.wrong_if)||(S&&S.watch)?`<p class="ex"><b>What would change the picture</b>${rich(it&&it.wrong_if?it.wrong_if:first(S.watch.text))}</p>`:'');
+}
+/* open a fold when a link points inside it */
+function openTo(h){const el=h&&document.getElementById(h.replace('#',''));if(!el)return;let p=el.closest('details.fold');while(p){p.open=true;p=p.parentElement.closest('details.fold')}requestAnimationFrame(()=>el.scrollIntoView())}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){const h=a.getAttribute('href');if(h.length>1){e.preventDefault();openTo(h);history.replaceState(null,'',h)}}});
+if(location.hash)setTimeout(()=>openTo(location.hash),50);
+
+
+function render(){brief();hero();recap();chain();evts(S&&S.today,$('wxToday'),'No big events listed.');evts(S&&S.next_days,$('wxNext'),'Nothing big on the calendar.');nextweek();thesis();record();learnBox();watch()}
 
 async function boot(){
  const [s,t,o,c]=await Promise.all([getJSON('story.json'),getJSON('trades.json'),getJSON('oracle.json'),getJSON('challenger.json')]);

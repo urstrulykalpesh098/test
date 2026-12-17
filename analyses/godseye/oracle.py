@@ -621,6 +621,11 @@ def build(with_backtest=True, prev=None, record=True):
         out["nextweek"] = nextweek.build()
     except Exception as e:
         out["nextweek"] = {"error": str(e)}
+    try:   # storm check (17 Dec): VIX 30+ odds under several honest "days like today" cuts
+        from analyses.godseye import stormcheck
+        out["storm"] = stormcheck.build()
+    except Exception as e:
+        out["storm"] = {"error": str(e)}
     if record:
         try:
             from analyses.godseye import learn
@@ -632,7 +637,7 @@ def build(with_backtest=True, prev=None, record=True):
 
 def latest_doc(d):
     """Small daily part of the oracle for the page db (godseye/latest, copied by the close run)."""
-    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan", "learn", "nextweek") if k in d} | \
+    return {k: d[k] for k in ("version", "built_utc", "as_of", "chosen", "state", "weather", "analogs", "fan", "learn", "nextweek", "storm") if k in d} | \
         {"history": d["history"][-120:]}
 
 
