@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -32,7 +32,8 @@
     "2026-12-11",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -62,10 +63,11 @@
     "2026-12-11": 23,
     "2026-12-14": 0,
     "2026-12-15": 17,
-    "2026-12-16": 0
+    "2026-12-16": 19,
+    "2026-12-17": 0
    },
-   "filed_total": 2007,
-   "tagged_total": 292,
+   "filed_total": 2026,
+   "tagged_total": 294,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -336,6 +338,9 @@
     ],
     "HB1499": [
      "power_grid"
+    ],
+    "HB1517": [
+     "banking_finance"
     ],
     "HB155": [
      "banking_finance"
@@ -948,6 +953,9 @@
     "SB526": [
      "ai_tech"
     ],
+    "SB530": [
+     "water"
+    ],
     "SB59": [
      "water"
     ],
@@ -970,8 +978,8 @@
    },
    "by_theme": {
     "property_tax": 86,
-    "banking_finance": 41,
-    "water": 38,
+    "banking_finance": 42,
+    "water": 39,
     "insurance": 31,
     "data_centers": 26,
     "power_grid": 25,
@@ -983,28 +991,6 @@
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "HB1318",
-     "author": "Childs",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Relating to the eligibility of land for appraisal for ad valorem tax purposes as qualified open-space land on the basis of its use as an urban farm.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1318"
-    },
-    {
-     "bill": "HB1321",
-     "author": "Oliverson",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Relating to the transfer and statutory novation of insurance policies from a transferring insurer to an assuming insurer through an insurance business transfer ",
-     "themes": [
-      "insurance"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1321"
-    },
     {
      "bill": "HB1322",
      "author": "Pierson",
@@ -1424,15 +1410,37 @@
      ],
      "filed": "2026-12-15",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB526"
+    },
+    {
+     "bill": "HB1517",
+     "author": "Orr",
+     "last_action": "12/16/2026 H Filed",
+     "caption": "Relating to investment information for funds deposited in the registry of a court and liability regarding that investment.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-16",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1517"
+    },
+    {
+     "bill": "SB530",
+     "author": "Perry",
+     "last_action": "12/16/2026 S Filed",
+     "caption": "Relating to a streamlined approval process for an application to amend a certificate of convenience and necessity for water or wastewater service to facilitate ",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-16",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB530"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-09",
-   "count": 25,
+   "since": "2026-12-10",
+   "count": 23,
    "by_type": {
     "Proposed Rule": 16,
-    "Rule": 9
+    "Rule": 7
    },
    "relevant": [
     {
@@ -1568,12 +1576,10 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 27
+    "days_away": 26
    }
   ],
-  "flags": [
-   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1499 (Relating to the establishment of the Electric Truck Advisory Council.)"
-  ],
+  "flags": [],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
    "Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
@@ -1582,54 +1588,23 @@
  "day_policy": {
   "tx_new_tagged": [
    {
-    "bill": "HB1498",
-    "caption": "Relating to requirements for the physical presence of a borrower for signing certain documents related to a home equity loan.",
+    "bill": "HB1517",
+    "caption": "Relating to investment information for funds deposited in the registry of a court and liability regarding that investment.",
     "themes": [
      "banking_finance"
     ]
    },
    {
-    "bill": "HB1499",
-    "caption": "Relating to the establishment of the Electric Truck Advisory Council.",
+    "bill": "SB530",
+    "caption": "Relating to a streamlined approval process for an application to amend a certificate of convenience and necessity for water or wastewater service to facilitate a service area transfer involving a special utility district providing service through 10,000 or more taps or connections.",
     "themes": [
-     "power_grid"
-    ]
-   },
-   {
-    "bill": "HJR89",
-    "caption": "Proposing a constitutional amendment authorizing the legislature to provide for exceptions to the requirement that a home equity loan be closed only at the office of the lender, an attorney at law, or a title company.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "SB523",
-    "caption": "Relating to the sampling, testing, and reporting requirements for produced water used or transferred for beneficial use.",
-    "themes": [
-     "oil_gas",
      "water"
-    ]
-   },
-   {
-    "bill": "SB525",
-    "caption": "Relating to requiring the placement of signs on or near virtual currency kiosks warning of certain risks of virtual currency kiosk transactions; authorizing a fee.",
-    "themes": [
-     "crypto_digital"
-    ]
-   },
-   {
-    "bill": "SB526",
-    "caption": "Relating to disclosures about certain automated posts on social media platforms.",
-    "themes": [
-     "ai_tech"
     ]
    }
   ],
-  "tx_filed_total": 2007,
-  "fr_count": 25,
-  "flags": [
-   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1499 (Relating to the establishment of the Electric Truck Advisory Council.)"
-  ]
+  "tx_filed_total": 2026,
+  "fr_count": 23,
+  "flags": []
  },
- "mirror_built_utc": "2026-12-16T10:17Z"
+ "mirror_built_utc": "2026-12-17T03:20Z"
 }
