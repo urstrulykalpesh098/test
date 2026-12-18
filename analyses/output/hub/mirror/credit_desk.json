@@ -1,52 +1,52 @@
 {
  "meta_credit": {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
     "label": "HY OAS",
-    "as_of": "2026-12-15",
-    "last": 3.91,
-    "chg_5": 31.0,
-    "chg_20": 48.0,
+    "as_of": "2026-12-16",
+    "last": 3.89,
+    "chg_5": 24.0,
+    "chg_20": 42.0,
     "pctile_3y": 98,
-    "z_3y": 2.74
+    "z_3y": 2.67
    },
    "BAMLH0A1HYBB": {
     "label": "BB OAS",
-    "as_of": "2026-12-15",
-    "last": 2.41,
-    "chg_5": 27.0,
-    "chg_20": 37.0,
+    "as_of": "2026-12-16",
+    "last": 2.39,
+    "chg_5": 22.0,
+    "chg_20": 34.0,
     "pctile_3y": 98,
-    "z_3y": 2.63
+    "z_3y": 2.52
    },
    "BAMLH0A3HYC": {
     "label": "CCC OAS",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "last": 13.7,
-    "chg_5": 11.0,
-    "chg_20": 41.0,
+    "chg_5": 1.0,
+    "chg_20": 17.0,
     "pctile_3y": 99,
-    "z_3y": 3.13
+    "z_3y": 3.1
    },
    "BAMLC0A0CM": {
     "label": "IG OAS",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "last": 1.03,
     "chg_5": 8.0,
-    "chg_20": 11.0,
+    "chg_20": 10.0,
     "pctile_3y": 96,
     "z_3y": 1.88
    },
    "BAMLC0A4CBBB": {
     "label": "BBB OAS",
-    "as_of": "2026-12-15",
-    "last": 1.28,
-    "chg_5": 8.0,
+    "as_of": "2026-12-16",
+    "last": 1.29,
+    "chg_5": 9.0,
     "chg_20": 13.0,
     "pctile_3y": 96,
-    "z_3y": 1.89
+    "z_3y": 1.98
    },
    "NFCI": {
     "label": "Chicago Fed NFCI",
@@ -68,25 +68,25 @@
    },
    "DCPF3M": {
     "label": "3m AA financial CP",
-    "as_of": "2026-12-15",
-    "last": 4.35,
-    "chg_5": 3.0,
+    "as_of": "2026-12-16",
+    "last": 4.36,
+    "chg_5": 20.0,
     "chg_20": 25.0,
-    "pctile_3y": 61,
+    "pctile_3y": 62,
     "z_3y": 0.39
    },
    "DTB3": {
     "label": "3m T-bill",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "last": 4.28,
     "chg_5": 2.0,
-    "chg_20": 12.0,
+    "chg_20": 13.0,
     "pctile_3y": 66,
     "z_3y": -0.03
    },
    "IORB": {
     "label": "IORB",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "last": 4.15,
     "chg_5": 0.0,
     "chg_20": 25.0,
@@ -95,45 +95,45 @@
    },
    "EFFR": {
     "label": "EFFR",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "last": 4.14,
     "chg_5": 25.0,
     "chg_20": 26.0,
     "pctile_3y": 41,
-    "z_3y": -0.38
+    "z_3y": -0.37
    },
    "CCC minus BB": {
     "label": "CCC minus BB",
-    "as_of": "2026-12-15",
-    "last": 11.29,
-    "chg_5": -16.0,
-    "chg_20": 4.0,
-    "pctile_3y": 96,
-    "z_3y": 2.88
+    "as_of": "2026-12-16",
+    "last": 11.309999999999999,
+    "chg_5": -21.0,
+    "chg_20": -17.0,
+    "pctile_3y": 97,
+    "z_3y": 2.87
    },
    "CP minus T-bill": {
     "label": "CP minus T-bill",
-    "as_of": "2026-12-15",
-    "last": 0.0699999999999994,
-    "chg_5": 1.0,
+    "as_of": "2026-12-16",
+    "last": 0.08000000000000007,
+    "chg_5": 18.0,
     "chg_20": 0.0,
-    "pctile_3y": 32,
-    "z_3y": -0.43
+    "pctile_3y": 42,
+    "z_3y": -0.35
    }
   },
   "funding": {
    "sofr": {
-    "as_of": "2026-12-15",
-    "rate": 4.2,
-    "p1": 4.1,
-    "p99": 4.27,
-    "volume_bn": 3336,
-    "p99_minus_p1_bp": 17,
-    "minus_iorb_bp": 5,
-    "days_above_iorb_20": 1
+    "as_of": "2026-12-16",
+    "rate": 4.18,
+    "p1": 4.12,
+    "p99": 4.25,
+    "volume_bn": 3297,
+    "p99_minus_p1_bp": 13,
+    "minus_iorb_bp": 3,
+    "days_above_iorb_20": 2
    },
-   "rrp_last_usd": 9871000000,
-   "srf_max_2w_usd": 2604000000
+   "rrp_last_usd": 19502000000,
+   "srf_max_2w_usd": 1010000000
   },
   "deals": {
    "as_of": "2026-12-16",
@@ -386,17 +386,17 @@
   },
   "divergence": {
    "now": {
-    "as_of": "2026-12-15",
-    "hy_widen_20_bp": 57,
-    "spx": 6893.46,
-    "spx_off_60d_high_pct": -11.84,
+    "as_of": "2026-12-16",
+    "hy_widen_20_bp": 46,
+    "spx": 6974.08,
+    "spx_off_60d_high_pct": -10.81,
     "firing": false
    },
    "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
    "sample": {
     "from": "2023-12-18",
-    "to": "2026-12-15",
-    "days": 751,
+    "to": "2026-12-16",
+    "days": 752,
     "fire_days": 16,
     "episodes": 2,
     "episode_dates": [
@@ -418,13 +418,13 @@
    },
    "all_days": {
     "5d": {
-     "n": 746,
-     "avg_pct": 0.29,
+     "n": 747,
+     "avg_pct": 0.28,
      "pct_down": 41
     },
     "20d": {
-     "n": 731,
-     "avg_pct": 1.22,
+     "n": 732,
+     "avg_pct": 1.21,
      "pct_down": 31
     }
    },
@@ -435,8 +435,8 @@
   },
   "flags": [
    "HY spread at 98th pct of 3y range: wide",
-   "SOFR 5bp above IORB: repo funding tight",
-   "Standing repo facility used: up to $2.6B in 2 weeks"
+   "SOFR 3bp above IORB: repo funding tight",
+   "Standing repo facility used: up to $1.0B in 2 weeks"
   ],
   "gaps": [
    "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
@@ -451,21 +451,21 @@
   ]
  },
  "day_credit": {
-  "hy_oas": 3.91,
+  "hy_oas": 3.89,
   "ig_oas": 1.03,
   "ccc_oas": 13.7,
-  "spread_as_of": "2026-12-15",
+  "spread_as_of": "2026-12-16",
   "nfci": -0.433,
   "stlfsi": -0.2243,
-  "sofr_minus_iorb_bp": 5,
+  "sofr_minus_iorb_bp": 3,
   "rw_count": 1,
   "b5_ratio": 1.16,
   "divergence_firing": false,
   "flags": [
    "HY spread at 98th pct of 3y range: wide",
-   "SOFR 5bp above IORB: repo funding tight",
-   "Standing repo facility used: up to $2.6B in 2 weeks"
+   "SOFR 3bp above IORB: repo funding tight",
+   "Standing repo facility used: up to $1.0B in 2 weeks"
   ]
  },
- "mirror_built_utc": "2026-12-17T03:20Z"
+ "mirror_built_utc": "2026-12-18T02:24Z"
 }

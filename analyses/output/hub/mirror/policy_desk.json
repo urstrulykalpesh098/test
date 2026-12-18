@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -33,7 +33,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -64,10 +65,11 @@
     "2026-12-14": 0,
     "2026-12-15": 17,
     "2026-12-16": 19,
-    "2026-12-17": 0
+    "2026-12-17": 83,
+    "2026-12-18": 0
    },
-   "filed_total": 2026,
-   "tagged_total": 294,
+   "filed_total": 2109,
+   "tagged_total": 309,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -341,6 +343,15 @@
     ],
     "HB1517": [
      "banking_finance"
+    ],
+    "HB1521": [
+     "oil_gas"
+    ],
+    "HB1526": [
+     "water"
+    ],
+    "HB1536": [
+     "property_tax"
     ],
     "HB155": [
      "banking_finance"
@@ -757,6 +768,9 @@
     "HJR89": [
      "banking_finance"
     ],
+    "HJR91": [
+     "property_tax"
+    ],
     "HR31": [
      "permitting"
     ],
@@ -956,8 +970,35 @@
     "SB530": [
      "water"
     ],
+    "SB537": [
+     "property_tax"
+    ],
+    "SB563": [
+     "insurance"
+    ],
+    "SB577": [
+     "power_grid"
+    ],
+    "SB578": [
+     "power_grid"
+    ],
+    "SB582": [
+     "property_tax"
+    ],
+    "SB588": [
+     "banking_finance"
+    ],
     "SB59": [
      "water"
+    ],
+    "SB591": [
+     "property_tax"
+    ],
+    "SB592": [
+     "banking_finance"
+    ],
+    "SB593": [
+     "banking_finance"
     ],
     "SB67": [
      "banking_finance"
@@ -974,188 +1015,29 @@
     "SJR16": [
      "water",
      "property_tax"
+    ],
+    "SJR18": [
+     "property_tax"
+    ],
+    "SJR19": [
+     "property_tax"
     ]
    },
    "by_theme": {
-    "property_tax": 86,
-    "banking_finance": 42,
-    "water": 39,
-    "insurance": 31,
+    "property_tax": 93,
+    "banking_finance": 45,
+    "water": 40,
+    "insurance": 32,
+    "power_grid": 27,
     "data_centers": 26,
-    "power_grid": 25,
     "ai_tech": 25,
     "permitting": 24,
-    "oil_gas": 13,
+    "oil_gas": 14,
     "crypto_digital": 6,
     "esg_boycott": 1
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "HB1322",
-     "author": "Pierson",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Relating to a local option exemption from ad valorem taxation by a taxing unit of all or part of the appraised value of the residence homestead of a peace offic",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1322"
-    },
-    {
-     "bill": "HJR81",
-     "author": "Plesa",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of a portion of the market value of a pro",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR81"
-    },
-    {
-     "bill": "HJR82",
-     "author": "Pierson",
-     "last_action": "12/01/2026 H Filed",
-     "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a political subdivision of all or part of the appraised va",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-01",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR82"
-    },
-    {
-     "bill": "HB1328",
-     "author": "Spencer",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to the removal of certain proposed reservoir sites from the state water plan.",
-     "themes": [
-      "water"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1328"
-    },
-    {
-     "bill": "HB1336",
-     "author": "Gervin-Hawkins",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to a study on the impact of certain seed banks and seed preservation on access to food and the environment.",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1336"
-    },
-    {
-     "bill": "HB1344",
-     "author": "Curry",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1344"
-    },
-    {
-     "bill": "HB1348",
-     "author": "Sethi",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to restrictive covenants regulating certain landscaping and water conservation practices.",
-     "themes": [
-      "water"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1348"
-    },
-    {
-     "bill": "HB1351",
-     "author": "Sethi",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of ",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1351"
-    },
-    {
-     "bill": "HB1352",
-     "author": "Sethi",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of ",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1352"
-    },
-    {
-     "bill": "HB1355",
-     "author": "Sethi",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to a grant program and insurance discount for wildfire loss prevention measures for certain residential property.",
-     "themes": [
-      "insurance"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1355"
-    },
-    {
-     "bill": "HB1358",
-     "author": "Sethi",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Relating to restrictions on the purchase of a single-family home by an investment firm.",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1358"
-    },
-    {
-     "bill": "HR31",
-     "author": "Curry",
-     "last_action": "12/02/2026 H Filed",
-     "caption": "Congratulating Roy and Linda Ewing of Moody on visiting all 254 Texas counties.",
-     "themes": [
-      "permitting"
-     ],
-     "filed": "2026-12-02",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HR31"
-    },
-    {
-     "bill": "HB1368",
-     "author": "Martinez Fischer",
-     "last_action": "12/03/2026 H Filed",
-     "caption": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
-     "themes": [
-      "insurance"
-     ],
-     "filed": "2026-12-03",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1368"
-    },
-    {
-     "bill": "HB1372",
-     "author": "Walle",
-     "last_action": "12/03/2026 H Filed",
-     "caption": "Relating to the response by a water or sewer utility to a billing inquiry from a customer who receives retail water or sewer utility service.",
-     "themes": [
-      "water"
-     ],
-     "filed": "2026-12-03",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1372"
-    },
-    {
-     "bill": "SB477",
-     "author": "Flores",
-     "last_action": "12/03/2026 S Filed",
-     "caption": "Relating to the continuation of the water quality protection area pilot program.",
-     "themes": [
-      "water"
-     ],
-     "filed": "2026-12-03",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB477"
-    },
     {
      "bill": "SB481",
      "author": "Rehmet",
@@ -1432,17 +1314,221 @@
      ],
      "filed": "2026-12-16",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB530"
+    },
+    {
+     "bill": "HB1521",
+     "author": "Morales, Eddie",
+     "last_action": "12/17/2026 H Filed",
+     "caption": "Relating to the rights of certain parties in connection with the performance of certain tests on certain inactive wells subject to the jurisdiction of the Railr",
+     "themes": [
+      "oil_gas"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1521"
+    },
+    {
+     "bill": "HB1526",
+     "author": "Cole",
+     "last_action": "12/17/2026 H Filed",
+     "caption": "Relating to aquifer storage and recovery projects that transect a portion of the Edwards Aquifer.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1526"
+    },
+    {
+     "bill": "HB1536",
+     "author": "Barry",
+     "last_action": "12/17/2026 H Filed",
+     "caption": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1536"
+    },
+    {
+     "bill": "HJR91",
+     "author": "Barry",
+     "last_action": "12/17/2026 H Filed",
+     "caption": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad ",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR91"
+    },
+    {
+     "bill": "SB537",
+     "author": "Cook, David",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to the repeal of the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a taxing unit.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB537"
+    },
+    {
+     "bill": "SB563",
+     "author": "Men\u00e9ndez",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to an interim study by the State Office of Risk Management regarding property and casualty insurance costs incurred by public schools.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB563"
+    },
+    {
+     "bill": "SB577",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to vegetation management by electric utilities and telecommunications providers.",
+     "themes": [
+      "power_grid"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB577"
+    },
+    {
+     "bill": "SB578",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to prohibiting the use of electric resistance as a primary heat source in certain residential buildings.",
+     "themes": [
+      "power_grid"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB578"
+    },
+    {
+     "bill": "SB582",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to a requirement that a person provide or contribute to the cost of child care for the person's employees in order to be eligible to receive a limitati",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB582"
+    },
+    {
+     "bill": "SB588",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to the issuance of obligations by certain counties to pay the unfunded liabilities of those counties to a public retirement system.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB588"
+    },
+    {
+     "bill": "SB591",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to the continuation of a limitation on increases in the appraised value of a residence homestead for ad valorem tax purposes if the property is acquire",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB591"
+    },
+    {
+     "bill": "SB592",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to the eligibility of municipal solid waste personnel for the Homes for Texas Heroes home loan program.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB592"
+    },
+    {
+     "bill": "SB593",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Relating to the eligibility of nurses for the Homes for Texas Heroes home loan program.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB593"
+    },
+    {
+     "bill": "SJR18",
+     "author": "Cook, David",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Proposing a constitutional amendment to repeal the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a p",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SJR18"
+    },
+    {
+     "bill": "SJR19",
+     "author": "Miles",
+     "last_action": "12/17/2026 S Filed",
+     "caption": "Proposing a constitutional amendment to authorize the legislature to provide for the continuation of a limitation on the maximum appraised value of a residence ",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-17",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SJR19"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-10",
-   "count": 23,
+   "since": "2026-12-11",
+   "count": 22,
    "by_type": {
-    "Proposed Rule": 16,
-    "Rule": 7
+    "Proposed Rule": 14,
+    "Rule": 8
    },
    "relevant": [
+    {
+     "title": "Short Position and Short Activity Reporting",
+     "type": "Proposed Rule",
+     "date": "2026-12-17",
+     "agencies": [
+      "Securities and Exchange Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting"
+    },
+    {
+     "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "type": "Proposed Rule",
+     "date": "2026-12-17",
+     "agencies": [
+      "Securities and Exchange Commission"
+     ],
+     "significant": true,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
+    },
+    {
+     "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+     "type": "Rule",
+     "date": "2026-12-17",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": null,
+     "themes": [
+      "permitting"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona"
+    },
     {
      "title": "Reporting of Securities Loans",
      "type": "Proposed Rule",
@@ -1533,19 +1619,6 @@
       "permitting"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications"
-    },
-    {
-     "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
-     "type": "Proposed Rule",
-     "date": "2026-12-10",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "water"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1576,10 +1649,13 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 26
+    "days_away": 25
    }
   ],
-  "flags": [],
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1521 (Relating to the rights of certain parties in connection with the performance of )",
+   "Federal Register: 1 significant rules from tracked agencies since 2026-12-11, e.g. Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities "
+  ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
    "Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
@@ -1588,23 +1664,117 @@
  "day_policy": {
   "tx_new_tagged": [
    {
-    "bill": "HB1517",
-    "caption": "Relating to investment information for funds deposited in the registry of a court and liability regarding that investment.",
+    "bill": "HB1521",
+    "caption": "Relating to the rights of certain parties in connection with the performance of certain tests on certain inactive wells subject to the jurisdiction of the Railroad Commission of Texas.",
+    "themes": [
+     "oil_gas"
+    ]
+   },
+   {
+    "bill": "HB1526",
+    "caption": "Relating to aquifer storage and recovery projects that transect a portion of the Edwards Aquifer.",
+    "themes": [
+     "water"
+    ]
+   },
+   {
+    "bill": "HB1536",
+    "caption": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HJR91",
+    "caption": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "SB537",
+    "caption": "Relating to the repeal of the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a taxing unit.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "SB563",
+    "caption": "Relating to an interim study by the State Office of Risk Management regarding property and casualty insurance costs incurred by public schools.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "SB577",
+    "caption": "Relating to vegetation management by electric utilities and telecommunications providers.",
+    "themes": [
+     "power_grid"
+    ]
+   },
+   {
+    "bill": "SB578",
+    "caption": "Relating to prohibiting the use of electric resistance as a primary heat source in certain residential buildings.",
+    "themes": [
+     "power_grid"
+    ]
+   },
+   {
+    "bill": "SB582",
+    "caption": "Relating to a requirement that a person provide or contribute to the cost of child care for the person's employees in order to be eligible to receive a limitation on the taxable value of the person's property for school district maintenance and operations ad valorem tax purposes.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "SB588",
+    "caption": "Relating to the issuance of obligations by certain counties to pay the unfunded liabilities of those counties to a public retirement system.",
     "themes": [
      "banking_finance"
     ]
    },
    {
-    "bill": "SB530",
-    "caption": "Relating to a streamlined approval process for an application to amend a certificate of convenience and necessity for water or wastewater service to facilitate a service area transfer involving a special utility district providing service through 10,000 or more taps or connections.",
+    "bill": "SB591",
+    "caption": "Relating to the continuation of a limitation on increases in the appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
     "themes": [
-     "water"
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "SB592",
+    "caption": "Relating to the eligibility of municipal solid waste personnel for the Homes for Texas Heroes home loan program.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "SB593",
+    "caption": "Relating to the eligibility of nurses for the Homes for Texas Heroes home loan program.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "SJR18",
+    "caption": "Proposing a constitutional amendment to repeal the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a political subdivision.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "SJR19",
+    "caption": "Proposing a constitutional amendment to authorize the legislature to provide for the continuation of a limitation on the maximum appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+    "themes": [
+     "property_tax"
     ]
    }
   ],
-  "tx_filed_total": 2026,
-  "fr_count": 23,
-  "flags": []
+  "tx_filed_total": 2109,
+  "fr_count": 22,
+  "flags": [
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1521 (Relating to the rights of certain parties in connection with the performance of )",
+   "Federal Register: 1 significant rules from tracked agencies since 2026-12-11, e.g. Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities "
+  ]
  },
- "mirror_built_utc": "2026-12-17T03:20Z"
+ "mirror_built_utc": "2026-12-18T02:24Z"
 }

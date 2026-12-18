@@ -1,6 +1,6 @@
 {
  "meta_flows": {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "version": "flows v1.1 (2026-11-26)",
   "positioning": {
    "S&P 500": {
@@ -72,102 +72,41 @@
   },
   "cot_report_date": "2026-12-14",
   "margin": {
-   "month": "2026-11",
-   "debit_musd": 1360714.0,
-   "mom_pct": -6.05,
-   "yoy_pct": 12.1,
-   "yoy_pctile": 100,
-   "yoy_pctile_since": "2026-11",
-   "record_month": "2026-06",
-   "off_record_pct": -9.4,
-   "last_13": [
-    [
-     "2025-11",
-     1214321.0
-    ],
-    [
-     "2025-12",
-     1225597.0
-    ],
-    [
-     "2026-01",
-     1279042.0
-    ],
-    [
-     "2026-02",
-     1253192.0
-    ],
-    [
-     "2026-03",
-     1220922.0
-    ],
-    [
-     "2026-04",
-     1304281.0
-    ],
-    [
-     "2026-05",
-     1415557.0
-    ],
-    [
-     "2026-06",
-     1502072.0
-    ],
-    [
-     "2026-07",
-     1417225.0
-    ],
-    [
-     "2026-08",
-     1453832.0
-    ],
-    [
-     "2026-09",
-     1480054.0
-    ],
-    [
-     "2026-10",
-     1448360.0
-    ],
-    [
-     "2026-11",
-     1360714.0
-    ]
-   ]
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "spy": {
    "error": "ModuleNotFoundError: No module named 'openpyxl'"
   },
   "ivv": {
-   "as_of": "2026-12-16",
-   "shares_out": 1127200000.0,
+   "as_of": "2026-12-17",
+   "shares_out": 1160150000.0,
    "aum_usd": null,
    "flow_usd": null,
    "flow_since": null
   },
   "lev": {
    "per_1pct_usd": {
-    "Nasdaq-100": 2134883917,
-    "S&P 500": 435149025,
-    "Russell 2000": 20265141
+    "Nasdaq-100": 2389655026,
+    "S&P 500": 463022532,
+    "Russell 2000": 20472641
    },
    "last_session": {
     "Nasdaq-100": {
-     "flow": 4134395229,
-     "as_of": "2026-12-16",
-     "index_ret_pct": 2.02,
+     "flow": 9493446497,
+     "as_of": "2026-12-17",
+     "index_ret_pct": 4.38,
      "n": 4
     },
     "S&P 500": {
-     "flow": 493310788,
-     "as_of": "2026-12-16",
-     "index_ret_pct": 1.15,
+     "flow": 1397202055,
+     "as_of": "2026-12-17",
+     "index_ret_pct": 3.18,
      "n": 4
     },
     "Russell 2000": {
-     "flow": 16177227,
-     "as_of": "2026-12-16",
-     "index_ret_pct": 0.81,
+     "flow": 46982962,
+     "as_of": "2026-12-17",
+     "index_ret_pct": 2.34,
      "n": 2
     }
    },
@@ -175,72 +114,72 @@
     {
      "t": "TQQQ",
      "L": 3,
-     "aum": 28454761199.0,
-     "as_of": "2026-12-16",
-     "flow": 3262329309
+     "aum": 32816232240.0,
+     "as_of": "2026-12-17",
+     "flow": 7619532859
     },
     {
      "t": "SQQQ",
      "L": -3,
-     "aum": 1592228850.0,
-     "as_of": "2026-12-16",
-     "flow": 410768283
+     "aum": 1378772390.0,
+     "as_of": "2026-12-17",
+     "flow": 835134510
     },
     {
      "t": "QLD",
      "L": 2,
-     "aum": 11136245514.0,
-     "as_of": "2026-12-16",
-     "flow": 432428382
+     "aum": 12113209216.0,
+     "as_of": "2026-12-17",
+     "flow": 976506037
     },
     {
      "t": "QID",
      "L": -2,
-     "aum": 230097891.0,
-     "as_of": "2026-12-16",
-     "flow": 28869255
+     "aum": 216070356.0,
+     "as_of": "2026-12-17",
+     "flow": 62273091
     },
     {
      "t": "UPRO",
      "L": 3,
-     "aum": 4060520559.0,
-     "as_of": "2026-12-16",
-     "flow": 273053517
+     "aum": 4505911003.0,
+     "as_of": "2026-12-17",
+     "flow": 784785327
     },
     {
      "t": "SPXU",
      "L": -3,
-     "aum": 404832515.0,
-     "as_of": "2026-12-16",
-     "flow": 58094197
+     "aum": 366158872.0,
+     "as_of": "2026-12-17",
+     "flow": 154537493
     },
     {
      "t": "SSO",
      "L": 2,
-     "aum": 5782781763.0,
-     "as_of": "2026-12-16",
-     "flow": 129984652
+     "aum": 6141046363.0,
+     "as_of": "2026-12-17",
+     "flow": 369770257
     },
     {
      "t": "SDS",
      "L": -2,
-     "aum": 454704231.0,
-     "as_of": "2026-12-16",
-     "flow": 32178422
+     "aum": 431797995.0,
+     "as_of": "2026-12-17",
+     "flow": 88108978
     },
     {
      "t": "URTY",
      "L": 3,
-     "aum": 214569631.0,
-     "as_of": "2026-12-16",
-     "flow": 10126691
+     "aum": 229618029.0,
+     "as_of": "2026-12-17",
+     "flow": 30128807
     },
     {
      "t": "SRTY",
      "L": -3,
-     "aum": 61591358.0,
-     "as_of": "2026-12-16",
-     "flow": 6050536
+     "aum": 55796323.0,
+     "as_of": "2026-12-17",
+     "flow": 16854155
     }
    ]
   },
@@ -249,10 +188,10 @@
    "Asset managers S&P 500 futures net at 3th percentile of 3 years (most short / least long), CFTC 2026-12-14",
    "Hedge funds Nasdaq-100 futures net at 94th percentile of 3 years (least short / most long), CFTC 2026-12-14",
    "Asset managers Russell 2000 futures net at 9th percentile of 3 years (most short / least long), CFTC 2026-12-14",
-   "Asset managers VIX futures net at 97th percentile of 3 years (least short / most long), CFTC 2026-12-14",
-   "Margin debt fell -6.05% in 2026-11 (FINRA): deleveraging"
+   "Asset managers VIX futures net at 97th percentile of 3 years (least short / most long), CFTC 2026-12-14"
   ],
   "gaps": [
+   "margin_debt: HTTPError: HTTP Error 503: Service Unavailable",
    "spy: ModuleNotFoundError: No module named 'openpyxl'",
    "Direxion funds (SPXL, SPXS, TNA, TZA, SOXL, SOXS) are missing: direxion.com refuses automated requests. Single-stock leveraged ETFs are not covered.",
    "IVV flow needs a second daily snapshot"
@@ -267,35 +206,34 @@
  },
  "day_flows": {
   "lev_close_usd": {
-   "Nasdaq-100": 4134395229,
-   "S&P 500": 493310788,
-   "Russell 2000": 16177227
+   "Nasdaq-100": 9493446497,
+   "S&P 500": 1397202055,
+   "Russell 2000": 46982962
   },
   "lev_index_ret_pct": {
-   "Nasdaq-100": 2.02,
-   "S&P 500": 1.15,
-   "Russell 2000": 0.81
+   "Nasdaq-100": 4.38,
+   "S&P 500": 3.18,
+   "Russell 2000": 2.34
   },
-  "lev_as_of": "2026-12-16",
+  "lev_as_of": "2026-12-17",
   "lev_per_1pct_usd": {
-   "Nasdaq-100": 2134883917,
-   "S&P 500": 435149025,
-   "Russell 2000": 20265141
+   "Nasdaq-100": 2389655026,
+   "S&P 500": 463022532,
+   "Russell 2000": 20472641
   },
   "spy_flow_1d_usd": null,
   "spy_flow_5d_usd": null,
   "spy_flow_5d_z": null,
   "spy_as_of": null,
   "ivv_flow_usd": null,
-  "ivv_as_of": "2026-12-16",
+  "ivv_as_of": "2026-12-17",
   "flags": [
    "Hedge funds S&P 500 futures net at 100th percentile of 3 years (least short / most long), CFTC 2026-12-14",
    "Asset managers S&P 500 futures net at 3th percentile of 3 years (most short / least long), CFTC 2026-12-14",
    "Hedge funds Nasdaq-100 futures net at 94th percentile of 3 years (least short / most long), CFTC 2026-12-14",
    "Asset managers Russell 2000 futures net at 9th percentile of 3 years (most short / least long), CFTC 2026-12-14",
-   "Asset managers VIX futures net at 97th percentile of 3 years (least short / most long), CFTC 2026-12-14",
-   "Margin debt fell -6.05% in 2026-11 (FINRA): deleveraging"
+   "Asset managers VIX futures net at 97th percentile of 3 years (least short / most long), CFTC 2026-12-14"
   ]
  },
- "mirror_built_utc": "2026-12-17T03:20Z"
+ "mirror_built_utc": "2026-12-18T02:24Z"
 }
