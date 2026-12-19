@@ -1,35 +1,35 @@
 {
  "meta_canada": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
    "usdcad": {
     "label": "USD/CAD (CAD per USD)",
-    "as_of": "2026-12-17",
-    "last": 1.4449,
-    "chg_1": -0.15,
-    "chg_5": 0.49,
-    "chg_20": 0.92,
+    "as_of": "2026-12-18",
+    "last": 1.4426,
+    "chg_1": -0.16,
+    "chg_5": 0.38,
+    "chg_20": 0.71,
     "chg_unit": "%",
-    "pctile_3y": 99
+    "pctile_3y": 98
    },
    "policy": {
     "label": "BoC target overnight rate",
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "last": 2.75,
     "chg_1": 0.0,
-    "chg_5": 25.0,
+    "chg_5": 0.0,
     "chg_20": 25.0,
     "chg_unit": "bp",
     "pctile_3y": 60
    },
    "corra": {
     "label": "CORRA",
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "last": 2.75,
     "chg_1": 0.0,
-    "chg_5": 25.0,
+    "chg_5": 0.0,
     "chg_20": 20.0,
     "chg_unit": "bp",
     "pctile_3y": 50
@@ -63,50 +63,20 @@
     "chg_20": -22.0,
     "chg_unit": "bp",
     "pctile_3y": 81
-   },
-   "us2y": {
-    "label": "US 2-year",
-    "as_of": "2026-12-16",
-    "last": 4.71,
-    "chg_1": 4.0,
-    "chg_5": -7.0,
-    "chg_20": -9.0,
-    "chg_unit": "bp",
-    "pctile_3y": 87
-   },
-   "us10y": {
-    "label": "US 10-year",
-    "as_of": "2026-12-16",
-    "last": 4.9,
-    "chg_1": 6.0,
-    "chg_5": -2.0,
-    "chg_20": -20.0,
-    "chg_unit": "bp",
-    "pctile_3y": 92
-   },
-   "wti": {
-    "label": "WTI crude",
-    "as_of": "2026-12-15",
-    "last": 77.73,
-    "chg_1": -1.84,
-    "chg_5": -7.7,
-    "chg_20": -12.9,
-    "chg_unit": "%",
-    "pctile_3y": 59
    }
   },
   "fx": {
-   "rv20_pct": 4.7,
+   "rv20_pct": 4.76,
    "rv1y_pct": 4.14,
-   "move20_sigma": 0.79,
-   "corr_spx_60d": 0.0,
-   "corr_spx_1y": -0.1,
-   "corr_wti_60d": -0.15,
-   "corr_wti_1y": -0.01
+   "move20_sigma": 0.6,
+   "corr_spx_60d": null,
+   "corr_spx_1y": null,
+   "corr_wti_60d": null,
+   "corr_wti_1y": null
   },
   "boc": {
    "rate": 2.75,
-   "as_of": "2026-12-16",
+   "as_of": "2026-12-17",
    "changes": [
     {
      "date": "2024-10-24",
@@ -173,31 +143,28 @@
    ]
   },
   "spreads": {
-   "Canada minus US 2-year": {
-    "as_of": "2026-12-16",
-    "bp": -158,
-    "chg_20_bp": -8
-   },
-   "Canada minus US 10-year": {
-    "as_of": "2026-12-16",
-    "bp": -132,
-    "chg_20_bp": -3
-   },
    "Canada 10y minus 2y": {
     "as_of": "2026-12-16",
     "bp": 45,
     "chg_20_bp": -5
    },
    "CORRA minus BoC target": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-17",
     "bp": 0,
     "chg_20_bp": -5
    }
   },
   "flags": [
-   "USD/CAD 1.4449 at the 99th percentile of 3 years (weak CAD extreme)"
+   "USD/CAD 1.4426 at the 98th percentile of 3 years (weak CAD extreme)"
   ],
   "gaps": [
+   "FRED DGS2: HTTPError: HTTP Error 403: Forbidden",
+   "FRED DGS10: HTTPError: HTTP Error 403: Forbidden",
+   "FRED DCOILWTICO: HTTPError: HTTP Error 403: Forbidden",
+   "FRED SP500: HTTPError: HTTP Error 403: Forbidden",
+   "US 2-year: no data",
+   "US 10-year: no data",
+   "WTI crude: no data",
    "TSX: no free primary daily source reachable (TMX, Yahoo, Stooq blocked; MarketData.app kept for option chains)",
    "BoC odds: CORRA futures / OIS pricing not free; '2y minus policy' is a rough lean, not a probability"
   ],
@@ -208,20 +175,20 @@
   ]
  },
  "day_canada": {
-  "usdcad": 1.4449,
-  "usdcad_as_of": "2026-12-17",
-  "usdcad_chg_1_pct": -0.15,
-  "usdcad_move20_sigma": 0.79,
+  "usdcad": 1.4426,
+  "usdcad_as_of": "2026-12-18",
+  "usdcad_chg_1_pct": -0.16,
+  "usdcad_move20_sigma": 0.6,
   "boc_rate": 2.75,
   "ca2y": 3.13,
   "ca10y": 3.58,
-  "ca_us_2y_bp": -158,
-  "ca_us_10y_bp": -132,
+  "ca_us_2y_bp": null,
+  "ca_us_10y_bp": null,
   "market_lean": "hikes",
   "next_boc": "2027-01-27",
   "flags": [
-   "USD/CAD 1.4449 at the 99th percentile of 3 years (weak CAD extreme)"
+   "USD/CAD 1.4426 at the 98th percentile of 3 years (weak CAD extreme)"
   ]
  },
- "mirror_built_utc": "2026-12-18T02:24Z"
+ "mirror_built_utc": "2026-12-19T02:28Z"
 }

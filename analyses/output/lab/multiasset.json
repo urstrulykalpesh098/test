@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-18T02:28:22Z",
+ "made_at": "2026-12-19T02:31:23Z",
  "assets": {
   "SP500": {
    "sid": "SP500",
@@ -37,18 +37,18 @@
   },
   "DJIA": {
    "sid": "DJIA",
-   "n": 2527,
+   "n": 2528,
    "first": "2016-11-28",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "k": 0.9428,
-   "band_hit_test": 0.7749,
+   "band_hit_test": 0.7751,
    "band_ci95": [
-    0.751,
-    0.7972
+    0.7512,
+    0.7974
    ],
-   "up_rate": 0.5445,
-   "last_value": 48973.79,
-   "sigma_now": 0.01352127606131159,
+   "up_rate": 0.5447,
+   "last_value": 49574.63,
+   "sigma_now": 0.013445332373879857,
    "kind": "log",
    "label": "Dow Jones"
   },
@@ -88,35 +88,35 @@
   },
   "DGS2": {
    "sid": "DGS2",
-   "n": 12631,
+   "n": 12632,
    "first": "1976-06-01",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "k": 0.9326,
-   "band_hit_test": 0.7843,
+   "band_hit_test": 0.7842,
    "band_ci95": [
-    0.774,
-    0.7943
+    0.7738,
+    0.7942
    ],
-   "up_rate": 0.4324,
-   "last_value": 4.71,
-   "sigma_now": 0.05533109720215665,
+   "up_rate": 0.4325,
+   "last_value": 4.81,
+   "sigma_now": 0.05897320152865056,
    "kind": "diff",
    "label": "2-year yield"
   },
   "BAMLH0A0HYM2": {
    "sid": "BAMLH0A0HYM2",
-   "n": 800,
+   "n": 801,
    "first": "2023-11-27",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "k": 0.8857,
-   "band_hit_test": 0.759,
+   "band_hit_test": 0.7564,
    "band_ci95": [
-    0.7141,
-    0.7988
+    0.7114,
+    0.7964
    ],
-   "up_rate": 0.425,
-   "last_value": 3.89,
-   "sigma_now": 0.0766790980733027,
+   "up_rate": 0.4245,
+   "last_value": 3.71,
+   "sigma_now": 0.08643438572961033,
    "kind": "diff",
    "label": "High-yield spread"
   },
@@ -226,89 +226,89 @@
    "value0": 77.73
   },
   {
-   "id": "2026-12-16_NASDAQCOM",
-   "asset": "NASDAQCOM",
-   "label": "Nasdaq Composite",
    "asof": "2026-12-16",
-   "made_at": "2026-12-18T02:28:22Z",
+   "asset": "NASDAQCOM",
    "h": 1,
-   "value0": 23448.5,
-   "p_up": 0.5577,
-   "lo": 22884.6365,
    "hi": 24026.2568,
-   "status": "open"
+   "id": "2026-12-16_NASDAQCOM",
+   "label": "Nasdaq Composite",
+   "lo": 22884.6365,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.5577,
+   "status": "open",
+   "value0": 23448.5
   },
   {
-   "id": "2026-12-17_DJIA",
+   "asof": "2026-12-16",
+   "asset": "VIXCLS",
+   "h": 1,
+   "hi": 27.7916,
+   "id": "2026-12-16_VIXCLS",
+   "label": "VIX",
+   "lo": 20.3304,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.4651,
+   "status": "open",
+   "value0": 23.77
+  },
+  {
+   "asof": "2026-12-16",
+   "asset": "DGS10",
+   "h": 1,
+   "hi": 4.9688,
+   "id": "2026-12-16_DGS10",
+   "label": "10-year yield",
+   "lo": 4.8312,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.4411,
+   "status": "open",
+   "value0": 4.9
+  },
+  {
+   "id": "2026-12-18_DJIA",
    "asset": "DJIA",
    "label": "Dow Jones",
-   "asof": "2026-12-17",
-   "made_at": "2026-12-18T02:28:22Z",
+   "asof": "2026-12-18",
+   "made_at": "2026-12-19T02:31:23Z",
    "h": 1,
-   "value0": 48973.79,
-   "p_up": 0.5445,
-   "lo": 48180.2034,
-   "hi": 49780.448,
+   "value0": 49574.63,
+   "p_up": 0.5447,
+   "lo": 48775.7826,
+   "hi": 50386.5609,
    "status": "open"
   },
   {
-   "id": "2026-12-16_VIXCLS",
-   "asset": "VIXCLS",
-   "label": "VIX",
-   "asof": "2026-12-16",
-   "made_at": "2026-12-18T02:28:22Z",
-   "h": 1,
-   "value0": 23.77,
-   "p_up": 0.4651,
-   "lo": 20.3304,
-   "hi": 27.7916,
-   "status": "open"
-  },
-  {
-   "id": "2026-12-16_DGS10",
-   "asset": "DGS10",
-   "label": "10-year yield",
-   "asof": "2026-12-16",
-   "made_at": "2026-12-18T02:28:22Z",
-   "h": 1,
-   "value0": 4.9,
-   "p_up": 0.4411,
-   "lo": 4.8312,
-   "hi": 4.9688,
-   "status": "open"
-  },
-  {
-   "id": "2026-12-16_DGS2",
+   "id": "2026-12-17_DGS2",
    "asset": "DGS2",
    "label": "2-year yield",
-   "asof": "2026-12-16",
-   "made_at": "2026-12-18T02:28:22Z",
+   "asof": "2026-12-17",
+   "made_at": "2026-12-19T02:31:23Z",
    "h": 1,
-   "value0": 4.71,
-   "p_up": 0.4324,
-   "lo": 4.6439,
-   "hi": 4.7761,
+   "value0": 4.81,
+   "p_up": 0.4325,
+   "lo": 4.7395,
+   "hi": 4.8805,
    "status": "open"
   },
   {
-   "id": "2026-12-16_BAMLH0A0HYM2",
+   "id": "2026-12-17_BAMLH0A0HYM2",
    "asset": "BAMLH0A0HYM2",
    "label": "High-yield spread",
-   "asof": "2026-12-16",
-   "made_at": "2026-12-18T02:28:22Z",
+   "asof": "2026-12-17",
+   "made_at": "2026-12-19T02:31:23Z",
    "h": 1,
-   "value0": 3.89,
-   "p_up": 0.425,
-   "lo": 3.803,
-   "hi": 3.977,
+   "value0": 3.71,
+   "p_up": 0.4245,
+   "lo": 3.6119,
+   "hi": 3.8081,
    "status": "open"
   }
  ],
  "record": {
-  "graded": 103,
+  "graded": 106,
   "open": 10,
-  "band_hit": 0.8641,
-  "brier": 0.2474,
+  "band_hit": 0.8491,
+  "brier": 0.2471,
   "per_asset": {
    "SP500": {
     "n": 11,
@@ -321,9 +321,9 @@
     "brier": 0.2451
    },
    "DJIA": {
-    "n": 15,
-    "band_hit": 0.8,
-    "brier": 0.2551
+    "n": 16,
+    "band_hit": 0.8125,
+    "brier": 0.2521
    },
    "VIXCLS": {
     "n": 13,
@@ -336,14 +336,14 @@
     "brier": 0.2367
    },
    "DGS2": {
-    "n": 14,
-    "band_hit": 0.8571,
-    "brier": 0.2353
+    "n": 15,
+    "band_hit": 0.8,
+    "brier": 0.2411
    },
    "BAMLH0A0HYM2": {
-    "n": 13,
-    "band_hit": 0.9231,
-    "brier": 0.2621
+    "n": 14,
+    "band_hit": 0.8571,
+    "brier": 0.2562
    },
    "DCOILWTICO": {
     "n": 3,
@@ -363,57 +363,6 @@
   }
  },
  "recent_graded": [
-  {
-   "asof": "2026-12-07",
-   "asset": "BAMLH0A0HYM2",
-   "h": 1,
-   "hi": 3.7275,
-   "id": "2026-12-07_BAMLH0A0HYM2",
-   "in_band": 1,
-   "label": "High-yield spread",
-   "lo": 3.5325,
-   "made_at": "2026-12-09T07:41:52Z",
-   "p_up": 0.4224,
-   "resolved": "2026-12-08",
-   "status": "graded",
-   "up": 0,
-   "value0": 3.63,
-   "value1": 3.6
-  },
-  {
-   "asof": "2026-12-04",
-   "asset": "DEXCAUS",
-   "h": 1,
-   "hi": 1.4255,
-   "id": "2026-12-04_DEXCAUS",
-   "in_band": 1,
-   "label": "CAD per USD",
-   "lo": 1.4142,
-   "made_at": "2026-12-09T07:41:52Z",
-   "p_up": 0.4935,
-   "resolved": "2026-12-07",
-   "status": "graded",
-   "up": 1,
-   "value0": 1.4198,
-   "value1": 1.4245
-  },
-  {
-   "asof": "2026-12-08",
-   "asset": "SP500",
-   "h": 1,
-   "hi": 7397.0398,
-   "id": "2026-12-08_SP500",
-   "in_band": 1,
-   "label": "S&P 500",
-   "lo": 7119.7684,
-   "made_at": "2026-12-10T11:18:14Z",
-   "p_up": 0.5464,
-   "resolved": "2026-12-09",
-   "status": "graded",
-   "up": 1,
-   "value0": 7257.08,
-   "value1": 7258.07
-  },
   {
    "asof": "2026-12-09",
    "asset": "NASDAQCOM",
@@ -896,16 +845,16 @@
    "h": 1,
    "hi": 23683.8816,
    "id": "2026-12-15_NASDAQCOM",
+   "in_band": 1,
    "label": "Nasdaq Composite",
    "lo": 22543.0576,
    "made_at": "2026-12-16T10:20:02Z",
    "p_up": 0.5576,
-   "status": "graded",
-   "value0": 23106.43,
    "resolved": "2026-12-16",
-   "value1": 23448.5,
+   "status": "graded",
    "up": 1,
-   "in_band": 1
+   "value0": 23106.43,
+   "value1": 23448.5
   },
   {
    "asof": "2026-12-15",
@@ -964,16 +913,16 @@
    "h": 1,
    "hi": 48662.3586,
    "id": "2026-12-16_DJIA",
+   "in_band": 0,
    "label": "Dow Jones",
    "lo": 47181.9158,
    "made_at": "2026-12-17T03:23:22Z",
    "p_up": 0.5443,
-   "status": "graded",
-   "value0": 47916.42,
    "resolved": "2026-12-17",
-   "value1": 48973.79,
+   "status": "graded",
    "up": 1,
-   "in_band": 0
+   "value0": 47916.42,
+   "value1": 48973.79
   },
   {
    "asof": "2026-12-15",
@@ -981,16 +930,16 @@
    "h": 1,
    "hi": 29.7999,
    "id": "2026-12-15_VIXCLS",
+   "in_band": 1,
    "label": "VIX",
    "lo": 21.6497,
    "made_at": "2026-12-17T03:23:22Z",
    "p_up": 0.4652,
-   "status": "graded",
-   "value0": 25.4,
    "resolved": "2026-12-16",
-   "value1": 23.77,
+   "status": "graded",
    "up": 0,
-   "in_band": 1
+   "value0": 25.4,
+   "value1": 23.77
   },
   {
    "asof": "2026-12-15",
@@ -998,16 +947,16 @@
    "h": 1,
    "hi": 4.9085,
    "id": "2026-12-15_DGS10",
+   "in_band": 1,
    "label": "10-year yield",
    "lo": 4.7715,
    "made_at": "2026-12-17T03:23:22Z",
    "p_up": 0.4411,
-   "status": "graded",
-   "value0": 4.84,
    "resolved": "2026-12-16",
-   "value1": 4.9,
+   "status": "graded",
    "up": 1,
-   "in_band": 1
+   "value0": 4.84,
+   "value1": 4.9
   },
   {
    "asof": "2026-12-15",
@@ -1015,16 +964,16 @@
    "h": 1,
    "hi": 4.7371,
    "id": "2026-12-15_DGS2",
+   "in_band": 1,
    "label": "2-year yield",
    "lo": 4.6029,
    "made_at": "2026-12-17T03:23:22Z",
    "p_up": 0.4324,
-   "status": "graded",
-   "value0": 4.67,
    "resolved": "2026-12-16",
-   "value1": 4.71,
+   "status": "graded",
    "up": 1,
-   "in_band": 1
+   "value0": 4.67,
+   "value1": 4.71
   },
   {
    "asof": "2026-12-15",
@@ -1032,16 +981,67 @@
    "h": 1,
    "hi": 3.9996,
    "id": "2026-12-15_BAMLH0A0HYM2",
+   "in_band": 1,
    "label": "High-yield spread",
    "lo": 3.8204,
    "made_at": "2026-12-17T03:23:22Z",
    "p_up": 0.4255,
-   "status": "graded",
-   "value0": 3.91,
    "resolved": "2026-12-16",
-   "value1": 3.89,
+   "status": "graded",
    "up": 0,
+   "value0": 3.91,
+   "value1": 3.89
+  },
+  {
+   "asof": "2026-12-17",
+   "asset": "DJIA",
+   "h": 1,
+   "hi": 49780.448,
+   "id": "2026-12-17_DJIA",
+   "label": "Dow Jones",
+   "lo": 48180.2034,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.5445,
+   "status": "graded",
+   "value0": 48973.79,
+   "resolved": "2026-12-18",
+   "value1": 49574.63,
+   "up": 1,
    "in_band": 1
+  },
+  {
+   "asof": "2026-12-16",
+   "asset": "DGS2",
+   "h": 1,
+   "hi": 4.7761,
+   "id": "2026-12-16_DGS2",
+   "label": "2-year yield",
+   "lo": 4.6439,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.4324,
+   "status": "graded",
+   "value0": 4.71,
+   "resolved": "2026-12-17",
+   "value1": 4.81,
+   "up": 1,
+   "in_band": 0
+  },
+  {
+   "asof": "2026-12-16",
+   "asset": "BAMLH0A0HYM2",
+   "h": 1,
+   "hi": 3.977,
+   "id": "2026-12-16_BAMLH0A0HYM2",
+   "label": "High-yield spread",
+   "lo": 3.803,
+   "made_at": "2026-12-18T02:28:22Z",
+   "p_up": 0.425,
+   "status": "graded",
+   "value0": 3.89,
+   "resolved": "2026-12-17",
+   "value1": 3.71,
+   "up": 0,
+   "in_band": 0
   }
  ]
 }
