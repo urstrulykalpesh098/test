@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -34,7 +34,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -66,7 +67,8 @@
     "2026-12-15": 17,
     "2026-12-16": 19,
     "2026-12-17": 83,
-    "2026-12-18": 44
+    "2026-12-18": 44,
+    "2026-12-21": 0
    },
    "filed_total": 2153,
    "tagged_total": 315,
@@ -1502,13 +1504,39 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-12",
-   "count": 26,
+   "since": "2026-12-14",
+   "count": 28,
    "by_type": {
-    "Proposed Rule": 15,
-    "Rule": 11
+    "Proposed Rule": 16,
+    "Rule": 12
    },
    "relevant": [
+    {
+     "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+     "type": "Proposed Rule",
+     "date": "2026-12-21",
+     "agencies": [
+      "Energy Department"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    },
+    {
+     "title": "Regulations for Grazing Administration, Exclusive of Alaska",
+     "type": "Rule",
+     "date": "2026-12-21",
+     "agencies": [
+      "Interior Department",
+      "Office of the Secretary",
+      "Land Management Bureau"
+     ],
+     "significant": true,
+     "themes": [],
+     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska"
+    },
     {
      "title": "Management of Federal Agency Disbursements",
      "type": "Rule",
@@ -1706,12 +1734,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 24
+    "days_away": 22
    }
   ],
   "flags": [
-   "Texas: 2 new energy/grid/permitting/crypto bills filed, e.g. SB611 (Relating to the allocation of constitutional transfers of general revenue to the)",
-   "Federal Register: 2 significant rules from tracked agencies since 2026-12-12, e.g. Interstate Transport Plan Review for the 2015 Ozone NAAQS"
+   "Federal Register: 3 significant rules from tracked agencies since 2026-12-14, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1719,57 +1746,12 @@
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [
-   {
-    "bill": "HB1557",
-    "caption": "Relating to cost-of-living adjustments applicable to certain benefits paid by the Teacher Retirement System of Texas.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "SB594",
-    "caption": "Relating to the legal status of artificial intelligence systems and to civil liability for harm caused by artificial intelligence systems.",
-    "themes": [
-     "ai_tech"
-    ]
-   },
-   {
-    "bill": "SB599",
-    "caption": "Relating to a requirement that the board of directors of a reinvestment zone make video and audio recordings of open meetings available on the Internet.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "SB609",
-    "caption": "Relating to the franchise and insurance premium tax credit for the certified rehabilitation of certified historic structures located in certain counties.",
-    "themes": [
-     "insurance"
-    ]
-   },
-   {
-    "bill": "SB611",
-    "caption": "Relating to the allocation of constitutional transfers of general revenue to the economic stabilization fund, the Texas severance tax revenue and oil and natural gas (Texas STRONG) defense fund, the oil and gas regulation and cleanup fund, and the Texas emissions reduction plan fund and to the permissible uses of money deposited to the Texas severance tax revenue and oil and natural gas (Texas STRONG) defense fund.",
-    "themes": [
-     "oil_gas"
-    ]
-   },
-   {
-    "bill": "SJR20",
-    "caption": "Proposing a constitutional amendment providing for the creation of the Texas severance tax revenue and oil and natural gas (Texas STRONG) defense fund, dedicating the money in that fund to benefit areas of the state significantly affected by oil and gas production, and providing for the transfer of general revenue to that fund, the economic stabilization fund, and other funds used to construct roads, reduce the emission of air contaminants, regulate oil and gas development, and provide property tax relief.",
-    "themes": [
-     "oil_gas",
-     "property_tax"
-    ]
-   }
-  ],
+  "tx_new_tagged": [],
   "tx_filed_total": 2153,
-  "fr_count": 26,
+  "fr_count": 28,
   "flags": [
-   "Texas: 2 new energy/grid/permitting/crypto bills filed, e.g. SB611 (Relating to the allocation of constitutional transfers of general revenue to the)",
-   "Federal Register: 2 significant rules from tracked agencies since 2026-12-12, e.g. Interstate Transport Plan Review for the 2015 Ozone NAAQS"
+   "Federal Register: 3 significant rules from tracked agencies since 2026-12-14, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
   ]
  },
- "mirror_built_utc": "2026-12-19T02:28Z"
+ "mirror_built_utc": "2026-12-21T01:28Z"
 }

@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-10",
   "recent": [
@@ -57,23 +57,6 @@
    }
   ],
   "last_by_term": {
-   "Nominal 30y": {
-    "date": "2026-12-10",
-    "term": "29-Year 11-Month",
-    "kind": "Nominal",
-    "years": 30,
-    "high_yield": 5.3,
-    "btc": 2.57,
-    "btc_avg": 2.44,
-    "btc_z": 1.25,
-    "dealer_pct": 8.1,
-    "dealer_pct_avg": 9.45,
-    "dealer_pct_z": -0.34,
-    "indirect_pct": 70.8,
-    "indirect_pct_avg": 70.73,
-    "verdict": "normal",
-    "size_usd": 22000000000.0
-   },
    "Nominal 20y": {
     "date": "2026-11-18",
     "term": "20-Year",
@@ -193,6 +176,23 @@
     "verdict": "normal",
     "size_usd": 39000000000.0
    },
+   "Nominal 30y": {
+    "date": "2026-12-10",
+    "term": "29-Year 11-Month",
+    "kind": "Nominal",
+    "years": 30,
+    "high_yield": 5.3,
+    "btc": 2.57,
+    "btc_avg": 2.44,
+    "btc_z": 1.25,
+    "dealer_pct": 8.1,
+    "dealer_pct_avg": 9.45,
+    "dealer_pct_z": -0.34,
+    "indirect_pct": 70.8,
+    "indirect_pct_avg": 70.73,
+    "verdict": "normal",
+    "size_usd": 22000000000.0
+   },
    "TIPS 10y": {
     "date": "2026-11-19",
     "term": "9-Year 8-Month",
@@ -291,6 +291,7 @@
   ],
   "flags": [],
   "gaps": [
+   "Treasury Fiscal Data is behind: newest coupon auction with results is 2026-12-10; later auctions are missing, not normal",
    "Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
   ],
   "source": [
@@ -302,5 +303,5 @@
   "held": [],
   "flags": []
  },
- "mirror_built_utc": "2026-12-19T02:28Z"
+ "mirror_built_utc": "2026-12-21T01:28Z"
 }

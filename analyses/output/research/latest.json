@@ -1,13 +1,13 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-17",
  "split": "2022-01-01",
  "hypotheses": [
   {
    "id": "rule5_spx_1.6x",
    "belief": "80% S&P ranges should be 1.6x the VIX-implied move (rule 5, lesson L3).",
    "in_sample": 0.9797,
-   "out_of_sample": 0.9823,
-   "n_out": 1243,
+   "out_of_sample": 0.9815,
+   "n_out": 1245,
    "target": "0.75-0.85",
    "verdict": "reject",
    "plain": "Over years of data a 1.6x range held 98% of the time since 2022, far more than 80%. It is right for a shock month like November 2026 but far too wide in normal times. Proposal: size ranges from recent realized volatility (the adaptive band) instead of a fixed 1.6x."
@@ -16,8 +16,8 @@
    "id": "rule5_vix_25pct",
    "belief": "80% VIX bands should be +/-25% of the prior close for one day (rule 5).",
    "in_sample": 0.9914,
-   "out_of_sample": 0.989,
-   "n_out": 1277,
+   "out_of_sample": 0.9891,
+   "n_out": 1279,
    "target": "0.75-0.85",
    "verdict": "reject",
    "plain": "A +/-25% one-day VIX band held 99% of days since 2022. Too wide in normal markets; the adaptive band keeps close to 80% and still widens in a storm."
@@ -26,12 +26,12 @@
    "id": "adaptive_spx_band",
    "belief": "Size 80% S&P ranges from half VIX + half recent realized vol, width fitted before 2022.",
    "k": 0.801,
-   "out_of_sample": 0.7691,
-   "last_15_days": 0.8667,
-   "n_out": 1243,
+   "out_of_sample": 0.7687,
+   "last_15_days": 0.8,
+   "n_out": 1245,
    "target": "0.75-0.85",
    "verdict": "adopt",
-   "plain": "Fitted on 2016-2021, it held 77% from 2022 on, close to the 80% target. But it held only 87% in the last 15 days, so in a shock it still runs narrow. Proposal: use the wider of the adaptive band and the VIX-implied band once VIX is above 25."
+   "plain": "Fitted on 2016-2021, it held 77% from 2022 on, close to the 80% target. But it held only 80% in the last 15 days, so in a shock it still runs narrow. Proposal: use the wider of the adaptive band and the VIX-implied band once VIX is above 25."
   },
   {
    "id": "lesson_L4_falling_tape",
@@ -47,17 +47,17 @@
      ]
     },
     "out": {
-     "n": 184,
-     "p_up": 0.5217,
-     "base": 0.525,
+     "n": 186,
+     "p_up": 0.5269,
+     "base": 0.5257,
      "ci95": [
-      0.4499,
-      0.5927
+      0.4553,
+      0.5974
      ]
     }
    },
-   "verdict": "keep watching",
-   "plain": "After a week down 2%+, the next day was up 52% of the time since 2022 (normal 52%). Historically falling weeks did NOT make up days rarer, so L4 as a rule of thumb is not supported by the long record; it may still be right in a specific regime."
+   "verdict": "reject",
+   "plain": "After a week down 2%+, the next day was up 53% of the time since 2022 (normal 53%). Historically falling weeks did NOT make up days rarer, so L4 as a rule of thumb is not supported by the long record; it may still be right in a specific regime."
   },
   {
    "id": "vix_curve_inverted",

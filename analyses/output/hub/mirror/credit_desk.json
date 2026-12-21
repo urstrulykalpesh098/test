@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -16,16 +16,22 @@
     "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    "BAMLH0A3HYC": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "CCC OAS",
+    "as_of": "2026-12-17",
+    "last": 13.54,
+    "chg_5": -27.0,
+    "chg_20": -7.0,
+    "pctile_3y": 98,
+    "z_3y": 2.97
    },
    "BAMLC0A0CM": {
     "label": "IG OAS",
-    "as_of": "2026-12-16",
-    "last": 1.03,
-    "chg_5": 8.0,
-    "chg_20": 10.0,
-    "pctile_3y": 96,
-    "z_3y": 1.88
+    "as_of": "2026-12-17",
+    "last": 0.99,
+    "chg_5": 2.0,
+    "chg_20": 5.0,
+    "pctile_3y": 93,
+    "z_3y": 1.43
    },
    "BAMLC0A4CBBB": {
     "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -74,13 +80,13 @@
    "srf_max_2w_usd": 1002000000
   },
   "deals": {
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "days_in_baseline": 20,
    "counts": {
     "424B2": {
-     "count": 514,
-     "median_20d": 603.5,
-     "ratio": 0.85
+     "count": 490,
+     "median_20d": 602.0,
+     "ratio": 0.81
     },
     "424B5": {
      "count": 6,
@@ -88,23 +94,33 @@
      "ratio": 0.63
     },
     "FWP": {
-     "count": 66,
-     "median_20d": 79.5,
-     "ratio": 0.83
+     "count": 50,
+     "median_20d": 77.5,
+     "ratio": 0.65
     },
     "S-3ASR": {
-     "count": 4,
+     "count": 6,
      "median_20d": 2.0,
-     "ratio": 2.0
+     "ratio": 3.0
     },
     "RW": {
      "count": 2,
-     "median_20d": 1.5,
-     "ratio": 1.33
+     "median_20d": 2.0,
+     "ratio": 1.0
     }
    },
    "b5_3d_ratio": 0.81,
    "daily": [
+    [
+     "2026-12-18",
+     {
+      "424B2": 490,
+      "424B5": 6,
+      "FWP": 50,
+      "S-3ASR": 6,
+      "RW": 2
+     }
+    ],
     [
      "2026-12-17",
      {
@@ -304,38 +320,28 @@
       "S-3ASR": 2,
       "RW": 1
      }
-    ],
-    [
-     "2026-11-18",
-     {
-      "424B2": 601,
-      "424B5": 9,
-      "FWP": 86,
-      "S-3ASR": 2,
-      "RW": 1
-     }
     ]
    ],
    "withdrawals": [
-    "GLENMEDE FUND INC",
-    "GLENMEDE FUND INC"
+    "Agape ATP Corp",
+    "Tristar Marble Group Ltd."
    ],
-   "withdrawals_5d": 10,
+   "withdrawals_5d": 12,
    "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
   },
   "divergence": {
    "now": {
-    "as_of": "2026-12-16",
-    "hy_widen_20_bp": 46,
-    "spx": 6974.08,
-    "spx_off_60d_high_pct": -10.81,
+    "as_of": "2026-12-17",
+    "hy_widen_20_bp": 24,
+    "spx": 7196.6,
+    "spx_off_60d_high_pct": -7.96,
     "firing": false
    },
    "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
    "sample": {
-    "from": "2023-11-27",
-    "to": "2026-12-16",
-    "days": 767,
+    "from": "2023-12-19",
+    "to": "2026-12-17",
+    "days": 752,
     "fire_days": 16,
     "episodes": 2,
     "episode_dates": [
@@ -357,13 +363,13 @@
    },
    "all_days": {
     "5d": {
-     "n": 762,
-     "avg_pct": 0.3,
+     "n": 747,
+     "avg_pct": 0.28,
      "pct_down": 41
     },
     "20d": {
-     "n": 747,
-     "avg_pct": 1.25,
+     "n": 732,
+     "avg_pct": 1.2,
      "pct_down": 31
     }
    },
@@ -378,7 +384,6 @@
   ],
   "gaps": [
    "FRED BAMLH0A1HYBB: HTTPError: HTTP Error 403: Forbidden",
-   "FRED BAMLH0A3HYC: HTTPError: HTTP Error 403: Forbidden",
    "FRED BAMLC0A4CBBB: HTTPError: HTTP Error 403: Forbidden",
    "FRED DCPF3M: HTTPError: HTTP Error 403: Forbidden",
    "FRED DTB3: HTTPError: HTTP Error 403: Forbidden",
@@ -397,8 +402,8 @@
  },
  "day_credit": {
   "hy_oas": 3.71,
-  "ig_oas": 1.03,
-  "ccc_oas": null,
+  "ig_oas": 0.99,
+  "ccc_oas": 13.54,
   "spread_as_of": "2026-12-17",
   "nfci": -0.433,
   "stlfsi": -0.2243,
@@ -411,5 +416,5 @@
    "Standing repo facility used: up to $1.0B in 2 weeks"
   ]
  },
- "mirror_built_utc": "2026-12-19T02:28Z"
+ "mirror_built_utc": "2026-12-21T01:28Z"
 }
