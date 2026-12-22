@@ -1,26 +1,9 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-10",
   "recent": [
-   {
-    "date": "2026-12-07",
-    "term": "3-Year",
-    "kind": "Nominal",
-    "years": 3,
-    "high_yield": 4.819,
-    "btc": 2.74,
-    "btc_avg": 2.64,
-    "btc_z": 1.59,
-    "dealer_pct": 7.9,
-    "dealer_pct_avg": 10.97,
-    "dealer_pct_z": -1.32,
-    "indirect_pct": 70.2,
-    "indirect_pct_avg": 61.77,
-    "verdict": "strong",
-    "size_usd": 58000000000.0
-   },
    {
     "date": "2026-12-08",
     "term": "9-Year 11-Month",
@@ -303,5 +286,5 @@
   "held": [],
   "flags": []
  },
- "mirror_built_utc": "2026-12-21T01:28Z"
+ "mirror_built_utc": "2026-12-22T03:56Z"
 }

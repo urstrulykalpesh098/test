@@ -1,40 +1,52 @@
 {
  "meta_credit": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
     "label": "HY OAS",
-    "as_of": "2026-12-17",
-    "last": 3.71,
-    "chg_5": -5.0,
-    "chg_20": 19.0,
-    "pctile_3y": 96,
-    "z_3y": 2.1
+    "as_of": "2026-12-18",
+    "last": 3.65,
+    "chg_5": -15.0,
+    "chg_20": -11.0,
+    "pctile_3y": 95,
+    "z_3y": 1.91
    },
    "BAMLH0A1HYBB": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "BB OAS",
+    "as_of": "2026-12-18",
+    "last": 2.17,
+    "chg_5": -13.0,
+    "chg_20": -12.0,
+    "pctile_3y": 94,
+    "z_3y": 1.51
    },
    "BAMLH0A3HYC": {
     "label": "CCC OAS",
-    "as_of": "2026-12-17",
-    "last": 13.54,
-    "chg_5": -27.0,
-    "chg_20": -7.0,
-    "pctile_3y": 98,
-    "z_3y": 2.97
+    "as_of": "2026-12-18",
+    "last": 13.49,
+    "chg_5": -31.0,
+    "chg_20": -53.0,
+    "pctile_3y": 97,
+    "z_3y": 2.92
    },
    "BAMLC0A0CM": {
     "label": "IG OAS",
-    "as_of": "2026-12-17",
-    "last": 0.99,
-    "chg_5": 2.0,
-    "chg_20": 5.0,
-    "pctile_3y": 93,
-    "z_3y": 1.43
+    "as_of": "2026-12-18",
+    "last": 0.97,
+    "chg_5": -2.0,
+    "chg_20": -1.0,
+    "pctile_3y": 89,
+    "z_3y": 1.21
    },
    "BAMLC0A4CBBB": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "BBB OAS",
+    "as_of": "2026-12-18",
+    "last": 1.22,
+    "chg_5": -2.0,
+    "chg_20": 0.0,
+    "pctile_3y": 91,
+    "z_3y": 1.33
    },
    "NFCI": {
     "label": "Chicago Fed NFCI",
@@ -55,48 +67,92 @@
     "z_3y": 0.14
    },
    "DCPF3M": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "3m AA financial CP",
+    "as_of": "2026-12-17",
+    "last": 4.32,
+    "chg_5": -4.0,
+    "chg_20": 35.0,
+    "pctile_3y": 59,
+    "z_3y": 0.37
    },
    "DTB3": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "3m T-bill",
+    "as_of": "2026-12-18",
+    "last": 4.3,
+    "chg_5": 4.0,
+    "chg_20": 14.0,
+    "pctile_3y": 67,
+    "z_3y": 0.01
    },
    "IORB": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "IORB",
+    "as_of": "2026-12-22",
+    "last": 4.15,
+    "chg_5": 0.0,
+    "chg_20": 25.0,
+    "pctile_3y": 61,
+    "z_3y": 0.36
    },
    "EFFR": {
-    "error": "HTTPError: HTTP Error 403: Forbidden"
+    "label": "EFFR",
+    "as_of": "2026-12-18",
+    "last": 4.14,
+    "chg_5": 0.0,
+    "chg_20": 26.0,
+    "pctile_3y": 42,
+    "z_3y": -0.37
+   },
+   "CCC minus BB": {
+    "label": "CCC minus BB",
+    "as_of": "2026-12-18",
+    "last": 11.32,
+    "chg_5": -18.0,
+    "chg_20": -41.0,
+    "pctile_3y": 97,
+    "z_3y": 2.84
+   },
+   "CP minus T-bill": {
+    "label": "CP minus T-bill",
+    "as_of": "2026-12-17",
+    "last": 0.03000000000000025,
+    "chg_5": -8.0,
+    "chg_20": 6.0,
+    "pctile_3y": 18,
+    "z_3y": -0.74
    }
   },
   "funding": {
    "sofr": {
-    "as_of": "2026-12-17",
-    "rate": 4.17,
-    "p1": 4.13,
+    "as_of": "2026-12-18",
+    "rate": 4.18,
+    "p1": 4.12,
     "p99": 4.24,
-    "volume_bn": 3257,
-    "p99_minus_p1_bp": 11
+    "volume_bn": 3266,
+    "p99_minus_p1_bp": 12,
+    "minus_iorb_bp": 3,
+    "days_above_iorb_20": 4
    },
-   "rrp_last_usd": 468000000,
+   "rrp_last_usd": 296000000,
    "srf_max_2w_usd": 1002000000
   },
   "deals": {
-   "as_of": "2026-12-18",
+   "as_of": "2026-12-21",
    "days_in_baseline": 20,
    "counts": {
     "424B2": {
-     "count": 490,
-     "median_20d": 602.0,
-     "ratio": 0.81
+     "count": 633,
+     "median_20d": 567.5,
+     "ratio": 1.12
     },
     "424B5": {
      "count": 6,
-     "median_20d": 9.5,
-     "ratio": 0.63
+     "median_20d": 8.5,
+     "ratio": 0.71
     },
     "FWP": {
-     "count": 50,
+     "count": 23,
      "median_20d": 77.5,
-     "ratio": 0.65
+     "ratio": 0.3
     },
     "S-3ASR": {
      "count": 6,
@@ -104,13 +160,23 @@
      "ratio": 3.0
     },
     "RW": {
-     "count": 2,
+     "count": 0,
      "median_20d": 2.0,
-     "ratio": 1.0
+     "ratio": 0.0
     }
    },
-   "b5_3d_ratio": 0.81,
+   "b5_3d_ratio": 0.71,
    "daily": [
+    [
+     "2026-12-21",
+     {
+      "424B2": 633,
+      "424B5": 6,
+      "FWP": 23,
+      "S-3ASR": 6,
+      "RW": 0
+     }
+    ],
     [
      "2026-12-18",
      {
@@ -310,38 +376,25 @@
       "S-3ASR": 4,
       "RW": 4
      }
-    ],
-    [
-     "2026-11-19",
-     {
-      "424B2": 770,
-      "424B5": 34,
-      "FWP": 71,
-      "S-3ASR": 2,
-      "RW": 1
-     }
     ]
    ],
-   "withdrawals": [
-    "Agape ATP Corp",
-    "Tristar Marble Group Ltd."
-   ],
-   "withdrawals_5d": 12,
+   "withdrawals": [],
+   "withdrawals_5d": 9,
    "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
   },
   "divergence": {
    "now": {
-    "as_of": "2026-12-17",
-    "hy_widen_20_bp": 24,
-    "spx": 7196.6,
-    "spx_off_60d_high_pct": -7.96,
+    "as_of": "2026-12-18",
+    "hy_widen_20_bp": 13,
+    "spx": 7301.33,
+    "spx_off_60d_high_pct": -6.62,
     "firing": false
    },
    "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
    "sample": {
-    "from": "2023-12-19",
-    "to": "2026-12-17",
-    "days": 752,
+    "from": "2023-12-22",
+    "to": "2026-12-18",
+    "days": 750,
     "fire_days": 16,
     "episodes": 2,
     "episode_dates": [
@@ -363,12 +416,12 @@
    },
    "all_days": {
     "5d": {
-     "n": 747,
+     "n": 745,
      "avg_pct": 0.28,
      "pct_down": 41
     },
     "20d": {
-     "n": 732,
+     "n": 730,
      "avg_pct": 1.2,
      "pct_down": 31
     }
@@ -379,16 +432,11 @@
    ]
   },
   "flags": [
-   "HY spread at 96th pct of 3y range: wide",
+   "HY spread at 95th pct of 3y range: wide",
+   "SOFR 3bp above IORB: repo funding tight",
    "Standing repo facility used: up to $1.0B in 2 weeks"
   ],
   "gaps": [
-   "FRED BAMLH0A1HYBB: HTTPError: HTTP Error 403: Forbidden",
-   "FRED BAMLC0A4CBBB: HTTPError: HTTP Error 403: Forbidden",
-   "FRED DCPF3M: HTTPError: HTTP Error 403: Forbidden",
-   "FRED DTB3: HTTPError: HTTP Error 403: Forbidden",
-   "FRED IORB: HTTPError: HTTP Error 403: Forbidden",
-   "FRED EFFR: HTTPError: HTTP Error 403: Forbidden",
    "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
    "Deals priced wide vs talk: not published free; EDGAR counts show activity only",
    "FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
@@ -401,20 +449,21 @@
   ]
  },
  "day_credit": {
-  "hy_oas": 3.71,
-  "ig_oas": 0.99,
-  "ccc_oas": 13.54,
-  "spread_as_of": "2026-12-17",
+  "hy_oas": 3.65,
+  "ig_oas": 0.97,
+  "ccc_oas": 13.49,
+  "spread_as_of": "2026-12-18",
   "nfci": -0.433,
   "stlfsi": -0.2243,
-  "sofr_minus_iorb_bp": null,
-  "rw_count": 2,
-  "b5_ratio": 0.63,
+  "sofr_minus_iorb_bp": 3,
+  "rw_count": 0,
+  "b5_ratio": 0.71,
   "divergence_firing": false,
   "flags": [
-   "HY spread at 96th pct of 3y range: wide",
+   "HY spread at 95th pct of 3y range: wide",
+   "SOFR 3bp above IORB: repo funding tight",
    "Standing repo facility used: up to $1.0B in 2 weeks"
   ]
  },
- "mirror_built_utc": "2026-12-21T01:28Z"
+ "mirror_built_utc": "2026-12-22T03:56Z"
 }

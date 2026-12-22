@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -35,7 +35,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -68,10 +69,11 @@
     "2026-12-16": 19,
     "2026-12-17": 83,
     "2026-12-18": 44,
-    "2026-12-21": 0
+    "2026-12-21": 42,
+    "2026-12-22": 0
    },
-   "filed_total": 2153,
-   "tagged_total": 315,
+   "filed_total": 2195,
+   "tagged_total": 322,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -360,6 +362,26 @@
     ],
     "HB1557": [
      "banking_finance"
+    ],
+    "HB1563": [
+     "power_grid"
+    ],
+    "HB1567": [
+     "banking_finance"
+    ],
+    "HB1577": [
+     "insurance"
+    ],
+    "HB1581": [
+     "property_tax"
+    ],
+    "HB1603": [
+     "power_grid",
+     "oil_gas"
+    ],
+    "HB1604": [
+     "power_grid",
+     "oil_gas"
     ],
     "HB167": [
      "data_centers"
@@ -776,6 +798,9 @@
     "HJR91": [
      "property_tax"
     ],
+    "HJR93": [
+     "property_tax"
+    ],
     "HR31": [
      "permitting"
     ],
@@ -1045,97 +1070,20 @@
     ]
    },
    "by_theme": {
-    "property_tax": 94,
-    "banking_finance": 47,
+    "property_tax": 96,
+    "banking_finance": 48,
     "water": 40,
-    "insurance": 33,
-    "power_grid": 27,
+    "insurance": 34,
+    "power_grid": 30,
     "ai_tech": 26,
     "data_centers": 26,
     "permitting": 24,
-    "oil_gas": 16,
+    "oil_gas": 18,
     "crypto_digital": 6,
     "esg_boycott": 1
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "HB1404",
-     "author": "Garcia, Linda",
-     "last_action": "12/08/2026 H Filed",
-     "caption": "Relating to the licensing of facilities providing care to children based on the immigration status of the child or the child's parent and the suspension of laws",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-08",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1404"
-    },
-    {
-     "bill": "HB1408",
-     "author": "Vasut",
-     "last_action": "12/08/2026 H Filed",
-     "caption": "Relating to a limitation on increases in the appraised value of real property for ad valorem tax purposes.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-08",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1408"
-    },
-    {
-     "bill": "HJR86",
-     "author": "Vasut",
-     "last_action": "12/08/2026 H Filed",
-     "caption": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property for ad valorem tax purposes.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-08",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR86"
-    },
-    {
-     "bill": "HB1422",
-     "author": "Plesa",
-     "last_action": "12/09/2026 H Filed",
-     "caption": "Relating to eligibility for the exemption from ad valorem taxation of the residence homestead of the surviving spouse of certain first responders.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-09",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1422"
-    },
-    {
-     "bill": "HB1424",
-     "author": "Ezeonu",
-     "last_action": "12/09/2026 H Filed",
-     "caption": "Relating to a study by the comptroller of public accounts on the establishment by this state of a state bank.",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-09",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1424"
-    },
-    {
-     "bill": "HJR87",
-     "author": "Gervin-Hawkins",
-     "last_action": "12/09/2026 H Filed",
-     "caption": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of resi",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-09",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR87"
-    },
-    {
-     "bill": "SB489",
-     "author": "Hall",
-     "last_action": "12/09/2026 S Filed",
-     "caption": "Relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of th",
-     "themes": [
-      "power_grid"
-     ],
-     "filed": "2026-12-09",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB489"
-    },
     {
      "bill": "SB495",
      "author": "Hall",
@@ -1500,15 +1448,94 @@
      ],
      "filed": "2026-12-18",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SJR20"
+    },
+    {
+     "bill": "HB1563",
+     "author": "Dean",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to the applicability of certain laws affecting indemnification agreements to certain contracts or agreements pertaining to electric utility infrastruct",
+     "themes": [
+      "power_grid"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1563"
+    },
+    {
+     "bill": "HB1567",
+     "author": "Raymond",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to student loan repayment assistance for certain physicians employed as county medical examiners.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1567"
+    },
+    {
+     "bill": "HB1577",
+     "author": "Garibay",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to required provision of workers' compensation insurance coverage for employees of building and construction contractors and subcontractors.",
+     "themes": [
+      "insurance"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1577"
+    },
+    {
+     "bill": "HB1581",
+     "author": "Garibay",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1581"
+    },
+    {
+     "bill": "HB1603",
+     "author": "Bryant",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to the creation of a gas inventory system by the Railroad Commission of Texas in collaboration with the independent organization certified for the ERCO",
+     "themes": [
+      "power_grid",
+      "oil_gas"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1603"
+    },
+    {
+     "bill": "HB1604",
+     "author": "Bryant",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Relating to the establishment of an independent market monitor for the natural gas market by the Public Utility Commission of Texas and an independent organizat",
+     "themes": [
+      "power_grid",
+      "oil_gas"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1604"
+    },
+    {
+     "bill": "HJR93",
+     "author": "Garibay",
+     "last_action": "12/21/2026 H Filed",
+     "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised v",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-21",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR93"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-14",
-   "count": 28,
+   "since": "2026-12-15",
+   "count": 20,
    "by_type": {
-    "Proposed Rule": 16,
-    "Rule": 12
+    "Proposed Rule": 11,
+    "Rule": 9
    },
    "relevant": [
     {
@@ -1652,58 +1679,6 @@
       "power_grid"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25488/advisory-committee-on-reactor-safeguards-correction"
-    },
-    {
-     "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
-     "type": "Proposed Rule",
-     "date": "2026-12-14",
-     "agencies": [
-      "Securities and Exchange Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
-    },
-    {
-     "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft f\u00fcr Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
-     "type": "Rule",
-     "date": "2026-12-14",
-     "agencies": [
-      "Nuclear Regulatory Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "power_grid"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69"
-    },
-    {
-     "title": "List of Approved Spent Fuel Storage Casks: CASTOR\u00ae geo69 Dry Storage System",
-     "type": "Proposed Rule",
-     "date": "2026-12-14",
-     "agencies": [
-      "Nuclear Regulatory Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "power_grid"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25368/list-of-approved-spent-fuel-storage-casks-castor-geo69-dry-storage-system"
-    },
-    {
-     "title": "Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
-     "type": "Proposed Rule",
-     "date": "2026-12-14",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "permitting"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1734,11 +1709,12 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 22
+    "days_away": 21
    }
   ],
   "flags": [
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-14, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1563 (Relating to the applicability of certain laws affecting indemnification agreemen)",
+   "Federal Register: 3 significant rules from tracked agencies since 2026-12-15, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1746,12 +1722,65 @@
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [],
-  "tx_filed_total": 2153,
-  "fr_count": 28,
+  "tx_new_tagged": [
+   {
+    "bill": "HB1563",
+    "caption": "Relating to the applicability of certain laws affecting indemnification agreements to certain contracts or agreements pertaining to electric utility infrastructure.",
+    "themes": [
+     "power_grid"
+    ]
+   },
+   {
+    "bill": "HB1567",
+    "caption": "Relating to student loan repayment assistance for certain physicians employed as county medical examiners.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1577",
+    "caption": "Relating to required provision of workers' compensation insurance coverage for employees of building and construction contractors and subcontractors.",
+    "themes": [
+     "insurance"
+    ]
+   },
+   {
+    "bill": "HB1581",
+    "caption": "Relating to a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a qualifying grocery store.",
+    "themes": [
+     "property_tax"
+    ]
+   },
+   {
+    "bill": "HB1603",
+    "caption": "Relating to the creation of a gas inventory system by the Railroad Commission of Texas in collaboration with the independent organization certified for the ERCOT power region and the Public Utility Commission of Texas.",
+    "themes": [
+     "power_grid",
+     "oil_gas"
+    ]
+   },
+   {
+    "bill": "HB1604",
+    "caption": "Relating to the establishment of an independent market monitor for the natural gas market by the Public Utility Commission of Texas and an independent organization certified for a power region.",
+    "themes": [
+     "power_grid",
+     "oil_gas"
+    ]
+   },
+   {
+    "bill": "HJR93",
+    "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a grocery store.",
+    "themes": [
+     "property_tax"
+    ]
+   }
+  ],
+  "tx_filed_total": 2195,
+  "fr_count": 20,
   "flags": [
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-14, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
+   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1563 (Relating to the applicability of certain laws affecting indemnification agreemen)",
+   "Federal Register: 3 significant rules from tracked agencies since 2026-12-15, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
   ]
  },
- "mirror_built_utc": "2026-12-21T01:28Z"
+ "mirror_built_utc": "2026-12-22T03:56Z"
 }
