@@ -1,26 +1,9 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "version": "auctions v1.1 (2026-11-26)",
-  "latest_result": "2026-12-10",
+  "latest_result": "2026-12-22",
   "recent": [
-   {
-    "date": "2026-12-08",
-    "term": "9-Year 11-Month",
-    "kind": "Nominal",
-    "years": 10,
-    "high_yield": 4.977,
-    "btc": 2.64,
-    "btc_avg": 2.6,
-    "btc_z": 0.33,
-    "dealer_pct": 4.0,
-    "dealer_pct_avg": 7.08,
-    "dealer_pct_z": -1.13,
-    "indirect_pct": 73.4,
-    "indirect_pct_avg": 76.18,
-    "verdict": "normal",
-    "size_usd": 39000000000.0
-   },
    {
     "date": "2026-12-10",
     "term": "29-Year 11-Month",
@@ -37,25 +20,42 @@
     "indirect_pct_avg": 70.73,
     "verdict": "normal",
     "size_usd": 22000000000.0
+   },
+   {
+    "date": "2026-12-22",
+    "term": "19-Year 11-Month",
+    "kind": "Nominal",
+    "years": 20,
+    "high_yield": 5.44,
+    "btc": 2.8,
+    "btc_avg": 2.64,
+    "btc_z": 2.01,
+    "dealer_pct": 6.3,
+    "dealer_pct_avg": 12.67,
+    "dealer_pct_z": -2.32,
+    "indirect_pct": 61.6,
+    "indirect_pct_avg": 62.42,
+    "verdict": "strong",
+    "size_usd": 13000000000.0
    }
   ],
   "last_by_term": {
    "Nominal 20y": {
-    "date": "2026-11-18",
-    "term": "20-Year",
+    "date": "2026-12-22",
+    "term": "19-Year 11-Month",
     "kind": "Nominal",
     "years": 20,
-    "high_yield": 5.459,
-    "btc": 2.63,
-    "btc_avg": 2.63,
-    "btc_z": 0.02,
-    "dealer_pct": 13.1,
-    "dealer_pct_avg": 12.05,
-    "dealer_pct_z": 0.35,
-    "indirect_pct": 60.2,
-    "indirect_pct_avg": 63.67,
-    "verdict": "normal",
-    "size_usd": 16000000000.0
+    "high_yield": 5.44,
+    "btc": 2.8,
+    "btc_avg": 2.64,
+    "btc_z": 2.01,
+    "dealer_pct": 6.3,
+    "dealer_pct_avg": 12.67,
+    "dealer_pct_z": -2.32,
+    "indirect_pct": 61.6,
+    "indirect_pct_avg": 62.42,
+    "verdict": "strong",
+    "size_usd": 13000000000.0
    },
    "TIPS 5y": {
     "date": "2026-10-22",
@@ -230,13 +230,6 @@
   },
   "upcoming": [
    {
-    "date": "2026-12-22",
-    "type": "Bond",
-    "term": "19-Year 11-Month",
-    "size_usd": 13000000000.0,
-    "announced": "2026-12-17"
-   },
-   {
     "date": "2026-12-23",
     "type": "Note",
     "term": "1-Year 10-Month",
@@ -272,9 +265,10 @@
     "announced": "2026-12-23"
    }
   ],
-  "flags": [],
+  "flags": [
+   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
+  ],
   "gaps": [
-   "Treasury Fiscal Data is behind: newest coupon auction with results is 2026-12-10; later auctions are missing, not normal",
    "Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
   ],
   "source": [
@@ -284,7 +278,9 @@
  },
  "day_auctions": {
   "held": [],
-  "flags": []
+  "flags": [
+   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
+  ]
  },
- "mirror_built_utc": "2026-12-22T03:56Z"
+ "mirror_built_utc": "2026-12-23T03:21Z"
 }

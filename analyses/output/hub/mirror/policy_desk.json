@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -36,7 +36,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -70,10 +71,11 @@
     "2026-12-17": 83,
     "2026-12-18": 44,
     "2026-12-21": 42,
-    "2026-12-22": 0
+    "2026-12-22": 28,
+    "2026-12-23": 0
    },
-   "filed_total": 2195,
-   "tagged_total": 322,
+   "filed_total": 2223,
+   "tagged_total": 327,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -382,6 +384,19 @@
     "HB1604": [
      "power_grid",
      "oil_gas"
+    ],
+    "HB1615": [
+     "banking_finance"
+    ],
+    "HB1616": [
+     "water"
+    ],
+    "HB1619": [
+     "property_tax"
+    ],
+    "HB1620": [
+     "power_grid",
+     "water"
     ],
     "HB167": [
      "data_centers"
@@ -801,6 +816,9 @@
     "HJR93": [
      "property_tax"
     ],
+    "HJR94": [
+     "property_tax"
+    ],
     "HR31": [
      "permitting"
     ],
@@ -1070,11 +1088,11 @@
     ]
    },
    "by_theme": {
-    "property_tax": 96,
-    "banking_finance": 48,
-    "water": 40,
+    "property_tax": 98,
+    "banking_finance": 49,
+    "water": 42,
     "insurance": 34,
-    "power_grid": 30,
+    "power_grid": 31,
     "ai_tech": 26,
     "data_centers": 26,
     "permitting": 24,
@@ -1084,61 +1102,6 @@
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "SB495",
-     "author": "Hall",
-     "last_action": "12/09/2026 S Filed",
-     "caption": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verificati",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-09",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB495"
-    },
-    {
-     "bill": "HB1451",
-     "author": "Gervin-Hawkins",
-     "last_action": "12/10/2026 H Filed",
-     "caption": "Relating to an exemption from ad valorem taxation of the amount of the appraised value of residential real property that arises from the installation in the pro",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-10",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1451"
-    },
-    {
-     "bill": "HB1468",
-     "author": "Troxclair",
-     "last_action": "12/11/2026 H Filed",
-     "caption": "Relating to reducing school district maintenance and operations ad valorem taxes through the use of certain surplus state revenue.",
-     "themes": [
-      "property_tax"
-     ],
-     "filed": "2026-12-11",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1468"
-    },
-    {
-     "bill": "SB517",
-     "author": "Rehmet",
-     "last_action": "12/11/2026 S Filed",
-     "caption": "Relating to regulation of the instructional use of artificial intelligence by a faculty member employed by a public institution of higher education; authorizing",
-     "themes": [
-      "ai_tech"
-     ],
-     "filed": "2026-12-11",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB517"
-    },
-    {
-     "bill": "HB1498",
-     "author": "Ward Johnson",
-     "last_action": "12/15/2026 H Filed",
-     "caption": "Relating to requirements for the physical presence of a borrower for signing certain documents related to a home equity loan.",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-15",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1498"
-    },
     {
      "bill": "HB1499",
      "author": "Walle",
@@ -1527,17 +1490,100 @@
      ],
      "filed": "2026-12-21",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR93"
+    },
+    {
+     "bill": "HB1615",
+     "author": "Ward Johnson",
+     "last_action": "12/22/2026 H Filed",
+     "caption": "Relating to providing a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-22",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1615"
+    },
+    {
+     "bill": "HB1616",
+     "author": "Curry",
+     "last_action": "12/22/2026 H Filed",
+     "caption": "Relating to the establishment, administration, and use of the Texas land, water, and wildlife conservation account.",
+     "themes": [
+      "water"
+     ],
+     "filed": "2026-12-22",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1616"
+    },
+    {
+     "bill": "HB1619",
+     "author": "Buckley",
+     "last_action": "12/22/2026 H Filed",
+     "caption": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-22",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1619"
+    },
+    {
+     "bill": "HB1620",
+     "author": "Buckley",
+     "last_action": "12/22/2026 H Filed",
+     "caption": "Relating to the recovery of certain expenses by an electric utility or a water and sewer utility in a rate proceeding.",
+     "themes": [
+      "power_grid",
+      "water"
+     ],
+     "filed": "2026-12-22",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1620"
+    },
+    {
+     "bill": "HJR94",
+     "author": "Buckley",
+     "last_action": "12/22/2026 H Filed",
+     "caption": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem ta",
+     "themes": [
+      "property_tax"
+     ],
+     "filed": "2026-12-22",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR94"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-15",
-   "count": 20,
+   "since": "2026-12-16",
+   "count": 22,
    "by_type": {
     "Proposed Rule": 11,
-    "Rule": 9
+    "Rule": 11
    },
    "relevant": [
+    {
+     "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+     "type": "Proposed Rule",
+     "date": "2026-12-22",
+     "agencies": [
+      "Interior Department",
+      "Safety and Environmental Enforcement Bureau"
+     ],
+     "significant": false,
+     "themes": [
+      "oil_gas"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations"
+    },
+    {
+     "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+     "type": "Rule",
+     "date": "2026-12-22",
+     "agencies": [
+      "Energy Department"
+     ],
+     "significant": true,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
+    },
     {
      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
      "type": "Proposed Rule",
@@ -1653,32 +1699,6 @@
       "banking_finance"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans"
-    },
-    {
-     "title": "Advisory Committee on Reactor Safeguards; Correction",
-     "type": "Proposed Rule",
-     "date": "2026-12-15",
-     "agencies": [
-      "Nuclear Regulatory Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "power_grid"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25489/advisory-committee-on-reactor-safeguards-correction"
-    },
-    {
-     "title": "Advisory Committee on Reactor Safeguards; Correction",
-     "type": "Rule",
-     "date": "2026-12-15",
-     "agencies": [
-      "Nuclear Regulatory Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "power_grid"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25488/advisory-committee-on-reactor-safeguards-correction"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1709,12 +1729,12 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 21
+    "days_away": 20
    }
   ],
   "flags": [
-   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1563 (Relating to the applicability of certain laws affecting indemnification agreemen)",
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-15, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
+   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1620 (Relating to the recovery of certain expenses by an electric utility or a water a)",
+   "Federal Register: 4 significant rules from tracked agencies since 2026-12-16, e.g. Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE C"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1724,63 +1744,48 @@
  "day_policy": {
   "tx_new_tagged": [
    {
-    "bill": "HB1563",
-    "caption": "Relating to the applicability of certain laws affecting indemnification agreements to certain contracts or agreements pertaining to electric utility infrastructure.",
-    "themes": [
-     "power_grid"
-    ]
-   },
-   {
-    "bill": "HB1567",
-    "caption": "Relating to student loan repayment assistance for certain physicians employed as county medical examiners.",
+    "bill": "HB1615",
+    "caption": "Relating to providing a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
     "themes": [
      "banking_finance"
     ]
    },
    {
-    "bill": "HB1577",
-    "caption": "Relating to required provision of workers' compensation insurance coverage for employees of building and construction contractors and subcontractors.",
+    "bill": "HB1616",
+    "caption": "Relating to the establishment, administration, and use of the Texas land, water, and wildlife conservation account.",
     "themes": [
-     "insurance"
+     "water"
     ]
    },
    {
-    "bill": "HB1581",
-    "caption": "Relating to a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a qualifying grocery store.",
+    "bill": "HB1619",
+    "caption": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
     "themes": [
      "property_tax"
     ]
    },
    {
-    "bill": "HB1603",
-    "caption": "Relating to the creation of a gas inventory system by the Railroad Commission of Texas in collaboration with the independent organization certified for the ERCOT power region and the Public Utility Commission of Texas.",
+    "bill": "HB1620",
+    "caption": "Relating to the recovery of certain expenses by an electric utility or a water and sewer utility in a rate proceeding.",
     "themes": [
      "power_grid",
-     "oil_gas"
+     "water"
     ]
    },
    {
-    "bill": "HB1604",
-    "caption": "Relating to the establishment of an independent market monitor for the natural gas market by the Public Utility Commission of Texas and an independent organization certified for a power region.",
-    "themes": [
-     "power_grid",
-     "oil_gas"
-    ]
-   },
-   {
-    "bill": "HJR93",
-    "caption": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a county or municipality of all or part of the appraised value of real property used to operate a grocery store.",
+    "bill": "HJR94",
+    "caption": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
     "themes": [
      "property_tax"
     ]
    }
   ],
-  "tx_filed_total": 2195,
-  "fr_count": 20,
+  "tx_filed_total": 2223,
+  "fr_count": 22,
   "flags": [
-   "Texas: 3 new energy/grid/permitting/crypto bills filed, e.g. HB1563 (Relating to the applicability of certain laws affecting indemnification agreemen)",
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-15, e.g. Regulations for Grazing Administration, Exclusive of Alaska"
+   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1620 (Relating to the recovery of certain expenses by an electric utility or a water a)",
+   "Federal Register: 4 significant rules from tracked agencies since 2026-12-16, e.g. Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE C"
   ]
  },
- "mirror_built_utc": "2026-12-22T03:56Z"
+ "mirror_built_utc": "2026-12-23T03:21Z"
 }
