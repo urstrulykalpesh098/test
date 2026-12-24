@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -37,7 +37,8 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -72,7 +73,8 @@
     "2026-12-18": 44,
     "2026-12-21": 42,
     "2026-12-22": 28,
-    "2026-12-23": 0
+    "2026-12-23": 0,
+    "2026-12-24": 0
    },
    "filed_total": 2223,
    "tagged_total": 327,
@@ -1550,13 +1552,91 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-16",
-   "count": 22,
+   "since": "2026-12-17",
+   "count": 32,
    "by_type": {
-    "Proposed Rule": 11,
-    "Rule": 11
+    "Proposed Rule": 14,
+    "Rule": 18
    },
    "relevant": [
+    {
+     "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
+     "type": "Proposed Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": null,
+     "themes": [
+      "permitting"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees"
+    },
+    {
+     "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
+     "type": "Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Securities and Exchange Commission"
+     ],
+     "significant": true,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
+    },
+    {
+     "title": "Whistleblower Incentives and Protections",
+     "type": "Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Treasury Department",
+      "Financial Crimes Enforcement Network"
+     ],
+     "significant": false,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+    },
+    {
+     "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
+     "type": "Proposed Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": null,
+     "themes": [
+      "water"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act"
+    },
+    {
+     "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+     "type": "Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Environmental Protection Agency"
+     ],
+     "significant": true,
+     "themes": [],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca"
+    },
+    {
+     "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
+     "type": "Rule",
+     "date": "2026-12-23",
+     "agencies": [
+      "Interior Department",
+      "Ocean Energy Management Bureau"
+     ],
+     "significant": true,
+     "themes": [
+      "oil_gas"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations"
+    },
     {
      "title": "Revisions to the Safety and Environmental Management Systems Regulations",
      "type": "Proposed Rule",
@@ -1686,19 +1766,6 @@
       "permitting"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona"
-    },
-    {
-     "title": "Reporting of Securities Loans",
-     "type": "Proposed Rule",
-     "date": "2026-12-16",
-     "agencies": [
-      "Securities and Exchange Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1729,12 +1796,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 20
+    "days_away": 19
    }
   ],
   "flags": [
-   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1620 (Relating to the recovery of certain expenses by an electric utility or a water a)",
-   "Federal Register: 4 significant rules from tracked agencies since 2026-12-16, e.g. Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE C"
+   "Federal Register: 7 significant rules from tracked agencies since 2026-12-17, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1742,50 +1808,12 @@
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [
-   {
-    "bill": "HB1615",
-    "caption": "Relating to providing a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
-    "themes": [
-     "banking_finance"
-    ]
-   },
-   {
-    "bill": "HB1616",
-    "caption": "Relating to the establishment, administration, and use of the Texas land, water, and wildlife conservation account.",
-    "themes": [
-     "water"
-    ]
-   },
-   {
-    "bill": "HB1619",
-    "caption": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
-    "themes": [
-     "property_tax"
-    ]
-   },
-   {
-    "bill": "HB1620",
-    "caption": "Relating to the recovery of certain expenses by an electric utility or a water and sewer utility in a rate proceeding.",
-    "themes": [
-     "power_grid",
-     "water"
-    ]
-   },
-   {
-    "bill": "HJR94",
-    "caption": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
-    "themes": [
-     "property_tax"
-    ]
-   }
-  ],
+  "tx_new_tagged": [],
   "tx_filed_total": 2223,
-  "fr_count": 22,
+  "fr_count": 32,
   "flags": [
-   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1620 (Relating to the recovery of certain expenses by an electric utility or a water a)",
-   "Federal Register: 4 significant rules from tracked agencies since 2026-12-16, e.g. Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE C"
+   "Federal Register: 7 significant rules from tracked agencies since 2026-12-17, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ]
  },
- "mirror_built_utc": "2026-12-23T03:21Z"
+ "mirror_built_utc": "2026-12-24T03:17Z"
 }

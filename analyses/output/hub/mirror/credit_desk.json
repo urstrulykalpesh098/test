@@ -1,101 +1,101 @@
 {
  "meta_credit": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
     "label": "HY OAS",
-    "as_of": "2026-12-21",
-    "last": 3.57,
-    "chg_5": -28.0,
-    "chg_20": -6.0,
+    "as_of": "2026-12-22",
+    "last": 3.58,
+    "chg_5": -33.0,
+    "chg_20": -14.0,
     "pctile_3y": 94,
-    "z_3y": 1.66
+    "z_3y": 1.69
    },
    "BAMLH0A1HYBB": {
     "label": "BB OAS",
-    "as_of": "2026-12-21",
-    "last": 2.1,
-    "chg_5": -26.0,
-    "chg_20": -9.0,
+    "as_of": "2026-12-22",
+    "last": 2.11,
+    "chg_5": -30.0,
+    "chg_20": -14.0,
     "pctile_3y": 92,
-    "z_3y": 1.19
+    "z_3y": 1.23
    },
    "BAMLH0A3HYC": {
     "label": "CCC OAS",
-    "as_of": "2026-12-21",
-    "last": 13.42,
-    "chg_5": -32.0,
-    "chg_20": -45.0,
+    "as_of": "2026-12-22",
+    "last": 13.41,
+    "chg_5": -29.0,
+    "chg_20": -64.0,
     "pctile_3y": 97,
-    "z_3y": 2.85
+    "z_3y": 2.82
    },
    "BAMLC0A0CM": {
     "label": "IG OAS",
-    "as_of": "2026-12-21",
-    "last": 0.96,
-    "chg_5": -5.0,
+    "as_of": "2026-12-22",
+    "last": 0.97,
+    "chg_5": -6.0,
     "chg_20": -1.0,
-    "pctile_3y": 88,
-    "z_3y": 1.1
+    "pctile_3y": 90,
+    "z_3y": 1.21
    },
    "BAMLC0A4CBBB": {
     "label": "BBB OAS",
-    "as_of": "2026-12-21",
-    "last": 1.21,
-    "chg_5": -5.0,
-    "chg_20": 1.0,
-    "pctile_3y": 90,
-    "z_3y": 1.24
+    "as_of": "2026-12-22",
+    "last": 1.22,
+    "chg_5": -6.0,
+    "chg_20": 0.0,
+    "pctile_3y": 91,
+    "z_3y": 1.33
    },
    "NFCI": {
     "label": "Chicago Fed NFCI",
-    "as_of": "2026-12-11",
-    "last": -0.433,
-    "chg_5": 0.0,
+    "as_of": "2026-12-18",
+    "last": -0.438,
+    "chg_5": -0.0,
     "chg_20": 0.1,
-    "pctile_3y": 69,
-    "z_3y": 0.34
+    "pctile_3y": 68,
+    "z_3y": 0.31
    },
    "STLFSI4": {
     "label": "St. Louis Fed stress index",
-    "as_of": "2026-12-11",
-    "last": -0.2243,
-    "chg_5": 0.3,
-    "chg_20": 0.6,
-    "pctile_3y": 66,
-    "z_3y": 0.14
+    "as_of": "2026-12-18",
+    "last": -0.2358,
+    "chg_5": 0.6,
+    "chg_20": 0.3,
+    "pctile_3y": 65,
+    "z_3y": 0.12
    },
    "DCPF3M": {
     "label": "3m AA financial CP",
-    "as_of": "2026-12-17",
-    "last": 4.32,
-    "chg_5": -4.0,
-    "chg_20": 35.0,
-    "pctile_3y": 59,
-    "z_3y": 0.37
+    "as_of": "2026-12-22",
+    "last": 4.39,
+    "chg_5": 1.0,
+    "chg_20": 36.0,
+    "pctile_3y": 64,
+    "z_3y": 0.41
    },
    "DTB3": {
     "label": "3m T-bill",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "last": 4.34,
     "chg_5": 6.0,
-    "chg_20": 21.0,
-    "pctile_3y": 67,
+    "chg_20": 16.0,
+    "pctile_3y": 68,
     "z_3y": 0.08
    },
    "IORB": {
     "label": "IORB",
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-28",
     "last": 4.15,
     "chg_5": 0.0,
     "chg_20": 25.0,
-    "pctile_3y": 61,
-    "z_3y": 0.36
+    "pctile_3y": 62,
+    "z_3y": 0.37
    },
    "EFFR": {
     "label": "EFFR",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "last": 4.14,
     "chg_5": 0.0,
     "chg_20": 26.0,
@@ -104,69 +104,79 @@
    },
    "CCC minus BB": {
     "label": "CCC minus BB",
-    "as_of": "2026-12-21",
-    "last": 11.32,
-    "chg_5": -6.0,
-    "chg_20": -36.0,
-    "pctile_3y": 97,
-    "z_3y": 2.82
+    "as_of": "2026-12-22",
+    "last": 11.3,
+    "chg_5": 1.0,
+    "chg_20": -50.0,
+    "pctile_3y": 96,
+    "z_3y": 2.79
    },
    "CP minus T-bill": {
     "label": "CP minus T-bill",
-    "as_of": "2026-12-17",
-    "last": 0.03000000000000025,
-    "chg_5": -8.0,
-    "chg_20": 6.0,
-    "pctile_3y": 18,
-    "z_3y": -0.74
+    "as_of": "2026-12-22",
+    "last": 0.04999999999999982,
+    "chg_5": -7.0,
+    "chg_20": 8.0,
+    "pctile_3y": 24,
+    "z_3y": -0.58
    }
   },
   "funding": {
    "sofr": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "rate": 4.17,
     "p1": 4.12,
-    "p99": 4.24,
-    "volume_bn": 3234,
-    "p99_minus_p1_bp": 12,
+    "p99": 4.25,
+    "volume_bn": 3255,
+    "p99_minus_p1_bp": 13,
     "minus_iorb_bp": 2,
-    "days_above_iorb_20": 5
+    "days_above_iorb_20": 6
    },
-   "rrp_last_usd": 262000000,
+   "rrp_last_usd": 1415000000,
    "srf_max_2w_usd": 1002000000
   },
   "deals": {
-   "as_of": "2026-12-22",
+   "as_of": "2026-12-23",
    "days_in_baseline": 20,
    "counts": {
     "424B2": {
-     "count": 862,
+     "count": 727,
      "median_20d": 567.5,
-     "ratio": 1.52
+     "ratio": 1.28
     },
     "424B5": {
-     "count": 4,
-     "median_20d": 7.5,
-     "ratio": 0.53
+     "count": 8,
+     "median_20d": 7.0,
+     "ratio": 1.14
     },
     "FWP": {
-     "count": 66,
+     "count": 72,
      "median_20d": 77.0,
-     "ratio": 0.86
+     "ratio": 0.94
     },
     "S-3ASR": {
-     "count": 0,
-     "median_20d": 2.0,
-     "ratio": 0.0
-    },
-    "RW": {
      "count": 2,
      "median_20d": 2.0,
      "ratio": 1.0
+    },
+    "RW": {
+     "count": 4,
+     "median_20d": 2.0,
+     "ratio": 2.0
     }
    },
-   "b5_3d_ratio": 0.71,
+   "b5_3d_ratio": 0.86,
    "daily": [
+    [
+     "2026-12-23",
+     {
+      "424B2": 727,
+      "424B5": 8,
+      "FWP": 72,
+      "S-3ASR": 2,
+      "RW": 4
+     }
+    ],
     [
      "2026-12-22",
      {
@@ -366,38 +376,30 @@
       "S-3ASR": 6,
       "RW": 2
      }
-    ],
-    [
-     "2026-11-23",
-     {
-      "424B2": 806,
-      "424B5": 13,
-      "FWP": 67,
-      "S-3ASR": 2,
-      "RW": 2
-     }
     ]
    ],
    "withdrawals": [
-    "GULF RESOURCES, INC.",
-    "Hillhouse Frontier Holdings Inc."
+    "ABVC BIOPHARMA, INC.",
+    "ABVC BIOPHARMA, INC.",
+    "CORNERSTONE TOTAL RETURN FUND INC",
+    "Cornerstone Strategic Investment Fund, Inc."
    ],
-   "withdrawals_5d": 7,
+   "withdrawals_5d": 10,
    "note": "424B2 is mostly bank structured notes; 424B5 and S-3ASR are closer to corporate deals. RW covers equity and debt registrations."
   },
   "divergence": {
    "now": {
-    "as_of": "2026-12-21",
-    "hy_widen_20_bp": -19,
-    "spx": 7349.16,
-    "spx_off_60d_high_pct": -6.01,
+    "as_of": "2026-12-22",
+    "hy_widen_20_bp": -5,
+    "spx": 7318.07,
+    "spx_off_60d_high_pct": -6.41,
     "firing": false
    },
    "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
    "sample": {
     "from": "2023-12-26",
-    "to": "2026-12-21",
-    "days": 750,
+    "to": "2026-12-22",
+    "days": 751,
     "fire_days": 16,
     "episodes": 2,
     "episode_dates": [
@@ -419,12 +421,12 @@
    },
    "all_days": {
     "5d": {
-     "n": 745,
-     "avg_pct": 0.29,
+     "n": 746,
+     "avg_pct": 0.3,
      "pct_down": 41
     },
     "20d": {
-     "n": 730,
+     "n": 731,
      "avg_pct": 1.2,
      "pct_down": 31
     }
@@ -436,8 +438,10 @@
   },
   "flags": [
    "HY spread at 94th pct of 3y range: wide",
+   "St. Louis Fed stress index moved +0.60 over 5 readings",
    "SOFR 2bp above IORB: repo funding tight",
-   "Standing repo facility used: up to $1.0B in 2 weeks"
+   "Standing repo facility used: up to $1.0B in 2 weeks",
+   "4 registration withdrawals on 2026-12-23"
   ],
   "gaps": [
    "CDS (CDX IG/HY, single names): no free primary source; CCC minus BB shown as a proxy",
@@ -452,21 +456,23 @@
   ]
  },
  "day_credit": {
-  "hy_oas": 3.57,
-  "ig_oas": 0.96,
-  "ccc_oas": 13.42,
-  "spread_as_of": "2026-12-21",
-  "nfci": -0.433,
-  "stlfsi": -0.2243,
+  "hy_oas": 3.58,
+  "ig_oas": 0.97,
+  "ccc_oas": 13.41,
+  "spread_as_of": "2026-12-22",
+  "nfci": -0.438,
+  "stlfsi": -0.2358,
   "sofr_minus_iorb_bp": 2,
-  "rw_count": 2,
-  "b5_ratio": 0.53,
+  "rw_count": 4,
+  "b5_ratio": 1.14,
   "divergence_firing": false,
   "flags": [
    "HY spread at 94th pct of 3y range: wide",
+   "St. Louis Fed stress index moved +0.60 over 5 readings",
    "SOFR 2bp above IORB: repo funding tight",
-   "Standing repo facility used: up to $1.0B in 2 weeks"
+   "Standing repo facility used: up to $1.0B in 2 weeks",
+   "4 registration withdrawals on 2026-12-23"
   ]
  },
- "mirror_built_utc": "2026-12-23T03:21Z"
+ "mirror_built_utc": "2026-12-24T03:17Z"
 }
