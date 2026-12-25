@@ -1,26 +1,9 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-23",
   "recent": [
-   {
-    "date": "2026-12-10",
-    "term": "29-Year 11-Month",
-    "kind": "Nominal",
-    "years": 30,
-    "high_yield": 5.3,
-    "btc": 2.57,
-    "btc_avg": 2.44,
-    "btc_z": 1.25,
-    "dealer_pct": 8.1,
-    "dealer_pct_avg": 9.45,
-    "dealer_pct_z": -0.34,
-    "indirect_pct": 70.8,
-    "indirect_pct_avg": 70.73,
-    "verdict": "normal",
-    "size_usd": 22000000000.0
-   },
    {
     "date": "2026-12-22",
     "term": "19-Year 11-Month",
@@ -285,5 +268,5 @@
    "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
   ]
  },
- "mirror_built_utc": "2026-12-24T03:17Z"
+ "mirror_built_utc": "2026-12-25T03:09Z"
 }

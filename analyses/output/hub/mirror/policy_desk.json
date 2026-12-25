@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -38,7 +38,8 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -74,7 +75,8 @@
     "2026-12-21": 42,
     "2026-12-22": 28,
     "2026-12-23": 0,
-    "2026-12-24": 0
+    "2026-12-24": 0,
+    "2026-12-25": 0
    },
    "filed_total": 2223,
    "tagged_total": 327,
@@ -1552,11 +1554,11 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-17",
+   "since": "2026-12-18",
    "count": 32,
    "by_type": {
-    "Proposed Rule": 14,
-    "Rule": 18
+    "Rule": 21,
+    "Proposed Rule": 11
    },
    "relevant": [
     {
@@ -1727,45 +1729,6 @@
      "significant": true,
      "themes": [],
      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs"
-    },
-    {
-     "title": "Short Position and Short Activity Reporting",
-     "type": "Proposed Rule",
-     "date": "2026-12-17",
-     "agencies": [
-      "Securities and Exchange Commission"
-     ],
-     "significant": null,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting"
-    },
-    {
-     "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
-     "type": "Proposed Rule",
-     "date": "2026-12-17",
-     "agencies": [
-      "Securities and Exchange Commission"
-     ],
-     "significant": true,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
-    },
-    {
-     "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
-     "type": "Rule",
-     "date": "2026-12-17",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "permitting"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1796,11 +1759,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 19
+    "days_away": 18
    }
   ],
   "flags": [
-   "Federal Register: 7 significant rules from tracked agencies since 2026-12-17, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Federal Register: 6 significant rules from tracked agencies since 2026-12-18, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1812,8 +1775,8 @@
   "tx_filed_total": 2223,
   "fr_count": 32,
   "flags": [
-   "Federal Register: 7 significant rules from tracked agencies since 2026-12-17, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Federal Register: 6 significant rules from tracked agencies since 2026-12-18, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ]
  },
- "mirror_built_utc": "2026-12-24T03:17Z"
+ "mirror_built_utc": "2026-12-25T03:09Z"
 }
