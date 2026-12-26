@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -36,33 +36,33 @@
    },
    "ca2y": {
     "label": "Canada 2-year",
-    "as_of": "2026-12-23",
-    "last": 3.27,
-    "chg_1": -1.0,
-    "chg_5": 14.0,
-    "chg_20": 3.0,
+    "as_of": "2026-12-24",
+    "last": 3.24,
+    "chg_1": -3.0,
+    "chg_5": 3.0,
+    "chg_20": 1.0,
     "chg_unit": "bp",
-    "pctile_3y": 73
+    "pctile_3y": 70
    },
    "ca5y": {
     "label": "Canada 5-year",
-    "as_of": "2026-12-23",
-    "last": 3.43,
-    "chg_1": 0.0,
-    "chg_5": 16.0,
-    "chg_20": 2.0,
+    "as_of": "2026-12-24",
+    "last": 3.4,
+    "chg_1": -3.0,
+    "chg_5": 4.0,
+    "chg_20": 0.0,
     "chg_unit": "bp",
-    "pctile_3y": 79
+    "pctile_3y": 76
    },
    "ca10y": {
     "label": "Canada 10-year",
-    "as_of": "2026-12-23",
-    "last": 3.73,
-    "chg_1": 0.0,
-    "chg_5": 15.0,
-    "chg_20": 8.0,
+    "as_of": "2026-12-24",
+    "last": 3.7,
+    "chg_1": -3.0,
+    "chg_5": 3.0,
+    "chg_20": 6.0,
     "chg_unit": "bp",
-    "pctile_3y": 91
+    "pctile_3y": 89
    },
    "us2y": {
     "label": "US 2-year",
@@ -184,7 +184,7 @@
     "chg_20_bp": -5
    },
    "Canada 10y minus 2y": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "bp": 46,
     "chg_20_bp": 5
    },
@@ -211,13 +211,13 @@
   "usdcad_chg_1_pct": -0.26,
   "usdcad_move20_sigma": 0.57,
   "boc_rate": 2.75,
-  "ca2y": 3.27,
-  "ca10y": 3.73,
+  "ca2y": 3.24,
+  "ca10y": 3.7,
   "ca_us_2y_bp": -157,
   "ca_us_10y_bp": -129,
   "market_lean": "hikes",
   "next_boc": "2027-01-27",
   "flags": []
  },
- "mirror_built_utc": "2026-12-25T03:09Z"
+ "mirror_built_utc": "2026-12-26T03:02Z"
 }

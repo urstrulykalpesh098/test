@@ -1,20 +1,20 @@
 {
- "built_utc": "2026-12-25T03:09Z",
- "date": "2026-12-25",
+ "built_utc": "2026-12-26T03:02Z",
+ "date": "2026-12-26",
  "jobs": {
   "flows": {
    "ok": true,
-   "seconds": 11,
+   "seconds": 9,
    "last_line": "  gap: IVV flow needs a second daily snapshot"
   },
   "credit": {
    "ok": true,
-   "seconds": 38,
+   "seconds": 44,
    "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
   },
   "auctions": {
    "ok": true,
-   "seconds": 2,
+   "seconds": 1,
    "last_line": "  gap: Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
   },
   "policy": {

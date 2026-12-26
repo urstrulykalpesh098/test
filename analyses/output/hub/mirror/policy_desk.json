@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -1554,11 +1554,11 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-18",
-   "count": 32,
+   "since": "2026-12-19",
+   "count": 27,
    "by_type": {
-    "Rule": 21,
-    "Proposed Rule": 11
+    "Rule": 17,
+    "Proposed Rule": 10
    },
    "relevant": [
     {
@@ -1691,44 +1691,6 @@
      "significant": true,
      "themes": [],
      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska"
-    },
-    {
-     "title": "Management of Federal Agency Disbursements",
-     "type": "Rule",
-     "date": "2026-12-18",
-     "agencies": [
-      "Treasury Department",
-      "Fiscal Service"
-     ],
-     "significant": null,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements"
-    },
-    {
-     "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
-     "type": "Rule",
-     "date": "2026-12-18",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "oil_gas"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste"
-    },
-    {
-     "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS",
-     "type": "Rule",
-     "date": "2026-12-18",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": true,
-     "themes": [],
-     "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1759,11 +1721,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 18
+    "days_away": 17
    }
   ],
   "flags": [
-   "Federal Register: 6 significant rules from tracked agencies since 2026-12-18, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Federal Register: 5 significant rules from tracked agencies since 2026-12-19, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1773,10 +1735,10 @@
  "day_policy": {
   "tx_new_tagged": [],
   "tx_filed_total": 2223,
-  "fr_count": 32,
+  "fr_count": 27,
   "flags": [
-   "Federal Register: 6 significant rules from tracked agencies since 2026-12-18, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Federal Register: 5 significant rules from tracked agencies since 2026-12-19, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ]
  },
- "mirror_built_utc": "2026-12-25T03:09Z"
+ "mirror_built_utc": "2026-12-26T03:02Z"
 }

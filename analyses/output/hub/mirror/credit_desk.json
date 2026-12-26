@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -474,5 +474,5 @@
    "4 registration withdrawals on 2026-12-23"
   ]
  },
- "mirror_built_utc": "2026-12-25T03:09Z"
+ "mirror_built_utc": "2026-12-26T03:02Z"
 }
