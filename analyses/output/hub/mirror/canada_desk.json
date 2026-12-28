@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -219,5 +219,5 @@
   "next_boc": "2027-01-27",
   "flags": []
  },
- "mirror_built_utc": "2026-12-26T03:02Z"
+ "mirror_built_utc": "2026-12-28T02:10Z"
 }

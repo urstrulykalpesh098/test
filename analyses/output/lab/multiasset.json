@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-26T03:03:47Z",
+ "made_at": "2026-12-28T02:11:37Z",
  "assets": {
   "SP500": {
    "sid": "SP500",
@@ -291,17 +291,17 @@
    "value0": 3.55
   },
   {
-   "id": "2026-12-24_NASDAQCOM",
-   "asset": "NASDAQCOM",
-   "label": "Nasdaq Composite",
    "asof": "2026-12-24",
-   "made_at": "2026-12-26T03:03:47Z",
+   "asset": "NASDAQCOM",
    "h": 1,
-   "value0": 25187.15,
-   "p_up": 0.5578,
-   "lo": 24592.2113,
    "hi": 25796.4816,
-   "status": "open"
+   "id": "2026-12-24_NASDAQCOM",
+   "label": "Nasdaq Composite",
+   "lo": 24592.2113,
+   "made_at": "2026-12-26T03:03:47Z",
+   "p_up": 0.5578,
+   "status": "open",
+   "value0": 25187.15
   }
  ],
  "record": {
@@ -1032,16 +1032,16 @@
    "h": 1,
    "hi": 25651.7147,
    "id": "2026-12-23_NASDAQCOM",
+   "in_band": 1,
    "label": "Nasdaq Composite",
    "lo": 24421.3241,
    "made_at": "2026-12-25T03:10:16Z",
    "p_up": 0.5577,
-   "status": "graded",
-   "value0": 25028.96,
    "resolved": "2026-12-24",
-   "value1": 25187.15,
+   "status": "graded",
    "up": 1,
-   "in_band": 1
+   "value0": 25028.96,
+   "value1": 25187.15
   }
  ]
 }
