@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -66,21 +66,21 @@
    },
    "us2y": {
     "label": "US 2-year",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-24",
     "last": 4.85,
     "chg_1": -1.0,
-    "chg_5": 18.0,
-    "chg_20": 22.0,
+    "chg_5": 4.0,
+    "chg_20": 24.0,
     "chg_unit": "bp",
     "pctile_3y": 95
    },
    "us10y": {
     "label": "US 10-year",
-    "as_of": "2026-12-22",
-    "last": 5.02,
-    "chg_1": 0.0,
-    "chg_5": 18.0,
-    "chg_20": 10.0,
+    "as_of": "2026-12-24",
+    "last": 5.04,
+    "chg_1": 1.0,
+    "chg_5": 5.0,
+    "chg_20": 19.0,
     "chg_unit": "bp",
     "pctile_3y": 96
    },
@@ -99,7 +99,7 @@
    "rv20_pct": 4.19,
    "rv1y_pct": 4.17,
    "move20_sigma": 0.57,
-   "corr_spx_60d": -0.04,
+   "corr_spx_60d": -0.05,
    "corr_spx_1y": -0.1,
    "corr_wti_60d": -0.14,
    "corr_wti_1y": -0.02
@@ -174,14 +174,14 @@
   },
   "spreads": {
    "Canada minus US 2-year": {
-    "as_of": "2026-12-22",
-    "bp": -157,
-    "chg_20_bp": -15
+    "as_of": "2026-12-24",
+    "bp": -161,
+    "chg_20_bp": -24
    },
    "Canada minus US 10-year": {
-    "as_of": "2026-12-22",
-    "bp": -129,
-    "chg_20_bp": -5
+    "as_of": "2026-12-24",
+    "bp": -134,
+    "chg_20_bp": -14
    },
    "Canada 10y minus 2y": {
     "as_of": "2026-12-24",
@@ -213,11 +213,11 @@
   "boc_rate": 2.75,
   "ca2y": 3.24,
   "ca10y": 3.7,
-  "ca_us_2y_bp": -157,
-  "ca_us_10y_bp": -129,
+  "ca_us_2y_bp": -161,
+  "ca_us_10y_bp": -134,
   "market_lean": "hikes",
   "next_boc": "2027-01-27",
   "flags": []
  },
- "mirror_built_utc": "2026-12-28T02:10Z"
+ "mirror_built_utc": "2026-12-29T04:40Z"
 }

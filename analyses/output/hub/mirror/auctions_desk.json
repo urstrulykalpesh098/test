@@ -1,8 +1,8 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": "auctions v1.1 (2026-11-26)",
-  "latest_result": "2026-12-23",
+  "latest_result": "2026-12-28",
   "recent": [
    {
     "date": "2026-12-22",
@@ -37,6 +37,40 @@
     "indirect_pct_avg": 67.42,
     "verdict": "normal",
     "size_usd": 24000000000.0
+   },
+   {
+    "date": "2026-12-28",
+    "term": "2-Year",
+    "kind": "Nominal",
+    "years": 2,
+    "high_yield": 4.864,
+    "btc": 2.47,
+    "btc_avg": 2.63,
+    "btc_z": -6.22,
+    "dealer_pct": 9.9,
+    "dealer_pct_avg": 11.18,
+    "dealer_pct_z": -0.9,
+    "indirect_pct": 56.0,
+    "indirect_pct_avg": 55.52,
+    "verdict": "soft",
+    "size_usd": 69000000000.0
+   },
+   {
+    "date": "2026-12-28",
+    "term": "5-Year",
+    "kind": "Nominal",
+    "years": 5,
+    "high_yield": 4.888,
+    "btc": 2.26,
+    "btc_avg": 2.32,
+    "btc_z": -1.02,
+    "dealer_pct": 9.8,
+    "dealer_pct_avg": 11.97,
+    "dealer_pct_z": -0.93,
+    "indirect_pct": 61.4,
+    "indirect_pct_avg": 58.48,
+    "verdict": "normal",
+    "size_usd": 70000000000.0
    }
   ],
   "last_by_term": {
@@ -75,37 +109,37 @@
     "size_usd": 24000000000.0
    },
    "Nominal 2y": {
-    "date": "2026-11-23",
+    "date": "2026-12-28",
     "term": "2-Year",
     "kind": "Nominal",
     "years": 2,
-    "high_yield": 4.7,
-    "btc": 2.65,
+    "high_yield": 4.864,
+    "btc": 2.47,
     "btc_avg": 2.63,
-    "btc_z": 0.96,
-    "dealer_pct": 10.4,
-    "dealer_pct_avg": 11.5,
-    "dealer_pct_z": -0.77,
-    "indirect_pct": 51.5,
-    "indirect_pct_avg": 56.53,
-    "verdict": "normal",
+    "btc_z": -6.22,
+    "dealer_pct": 9.9,
+    "dealer_pct_avg": 11.18,
+    "dealer_pct_z": -0.9,
+    "indirect_pct": 56.0,
+    "indirect_pct_avg": 55.52,
+    "verdict": "soft",
     "size_usd": 69000000000.0
    },
    "Nominal 5y": {
-    "date": "2026-11-24",
+    "date": "2026-12-28",
     "term": "5-Year",
     "kind": "Nominal",
     "years": 5,
-    "high_yield": 4.719,
-    "btc": 2.37,
-    "btc_avg": 2.31,
-    "btc_z": 1.05,
-    "dealer_pct": 9.0,
-    "dealer_pct_avg": 12.6,
-    "dealer_pct_z": -1.88,
-    "indirect_pct": 54.3,
-    "indirect_pct_avg": 61.92,
-    "verdict": "strong",
+    "high_yield": 4.888,
+    "btc": 2.26,
+    "btc_avg": 2.32,
+    "btc_z": -1.02,
+    "dealer_pct": 9.8,
+    "dealer_pct_avg": 11.97,
+    "dealer_pct_z": -0.93,
+    "indirect_pct": 61.4,
+    "indirect_pct_avg": 58.48,
+    "verdict": "normal",
     "size_usd": 70000000000.0
    },
    "Nominal 7y": {
@@ -230,20 +264,6 @@
   },
   "upcoming": [
    {
-    "date": "2026-12-28",
-    "type": "Note",
-    "term": "2-Year",
-    "size_usd": 69000000000.0,
-    "announced": "2026-12-23"
-   },
-   {
-    "date": "2026-12-28",
-    "type": "Note",
-    "term": "5-Year",
-    "size_usd": 70000000000.0,
-    "announced": "2026-12-23"
-   },
-   {
     "date": "2026-12-29",
     "type": "Note",
     "term": "7-Year",
@@ -268,5 +288,5 @@
    "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
   ]
  },
- "mirror_built_utc": "2026-12-28T02:10Z"
+ "mirror_built_utc": "2026-12-29T04:40Z"
 }

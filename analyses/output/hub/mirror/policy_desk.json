@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -40,7 +40,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -78,10 +79,11 @@
     "2026-12-23": 0,
     "2026-12-24": 0,
     "2026-12-25": 0,
-    "2026-12-28": 0
+    "2026-12-28": 27,
+    "2026-12-29": 0
    },
-   "filed_total": 2223,
-   "tagged_total": 327,
+   "filed_total": 2250,
+   "tagged_total": 330,
    "tagged_themes": {
     "HB1005": [
      "power_grid"
@@ -403,6 +405,15 @@
     "HB1620": [
      "power_grid",
      "water"
+    ],
+    "HB1636": [
+     "oil_gas"
+    ],
+    "HB1644": [
+     "banking_finance"
+    ],
+    "HB1645": [
+     "banking_finance"
     ],
     "HB167": [
      "data_centers"
@@ -1095,53 +1106,19 @@
    },
    "by_theme": {
     "property_tax": 98,
-    "banking_finance": 49,
+    "banking_finance": 51,
     "water": 42,
     "insurance": 34,
     "power_grid": 31,
     "ai_tech": 26,
     "data_centers": 26,
     "permitting": 24,
-    "oil_gas": 18,
+    "oil_gas": 19,
     "crypto_digital": 6,
     "esg_boycott": 1
    },
    "source": "https://capitol.texas.gov/reports/Report.aspx?LegSess=90R&ID=filingDate&Code=MM/DD/YYYY",
    "tagged": [
-    {
-     "bill": "HB1499",
-     "author": "Walle",
-     "last_action": "12/15/2026 H Filed",
-     "caption": "Relating to the establishment of the Electric Truck Advisory Council.",
-     "themes": [
-      "power_grid"
-     ],
-     "filed": "2026-12-15",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1499"
-    },
-    {
-     "bill": "HJR89",
-     "author": "Ward Johnson",
-     "last_action": "12/15/2026 H Filed",
-     "caption": "Proposing a constitutional amendment authorizing the legislature to provide for exceptions to the requirement that a home equity loan be closed only at the offi",
-     "themes": [
-      "banking_finance"
-     ],
-     "filed": "2026-12-15",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR89"
-    },
-    {
-     "bill": "SB523",
-     "author": "Perry",
-     "last_action": "12/15/2026 S Filed",
-     "caption": "Relating to the sampling, testing, and reporting requirements for produced water used or transferred for beneficial use.",
-     "themes": [
-      "oil_gas",
-      "water"
-     ],
-     "filed": "2026-12-15",
-     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB523"
-    },
     {
      "bill": "SB525",
      "author": "Rehmet",
@@ -1552,15 +1529,48 @@
      ],
      "filed": "2026-12-22",
      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HJR94"
+    },
+    {
+     "bill": "HB1636",
+     "author": "Anch\u00eda",
+     "last_action": "12/28/2026 H Filed",
+     "caption": "Relating to the name and governance of the Railroad Commission of Texas.",
+     "themes": [
+      "oil_gas"
+     ],
+     "filed": "2026-12-28",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1636"
+    },
+    {
+     "bill": "HB1644",
+     "author": "Childs",
+     "last_action": "12/28/2026 H Filed",
+     "caption": "Relating to benefits paid by the Teacher Retirement System of Texas.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-28",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1644"
+    },
+    {
+     "bill": "HB1645",
+     "author": "Childs",
+     "last_action": "12/28/2026 H Filed",
+     "caption": "Relating to certain duties of a public institution of higher education in relation to the federal Public Service Loan Forgiveness Program.",
+     "themes": [
+      "banking_finance"
+     ],
+     "filed": "2026-12-28",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1645"
     }
    ]
   },
   "federal_register": {
-   "since": "2026-12-21",
-   "count": 27,
+   "since": "2026-12-22",
+   "count": 25,
    "by_type": {
-    "Rule": 17,
-    "Proposed Rule": 10
+    "Rule": 16,
+    "Proposed Rule": 9
    },
    "relevant": [
     {
@@ -1667,32 +1677,6 @@
       "banking_finance"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
-    },
-    {
-     "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
-     "type": "Proposed Rule",
-     "date": "2026-12-21",
-     "agencies": [
-      "Energy Department"
-     ],
-     "significant": null,
-     "themes": [
-      "power_grid"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
-    },
-    {
-     "title": "Regulations for Grazing Administration, Exclusive of Alaska",
-     "type": "Rule",
-     "date": "2026-12-21",
-     "agencies": [
-      "Interior Department",
-      "Office of the Secretary",
-      "Land Management Bureau"
-     ],
-     "significant": true,
-     "themes": [],
-     "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25904/regulations-for-grazing-administration-exclusive-of-alaska"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1723,11 +1707,13 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 15
+    "days_away": 14
    }
   ],
   "flags": [
-   "Federal Register: 5 significant rules from tracked agencies since 2026-12-21, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Texas: 90th Legislature convenes in 14 days (2027-01-12)",
+   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1636 (Relating to the name and governance of the Railroad Commission of Texas.)",
+   "Federal Register: 4 significant rules from tracked agencies since 2026-12-22, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1735,12 +1721,36 @@
   ]
  },
  "day_policy": {
-  "tx_new_tagged": [],
-  "tx_filed_total": 2223,
-  "fr_count": 27,
+  "tx_new_tagged": [
+   {
+    "bill": "HB1636",
+    "caption": "Relating to the name and governance of the Railroad Commission of Texas.",
+    "themes": [
+     "oil_gas"
+    ]
+   },
+   {
+    "bill": "HB1644",
+    "caption": "Relating to benefits paid by the Teacher Retirement System of Texas.",
+    "themes": [
+     "banking_finance"
+    ]
+   },
+   {
+    "bill": "HB1645",
+    "caption": "Relating to certain duties of a public institution of higher education in relation to the federal Public Service Loan Forgiveness Program.",
+    "themes": [
+     "banking_finance"
+    ]
+   }
+  ],
+  "tx_filed_total": 2250,
+  "fr_count": 25,
   "flags": [
-   "Federal Register: 5 significant rules from tracked agencies since 2026-12-21, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Texas: 90th Legislature convenes in 14 days (2027-01-12)",
+   "Texas: 1 new energy/grid/permitting/crypto bills filed, e.g. HB1636 (Relating to the name and governance of the Railroad Commission of Texas.)",
+   "Federal Register: 4 significant rules from tracked agencies since 2026-12-22, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
   ]
  },
- "mirror_built_utc": "2026-12-28T02:10Z"
+ "mirror_built_utc": "2026-12-29T04:40Z"
 }
