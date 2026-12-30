@@ -1,17 +1,17 @@
 {
- "asof": "2026-12-24",
- "spx_days": 2533,
+ "asof": "2026-12-28",
+ "spx_days": 2534,
  "spx_first": "2016-11-28",
- "vix_days": 9346,
+ "vix_days": 9347,
  "vix_first": "1990-01-02",
  "spx_bands": {
   "h1": {
-   "n": 2532,
+   "n": 2533,
    "by_k": {
     "1.0": {
      "hit": 0.906,
      "ci95": [
-      0.894,
+      0.8941,
       0.9168
      ]
     },
@@ -23,14 +23,14 @@
      ]
     },
     "1.4": {
-     "hit": 0.9727,
+     "hit": 0.9728,
      "ci95": [
       0.9657,
       0.9784
      ]
     },
     "1.6": {
-     "hit": 0.9806,
+     "hit": 0.9807,
      "ci95": [
       0.9745,
       0.9853
@@ -74,17 +74,17 @@
      "k_for_80": 1.0967
     },
     "<15": {
-     "n": 820,
+     "n": 821,
      "hit": 0.9927,
      "k_for_80": 0.6312
     }
    }
   },
   "h5": {
-   "n": 2528,
+   "n": 2529,
    "by_k": {
     "1.0": {
-     "hit": 0.9153,
+     "hit": 0.9154,
      "ci95": [
       0.9039,
       0.9256
@@ -129,8 +129,8 @@
    "k_for_80": 0.7282,
    "by_vix_at_1.6": {
     "15-20": {
-     "n": 905,
-     "hit": 0.9856,
+     "n": 906,
+     "hit": 0.9857,
      "k_for_80": 0.7193
     },
     "20-25": {
@@ -281,7 +281,7 @@
    "k_for_80": 0.6953,
    "by_vix_at_1.6": {
     "15-20": {
-     "n": 162,
+     "n": 163,
      "hit": 0.9877,
      "k_for_80": 0.6604
     },
@@ -301,7 +301,7 @@
      "k_for_80": 0.9409
     },
     "<15": {
-     "n": 24,
+     "n": 23,
      "hit": 1.0,
      "k_for_80": 0.4738
     }
@@ -310,10 +310,10 @@
  },
  "vix_bands": {
   "h1": {
-   "n": 9345,
+   "n": 9346,
    "by_width": {
     "0.1": {
-     "hit": 0.8907,
+     "hit": 0.8908,
      "ci95": [
       0.8843,
       0.8969
@@ -371,14 +371,14 @@
      "width_for_80": 0.1083
     },
     "<15": {
-     "n": 2973,
+     "n": 2974,
      "hit": 0.9923,
      "width_for_80": 0.0622
     }
    }
   },
   "h5": {
-   "n": 9341,
+   "n": 9342,
    "by_width": {
     "0.1": {
      "hit": 0.916,
@@ -419,7 +419,7 @@
    "width_for_80": 0.0673,
    "by_vix_at_0.25": {
     "15-20": {
-     "n": 2909,
+     "n": 2910,
      "hit": 0.9938,
      "width_for_80": 0.0682
     },
@@ -447,11 +447,11 @@
   }
  },
  "formula": {
-  "n": 2532,
-  "std_of_z": 0.7898,
+  "n": 2533,
+  "std_of_z": 0.7896,
   "tails": {
    "1.0": {
-    "actual": 0.1833,
+    "actual": 0.1832,
     "normal": 0.3173
    },
    "2.0": {
@@ -463,24 +463,24 @@
     "normal": 0.0027
    }
   },
-  "up_rate": 0.547,
+  "up_rate": 0.5468,
   "up_ci95": [
-   0.5276,
-   0.5663
+   0.5273,
+   0.5661
   ],
   "note": "std_of_z below 1 means VIX usually over-prices the next day; fat tails mean the misses are big when they come."
  },
  "vol_premium": {
-  "n": 2512,
-  "vix_above_realized": 0.8316,
+  "n": 2513,
+  "vix_above_realized": 0.8317,
   "gap_quantiles": {
-   "0.05": -7.9525,
-   "0.1": -2.9133,
-   "0.25": 1.9623,
-   "0.5": 4.6333,
-   "0.75": 7.051,
-   "0.9": 9.8837,
-   "0.95": 12.2128
+   "0.05": -7.9513,
+   "0.1": -2.9124,
+   "0.25": 1.9625,
+   "0.5": 4.6341,
+   "0.75": 7.0514,
+   "0.9": 9.8814,
+   "0.95": 12.2061
   },
   "note": "Gap = VIX minus the realized vol of the next 21 trading days, in vol points."
  },
@@ -492,13 +492,13 @@
    0.5197,
    0.6286
   ],
-  "p_up_1d_all": 0.5469,
+  "p_up_1d_all": 0.5467,
   "p_up_5d_after": 0.6422,
   "ci95_5d": [
    0.5876,
    0.6933
   ],
-  "p_up_5d_all": 0.606
+  "p_up_5d_all": 0.6062
  },
  "term": {
   "inverted (VIX3M < VIX)": {
@@ -514,16 +514,16 @@
    "realized_over_vix_median": 0.7537
   },
   "calm (>1.10)": {
-   "n": 1610,
-   "p_up_5d": 0.6112,
+   "n": 1611,
+   "p_up_5d": 0.6114,
    "median_5d_ret": 0.0034,
-   "realized_over_vix_median": 0.6037
+   "realized_over_vix_median": 0.6033
   },
   "today": {
-   "date": "2026-12-24",
-   "vix": 14.82,
-   "vix3m": 18.71,
-   "ratio": 1.2625
+   "date": "2026-12-28",
+   "vix": 15.43,
+   "vix3m": 18.25,
+   "ratio": 1.1828
   }
  },
  "adaptive_bands": {
@@ -535,17 +535,17 @@
     0.7458,
     0.7923
    ],
-   "hit_last_days": 0.8,
+   "hit_last_days": 0.8667,
    "last_days": 15,
    "fixed_1.6x_hit_last_days": 0.8667,
-   "fixed_1.6x_hit_10y": 0.9806,
-   "todays_1d_half_width_pct": 1.2453,
-   "fixed_1.6x_today_half_width_pct": 1.9327
+   "fixed_1.6x_hit_10y": 0.9807,
+   "todays_1d_half_width_pct": 1.2421,
+   "fixed_1.6x_today_half_width_pct": 2.0131
   },
   "vix": {
    "k_fit_first_half": 0.9741,
    "hit_second_half": 0.8239,
-   "n_test": 4662,
+   "n_test": 4663,
    "ci95": [
     0.8127,
     0.8346
@@ -553,7 +553,7 @@
    "hit_last_days": 0.8667,
    "last_days": 15,
    "fixed_25pct_hit_last_days": 0.9333,
-   "todays_1d_half_width_pct": 15.8203
+   "todays_1d_half_width_pct": 15.3647
   }
  }
 }

@@ -1,50 +1,50 @@
 {
  "meta_credit": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
     "label": "HY OAS",
-    "as_of": "2026-12-24",
-    "last": 3.53,
-    "chg_5": -18.0,
-    "chg_20": -24.0,
+    "as_of": "2026-12-28",
+    "last": 3.52,
+    "chg_5": -13.0,
+    "chg_20": -16.0,
     "pctile_3y": 93,
-    "z_3y": 1.53
+    "z_3y": 1.5
    },
    "BAMLH0A1HYBB": {
     "label": "BB OAS",
-    "as_of": "2026-12-24",
-    "last": 2.06,
-    "chg_5": -16.0,
-    "chg_20": -22.0,
-    "pctile_3y": 90,
-    "z_3y": 1.0
+    "as_of": "2026-12-28",
+    "last": 2.05,
+    "chg_5": -12.0,
+    "chg_20": -14.0,
+    "pctile_3y": 89,
+    "z_3y": 0.96
    },
    "BAMLH0A3HYC": {
     "label": "CCC OAS",
-    "as_of": "2026-12-24",
-    "last": 13.36,
-    "chg_5": -18.0,
-    "chg_20": -81.0,
+    "as_of": "2026-12-28",
+    "last": 13.39,
+    "chg_5": -10.0,
+    "chg_20": -70.0,
     "pctile_3y": 96,
     "z_3y": 2.76
    },
    "BAMLC0A0CM": {
     "label": "IG OAS",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "last": 0.96,
-    "chg_5": -3.0,
-    "chg_20": -3.0,
+    "chg_5": -1.0,
+    "chg_20": -1.0,
     "pctile_3y": 88,
     "z_3y": 1.1
    },
    "BAMLC0A4CBBB": {
     "label": "BBB OAS",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "last": 1.21,
-    "chg_5": -4.0,
-    "chg_20": -3.0,
+    "chg_5": -1.0,
+    "chg_20": -1.0,
     "pctile_3y": 90,
     "z_3y": 1.24
    },
@@ -77,25 +77,25 @@
    },
    "DTB3": {
     "label": "3m T-bill",
-    "as_of": "2026-12-24",
-    "last": 4.34,
-    "chg_5": 5.0,
-    "chg_20": 18.0,
+    "as_of": "2026-12-28",
+    "last": 4.36,
+    "chg_5": 6.0,
+    "chg_20": 19.0,
     "pctile_3y": 68,
-    "z_3y": 0.09
+    "z_3y": 0.12
    },
    "IORB": {
     "label": "IORB",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "last": 4.15,
     "chg_5": 0.0,
-    "chg_20": 25.0,
+    "chg_20": 0.0,
     "pctile_3y": 62,
-    "z_3y": 0.37
+    "z_3y": 0.38
    },
    "EFFR": {
     "label": "EFFR",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "last": 4.14,
     "chg_5": 0.0,
     "chg_20": 26.0,
@@ -104,12 +104,12 @@
    },
    "CCC minus BB": {
     "label": "CCC minus BB",
-    "as_of": "2026-12-24",
-    "last": 11.299999999999999,
-    "chg_5": -2.0,
-    "chg_20": -59.0,
-    "pctile_3y": 96,
-    "z_3y": 2.75
+    "as_of": "2026-12-28",
+    "last": 11.34,
+    "chg_5": 2.0,
+    "chg_20": -56.0,
+    "pctile_3y": 97,
+    "z_3y": 2.76
    },
    "CP minus T-bill": {
     "label": "CP minus T-bill",
@@ -123,16 +123,16 @@
   },
   "funding": {
    "sofr": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "rate": 4.22,
-    "p1": 4.12,
+    "p1": 4.15,
     "p99": 4.3,
-    "volume_bn": 3244,
-    "p99_minus_p1_bp": 18,
+    "volume_bn": 3246,
+    "p99_minus_p1_bp": 15,
     "minus_iorb_bp": 7,
-    "days_above_iorb_20": 8
+    "days_above_iorb_20": 9
    },
-   "rrp_last_usd": 850000000,
+   "rrp_last_usd": 725000000,
    "srf_max_2w_usd": 1002000000
   },
   "deals": {
@@ -386,16 +386,16 @@
   },
   "divergence": {
    "now": {
-    "as_of": "2026-12-24",
-    "hy_widen_20_bp": -24,
-    "spx": 7430.93,
-    "spx_off_60d_high_pct": -4.96,
+    "as_of": "2026-12-28",
+    "hy_widen_20_bp": -16,
+    "spx": 7418.97,
+    "spx_off_60d_high_pct": -5.12,
     "firing": false
    },
    "rule": "HY spread +40bp+ over 20 days while the S&P is within 2% of its 60-day high",
    "sample": {
-    "from": "2023-12-29",
-    "to": "2026-12-24",
+    "from": "2024-01-02",
+    "to": "2026-12-28",
     "days": 750,
     "fire_days": 16,
     "episodes": 2,
@@ -452,10 +452,10 @@
   ]
  },
  "day_credit": {
-  "hy_oas": 3.53,
+  "hy_oas": 3.52,
   "ig_oas": 0.96,
-  "ccc_oas": 13.36,
-  "spread_as_of": "2026-12-24",
+  "ccc_oas": 13.39,
+  "spread_as_of": "2026-12-28",
   "nfci": -0.438,
   "stlfsi": -0.2358,
   "sofr_minus_iorb_bp": 7,
@@ -469,5 +469,5 @@
    "Standing repo facility used: up to $1.0B in 2 weeks"
   ]
  },
- "mirror_built_utc": "2026-12-29T04:40Z"
+ "mirror_built_utc": "2026-12-30T03:33Z"
 }

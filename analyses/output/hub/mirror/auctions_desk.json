@@ -1,8 +1,8 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "version": "auctions v1.1 (2026-11-26)",
-  "latest_result": "2026-12-28",
+  "latest_result": "2026-12-29",
   "recent": [
    {
     "date": "2026-12-22",
@@ -71,6 +71,23 @@
     "indirect_pct_avg": 58.48,
     "verdict": "normal",
     "size_usd": 70000000000.0
+   },
+   {
+    "date": "2026-12-29",
+    "term": "7-Year",
+    "kind": "Nominal",
+    "years": 7,
+    "high_yield": 4.985,
+    "btc": 2.3,
+    "btc_avg": 2.47,
+    "btc_z": -5.13,
+    "dealer_pct": 15.5,
+    "dealer_pct_avg": 11.43,
+    "dealer_pct_z": 2.32,
+    "indirect_pct": 50.5,
+    "indirect_pct_avg": 60.28,
+    "verdict": "weak",
+    "size_usd": 44000000000.0
    }
   ],
   "last_by_term": {
@@ -143,20 +160,20 @@
     "size_usd": 70000000000.0
    },
    "Nominal 7y": {
-    "date": "2026-11-25",
+    "date": "2026-12-29",
     "term": "7-Year",
     "kind": "Nominal",
     "years": 7,
-    "high_yield": 4.708,
-    "btc": 2.43,
-    "btc_avg": 2.48,
-    "btc_z": -1.57,
-    "dealer_pct": 8.6,
-    "dealer_pct_avg": 11.73,
-    "dealer_pct_z": -2.33,
-    "indirect_pct": 58.2,
-    "indirect_pct_avg": 63.65,
-    "verdict": "soft",
+    "high_yield": 4.985,
+    "btc": 2.3,
+    "btc_avg": 2.47,
+    "btc_z": -5.13,
+    "dealer_pct": 15.5,
+    "dealer_pct_avg": 11.43,
+    "dealer_pct_z": 2.32,
+    "indirect_pct": 50.5,
+    "indirect_pct_avg": 60.28,
+    "verdict": "weak",
     "size_usd": 44000000000.0
    },
    "Nominal 3y": {
@@ -262,17 +279,10 @@
     "size_usd": 8000000000.0
    }
   },
-  "upcoming": [
-   {
-    "date": "2026-12-29",
-    "type": "Note",
-    "term": "7-Year",
-    "size_usd": 44000000000.0,
-    "announced": "2026-12-23"
-   }
-  ],
+  "upcoming": [],
   "flags": [
-   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
+   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%",
+   "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
   ],
   "gaps": [
    "Auction tail (high yield vs 1 pm when-issued yield): needs intraday when-issued quotes, not free; dealer share and bid-to-cover used instead"
@@ -285,8 +295,9 @@
  "day_auctions": {
   "held": [],
   "flags": [
-   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%"
+   "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%",
+   "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
   ]
  },
- "mirror_built_utc": "2026-12-29T04:40Z"
+ "mirror_built_utc": "2026-12-30T03:33Z"
 }
