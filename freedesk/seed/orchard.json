@@ -1,0 +1,169 @@
+{
+ "foot": "Sources: S&P 500 closes from FMP via the desk's day docs, matched to FRED through 23 Dec; 10-year yields from FMP Treasury rates; junk-bond spread from FRED ICE BofA (latest 23 Dec); company moves from FMP closes, with Micron and Broadcom from one source, so no weekly figure is shown; weekend news and Sunday futures from CNBC, Investing.com and Bloomberg as summarised by web search. Not investment advice.",
+ "kind": "sunday",
+ "label": "The week of 21 December 2026",
+ "made_at": "2026-12-28T00:27:00Z",
+ "money_label": "$1,000 in the [S&P 500](term:sp500) a week ago is now",
+ "near": [
+  "2019-06-28",
+  "2024-04-11"
+ ],
+ "near_why": "trade-truce hopes or a hot inflation report, and stocks rose anyway",
+ "rate": 5.04,
+ "rate_start": 4.98,
+ "spx_chg": 1.78,
+ "steps": [
+  {
+   "fx": "rate",
+   "kind": "fact",
+   "note": "More frost, yet the big old trees still grew. The S&P 500 rose 0.7%.",
+   "text": "On Monday the [10-year rate](term:ten) went back above 5%, to 5.02%."
+  },
+  {
+   "fx": "droop",
+   "kind": "fact",
+   "note": "AMD fell 5.8% and Nvidia 4.6%. S&P Global also cut Nvidia's credit rating by one step.",
+   "text": "On Tuesday [chip stocks](term:chips) fell hard. Congress had passed a bill that limits [chip exports](term:export) to China."
+  },
+  {
+   "fx": "cloud",
+   "kind": "fact",
+   "note": "The same morning, a key [inflation](term:infl) measure, [core PCE](term:pce), was 3.4% a year, the highest in three years. Stocks rose anyway.",
+   "text": "On Wednesday the US extended its trade truce with China by six months, and chip stocks bounced."
+  },
+  {
+   "fx": "tip",
+   "kind": "fact",
+   "note": "The S&P 500 closed at 7,430.93, its highest since 13 November.",
+   "text": "On Thursday, Christmas Eve, Trump said he would sign the chip bill. AMD and Micron slipped while the rest of the market rose."
+  },
+  {
+   "fx": "weeds",
+   "kind": "read",
+   "note": "It is still high compared with the last three years.",
+   "text": "Our read: lenders relaxed too. The extra cost of [junk-bond](term:junk) borrowing fell, so this was not only a stock market mood."
+  },
+  {
+   "fx": "rate",
+   "kind": "guess",
+   "note": "A guess, not a forecast.",
+   "text": "Our guess: calm this deep may not last. The [VIX](term:vix), the market's fear gauge, fell to 14.82 while the S&P 500 has been swinging about 1.4 times as much as that implies."
+  }
+ ],
+ "steps_title": "Six things happened, one after the other",
+ "title": "The orchard grew in the cold, but a hard wind hit the young chip trees.",
+ "title_em": "a hard wind hit the young chip trees",
+ "trees": [
+  {
+   "m": 2.3,
+   "name": "Apple",
+   "old": 1,
+   "sub": "Big company with profits now",
+   "txt": "Rose a little more than the whole market and had no drama."
+  },
+  {
+   "m": 3.7,
+   "name": "Alphabet",
+   "old": 1,
+   "sub": "Google's owner, with profits now",
+   "txt": "Did most of its climbing on Monday, when the giants lifted the market."
+  },
+  {
+   "m": 0.4,
+   "name": "Nvidia",
+   "old": 0,
+   "sub": "The biggest AI chip maker",
+   "txt": "Fell 4.6% on Tuesday, won most of it back on Wednesday, and ended about where it began."
+  },
+  {
+   "m": -6.2,
+   "name": "AMD",
+   "old": 0,
+   "sub": "Another AI chip maker",
+   "txt": "Lost 5.8% on Tuesday and never got it all back."
+  },
+  {
+   "name": "Micron",
+   "old": 0,
+   "sub": "A memory chip maker",
+   "txt": "Slipped on all four days, even when other chip makers bounced."
+  },
+  {
+   "name": "Broadcom",
+   "old": 0,
+   "sub": "A maker of custom AI chips",
+   "txt": "Dipped on Tuesday, but still ended the week a little higher."
+  }
+ ],
+ "twin_ctx": {
+  "2014-09-26": "Bill Gross leaves Pimco",
+  "2019-06-28": "Eve of the Trump-Xi G20 talks",
+  "2021-11-03": "Fed starts cutting its bond buying",
+  "2024-04-11": "Tech bounce after hot inflation",
+  "2025-01-21": "First session after Trump's inauguration",
+  "2026-01-09": "December jobs report"
+ },
+ "watch": {
+  "items": [
+   {
+    "d": "Mon 28",
+    "text": "Markets reopen. The government sells $69bn of 2-year and $70bn of 5-year [bonds](term:bond)."
+   },
+   {
+    "d": "Tue 29",
+    "text": "The government sells $44bn of 7-year [bonds](term:bond). Home prices for October come out."
+   },
+   {
+    "d": "Wed 30",
+    "text": "2pm: the [Fed](term:fed) publishes the notes from its December meeting, when it raised rates."
+   },
+   {
+    "d": "Thu 31",
+    "text": "8:30am: weekly jobless claims. It is also the last trading day of the year."
+   },
+   {
+    "d": "Fri 1",
+    "text": "New Year's Day: markets closed."
+   }
+  ],
+  "text": "Over the weekend, reports said Trump would let the chip bill become law without signing it. China has promised to hit back but has not said how. On Sunday evening [futures](term:futures) were down only a little, by 0.1% to 0.3%. Few people trade in the last week of the year, so news can move prices more than usual.",
+  "title": "What will China do about the chip bill?"
+ },
+ "weeds": {
+  "from": 3.65,
+  "from_date": "2026-12-18",
+  "guess": "Our guess: if these weeds start growing again while stocks keep rising, the good mood is weaker than it looks.",
+  "note": "The [junk-bond](term:junk) [spread](term:spread): how many extra points risky companies pay to borrow compared with the government. It was 3.91 on 15 December, so it has come down quickly. It is still higher than on about nine days in ten over the last three years.",
+  "title": "The weeds at the fence shrank",
+  "to": 3.55,
+  "to_date": "2026-12-23"
+ },
+ "week_of": "2026-12-21",
+ "words": {
+  "export": {
+   "ex": "AMD fell 5.8% and Nvidia 4.6% the day after Congress passed the bill.",
+   "t": "Export controls",
+   "what": "Rules on what companies may sell to other countries.",
+   "why": "If chip makers can sell less to China, investors expect them to earn less."
+  },
+  "futures": {
+   "ex": "S&P 500 futures reopened Sunday evening, before the stock market did on Monday.",
+   "t": "Futures",
+   "what": "Agreements to buy or sell the index later, which trade almost all day and night.",
+   "why": "They hint at how stocks may open, but the hint is often wrong."
+  },
+  "pce": {
+   "ex": "Core PCE was 3.4% a year in November. The Fed's goal is 2%.",
+   "t": "PCE inflation",
+   "what": "A monthly measure of how fast the prices people pay are rising. \"Core\" leaves out food and energy.",
+   "why": "It is the inflation number the Fed watches most closely."
+  },
+  "spread": {
+   "ex": "If the government pays 5% and a risky company pays 8.55%, the spread is 3.55 points.",
+   "t": "Spread",
+   "what": "The gap between two interest rates.",
+   "why": "A bigger gap means lenders are more worried about not being paid back."
+  }
+ },
+ "young_text": "This week's young trees are the [chip](term:chips) makers: Nvidia, AMD, Micron and Broadcom. Much of the fruit people hope for from them is still years away."
+}

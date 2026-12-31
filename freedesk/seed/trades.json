@@ -1,0 +1,610 @@
+{
+ "curve": [
+  {
+   "book": 10000,
+   "date": "2026-12-11",
+   "spy": 10000
+  },
+  {
+   "book": 9929.97,
+   "date": "2026-12-14",
+   "spy": 9888.56
+  },
+  {
+   "book": 9848.72,
+   "date": "2026-12-15",
+   "spy": 9762.93
+  },
+  {
+   "book": 10003.21,
+   "date": "2026-12-16",
+   "spy": 9870.41
+  },
+  {
+   "book": 10258.56,
+   "date": "2026-12-17",
+   "spy": 10196.37
+  },
+  {
+   "book": 10408.78,
+   "date": "2026-12-18",
+   "spy": 10313.35
+  },
+  {
+   "book": 10496.48,
+   "date": "2026-12-21",
+   "spy": 10371.34
+  },
+  {
+   "book": 10487.63,
+   "date": "2026-12-22",
+   "spy": 10331.92
+  },
+  {
+   "book": 10611.79,
+   "date": "2026-12-23",
+   "spy": 10413.31
+  },
+  {
+   "book": 10731.56,
+   "date": "2026-12-24",
+   "spy": 10495.4
+  },
+  {
+   "book": 10741.34,
+   "date": "2026-12-28",
+   "spy": 10472
+  },
+  {
+   "book": 10743.3,
+   "date": "2026-12-29",
+   "spy": 10439.25
+  },
+  {
+   "book": 10682.19,
+   "date": "2026-12-30",
+   "spy": 10344.82
+  }
+ ],
+ "items": [
+  {
+   "call": "long",
+   "date": "2026-12-11",
+   "for": "2026-12-14",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-11",
+     "held": "partly",
+     "source": "Desk lab (FRED S&P 500 history, up rate 0.547 on 2,521 days) in the Eye View repo",
+     "tag": "base-rate",
+     "text": "Over many years of history the S&P 500 closed up on about 54-55% of days, and the desk found no named evidence to move off that, so the call rests on the base rate.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/output/hub/hub_data.json"
+    },
+    {
+     "checked": "2026-12-11",
+     "held": "yes",
+     "source": "Oracle investor relations: Q2 FY2027 earnings date",
+     "tag": "news",
+     "text": "Monday has no big scheduled US data, and Oracle - the next big AI earnings test - reports only after Monday's close, so its news lands on Tuesday, after this trade is settled.",
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/"
+    },
+    {
+     "checked": "2026-12-11",
+     "held": "no",
+     "source": "The Company Chronicle market close, 11 Dec 2026",
+     "tag": "fear",
+     "text": "Context, not an edge: fear eased on Friday - the [VIX](term:vix) fell from 26.23 to 23.25 and the chip index won back most of Thursday's drop - but the S&P still faded from about +1.1% to +0.3%.",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+    }
+   ],
+   "result": {
+    "lesson": "A base-rate call is a slightly weighted coin: it loses about 46 days in 100, so one loss says little - but two days in a row of rallies fading by the close showed sellers were still in charge.",
+    "pnl": -111.44,
+    "reason_held": "partly",
+    "spy_pct": -1.11,
+    "value": 9929.97,
+    "why": "An early rally failed as worries about AI financing and cyber risk hit tech and bank shares, and the S&P 500 closed down about 1.15% (Invezz, 14 Dec 2026)."
+   },
+   "thesis": "This is a base-rate call: on an ordinary day the [S&P 500](term:sp500) closes up a little more often than it falls, about 54 days in 100, and nothing checked tonight gave a real reason to lean either way for Monday. Think of a coin weighted very slightly toward heads - you still call heads, but you expect to lose often. So the paper book goes [long](term:long) [SPY](term:spy).",
+   "wrong_if": "Weekend news of another AI data-centre funding pause (like Nscale's) or a hawkish Fed headline keeps the selling going into Monday's close."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-14",
+   "for": "2026-12-15",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-14",
+     "held": "partly",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,379 of 2,523 days (54.7%), and the desk found no tested reason to move off that tonight.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-14",
+     "held": "partly",
+     "source": "investingLive: Four things Oracle's results tell markets about a bruised AI trade",
+     "tag": "earnings",
+     "text": "Oracle beat on revenue ($22.1bn vs $21.32bn expected) and rose about 3-4% after hours, a small lift for AI shares on Tuesday - though its order backlog shrank, so the gain may not hold.",
+     "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
+    },
+    {
+     "checked": "2026-12-14",
+     "held": "yes",
+     "source": "Invezz: Dow Jones falls 494 points as AI stocks and financials extend losses",
+     "tag": "fear",
+     "text": "Against the call: fear rose today - the [VIX](term:vix) climbed to 24.61 from 23.25 and banks fell on cyber-risk worries - and November producer prices come out at 8:30 AM.",
+     "url": "https://invezz.com/news/2026/12/14/dow-jones-falls-494-points-as-ai-stocks-and-financials-extend-losses/"
+    }
+   ],
+   "result": {
+    "lesson": "One great earnings report can lift one stock a lot and still not lift the market: when the worry is interest rates, it touches every company at once.",
+    "pnl": -126.15,
+    "reason_held": "partly",
+    "spy_pct": -1.27,
+    "value": 9848.72,
+    "why": "Core wholesale prices came in hot and the New York Fed's chief said more rate hikes are likely, so the S&P 500 fell 1.3% even though Oracle jumped 9.9% (The Company Chronicle, 15 Dec 2026)."
+   },
+   "thesis": "Again a base-rate call: the [S&P 500](term:sp500) closes up a little more often than it falls, and the news tonight pulls both ways - Oracle beat and rose after hours, but fear is climbing and a price report lands in the morning. Like a coin weighted very slightly toward heads, the book stays [long](term:long) [SPY](term:spy) and expects to lose often.",
+   "wrong_if": "A hot producer-price report in the morning raises worries about more Fed hikes, and the selling in AI and bank shares runs a third day, wiping out Oracle's after-hours gain."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-15",
+   "for": "2026-12-16",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-15",
+     "held": "partly",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,379 of 2,523 days (54.7%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-15",
+     "held": "no",
+     "source": "Bitcoin Magazine: New York Fed's Williams sees tightening",
+     "tag": "rates",
+     "text": "Against the call: New York Fed President John Williams said inflation is 'much too high' and that more rate hikes will likely be needed next year, which makes borrowing dearer for every company.",
+     "url": "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening"
+    },
+    {
+     "checked": "2026-12-15",
+     "held": "partly",
+     "source": "FXEmpire: The Week Ahead",
+     "tag": "news",
+     "text": "It could go either way: November retail sales come out at 8:30 AM Wednesday with no growth expected, so a weak number could calm rate-hike fears and a strong one could feed them.",
+     "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+    }
+   ],
+   "result": {
+    "lesson": "The trade made money, but not for a reason written down the day before: nobody here named the chip news. A win like that is luck landing on your side, so it should not make you bolder.",
+    "pnl": 108.42,
+    "reason_held": "partly",
+    "spy_pct": 1.1,
+    "value": 10003.21,
+    "why": "Chip stocks jumped on reports that the US is willing to allow more chip exports to China and on an Apple deal for Micron, and that lifted the S&P 500 about 1.2% (Invezz, 16 Dec 2026)."
+   },
+   "thesis": "This is a base-rate call, with no special insight behind it: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and tonight's news gave no tested reason to move off that. It is like calling heads on a coin weighted very slightly toward heads right after two tails: the tails don't change the coin. So the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "Shoppers spent more than expected in November, traders get even surer of a January rate hike, and the selling runs another day."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-16",
+   "for": "2026-12-17",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-16",
+     "held": "partly",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,379 of 2,525 days (54.6%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-16",
+     "held": "no",
+     "source": "Yahoo Finance: BoE preview",
+     "tag": "rates",
+     "text": "Against the call: the Bank of England is expected to raise its interest rate to 4.25% on Thursday in a close vote, and a tougher message than expected could push borrowing costs up in the US too.",
+     "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
+    },
+    {
+     "checked": "2026-12-16",
+     "held": "yes",
+     "source": "HeyGoTrade: weekly outlook, 14 Dec 2026",
+     "tag": "earnings",
+     "text": "Micron, the big memory-chip maker, reports only after Thursday's close, so its results land on Friday, after this trade is settled; on Thursday it can only make people nervous or hopeful.",
+     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+    }
+   ],
+   "result": {
+    "lesson": "The same news gave the book its best day and broke its [range](term:range) bet: being right about the direction does not mean you were right about the size.",
+    "pnl": 330.35,
+    "reason_held": "partly",
+    "spy_pct": 3.3,
+    "value": 10258.56,
+    "why": "Chip shares soared after the US Commerce Secretary told the Senate it was unlikely Nvidia's chips went directly to China, and the S&P 500 rose about 3.2% (NBC News and AP, 17 Dec 2026)."
+   },
+   "thesis": "Another base-rate call with no special insight: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and nothing checked tonight gave a tested reason to lean further either way. One good day after two bad ones is like one heads after two tails: the coin is still the same coin. So the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "Wednesday's chip-led bounce fades, as other rallies have this month, because traders sell AI shares to play safe before Micron reports."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-17",
+   "for": "2026-12-18",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-17",
+     "held": "yes",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,380 of 2,526 days (54.6%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-17",
+     "held": "no",
+     "source": "TipRanks: Why Micron stock suddenly tumbled after hours",
+     "tag": "earnings",
+     "text": "Against the call: Micron beat forecasts after the close, but its shares fell about 4% after hours because traders had wanted even more, and that could drag other chip shares down on Friday.",
+     "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+    },
+    {
+     "checked": "2026-12-17",
+     "held": "no",
+     "source": "The Company Chronicle market close, 17 Dec 2026",
+     "tag": "rates",
+     "text": "Also against it: the interest rate on 10-year US government debt climbed to about 4.97% today, and dearer borrowing usually weighs on share prices, even though stocks ignored it this time.",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    }
+   ],
+   "result": {
+    "lesson": "One famous company falling is not the same as the whole market falling: Micron dropped about 6% and the S&P 500 still rose 1.5%.",
+    "pnl": 117.69,
+    "reason_held": "yes",
+    "spy_pct": 1.15,
+    "value": 10408.78,
+    "why": "Stocks rose a third straight day, led by energy, shopping and big tech shares; Micron fell about 6% but other chip shares recovered from an early drop to end slightly higher (TheStreet Pro, 18 Dec 2026)."
+   },
+   "thesis": "Again a base-rate call with no special insight: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and a huge day like today does not change that in any way the desk has tested. It is like a basketball player who just hit a wild shot: the next one still goes in about as often as usual. So the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "Micron's drop after its report pulls the other chip shares down on Friday, and traders cash in part of Thursday's big jump."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-18",
+   "for": "2026-12-21",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-18",
+     "held": "yes",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,380 of 2,526 days (54.6%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-18",
+     "held": "no",
+     "source": "TheStreet Pro: Stock Market Today, 18 Dec 2026",
+     "tag": "rates",
+     "text": "Against the call: New York Fed president John Williams said on Friday that stronger demand 'does imply somewhat higher interest rates', and talk of higher rates has knocked stocks down several times this month.",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
+    {
+     "checked": "2026-12-18",
+     "held": "partly",
+     "source": "TheStreet Pro: Stock Market Today, 18 Dec 2026",
+     "tag": "flows",
+     "text": "Neutral but worth knowing: Friday carried a record options expiry and the S&P 500 and Nasdaq-100 reshuffles, which take effect before Monday's open, so some of Friday's buying may have been forced trading that will not repeat.",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    }
+   ],
+   "result": {
+    "lesson": "Higher interest rates do not sink stocks every day: the 10-year rate went back above 5% on Monday and the S&P 500 still rose, so one worrying number rarely decides a single day.",
+    "pnl": 58.53,
+    "reason_held": "yes",
+    "spy_pct": 0.56,
+    "value": 10496.48,
+    "why": "Big tech shares such as Alphabet, Amazon and Microsoft lifted the S&P 500 0.66% to 7,349.16, its fourth straight gain, while chip shares lagged and the 10-year yield rose back above 5% (AP and AD HOC NEWS, 21 Dec 2026)."
+   },
+   "thesis": "Still a base-rate call with no special insight: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and three strong days in a row do not change that in any way the desk has tested. It is like a weather forecast that says 'about the same chance of sun as usual': a sunny week does not make Monday sunnier. So the paper book stays [long](term:long) [SPY](term:spy) over the weekend.",
+   "wrong_if": "Worry about higher interest rates comes back on Monday and traders cash in part of the 6% three-day jump."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-21",
+   "for": "2026-12-22",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-21",
+     "held": "no",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (2016-2026), the index closed up on 1,381 of 2,527 days (54.6%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-21",
+     "held": "no",
+     "source": "Quartz: How the 10-year Treasury yield rose from 4.15% to back above 5%",
+     "tag": "rates",
+     "text": "Against the call: the interest rate on 10-year US government debt rose back above 5% on Monday, and dearer borrowing can weigh on share prices once traders stop ignoring it.",
+     "url": "https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5"
+    },
+    {
+     "checked": "2026-12-21",
+     "held": "yes",
+     "source": "AP via WTOP: How major US stock indexes fared Monday 12/21/2026",
+     "tag": "momentum",
+     "text": "Neutral but worth knowing: Monday was the fourth straight gain, the longest winning streak since early October, but a streak is not tested evidence that the next day will be up or down.",
+     "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-21-2026/"
+    }
+   ],
+   "result": {
+    "lesson": "News about one industry can pull the whole index down: chip shares fell about 4-6%, and because those companies are so large the S&P 500 slipped 0.4% even though the Dow, with fewer chip makers, was almost flat.",
+    "pnl": -39.89,
+    "reason_held": "no",
+    "spy_pct": -0.38,
+    "value": 10487.63,
+    "why": "Chip stocks fell after Congress sent the chip export-control bill to the president and S&P Global cut Nvidia's credit rating, pulling the S&P 500 down 0.42% to 7,318.07 while the Dow barely moved (AP and CNBC, 22 Dec 2026)."
+   },
+   "thesis": "Still a base-rate call with no special insight: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and four up days in a row do not change that in any way the desk has tested. It is like a coin that is slightly weighted: four heads in a row do not make the next toss more or less likely. So the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "Bond rates keep climbing and traders cash in part of the four-day run, with chip shares, which already slipped on Monday, leading the drop."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-22",
+   "for": "2026-12-23",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-22",
+     "held": "yes",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (28 Nov 2016 to 18 Dec 2026), the index closed up on 1,382 of 2,528 days (54.7%), and that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-22",
+     "held": "no",
+     "source": "Regards of Wall Street: Week ahead December 21 to 25 (calendar); FMP Treasury rates (10-year 5.02%)",
+     "tag": "news",
+     "text": "Against the call: Wednesday at 8:30 AM ET brings November PCE inflation, the third estimate of Q3 GDP and durable goods all at once; with the 10-year rate at 5.02%, a hot inflation number could push rates up and stocks down.",
+     "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
+    },
+    {
+     "checked": "2026-12-22",
+     "held": "yes",
+     "source": "CNBC: Stock market news for Dec. 22, 2026 (Dow -0.04%); FMP ^VIX EOD (17.35)",
+     "tag": "fear",
+     "text": "Neutral but worth knowing: today's drop stayed in one industry, since the Dow slipped only 0.04% while chip shares fell 4-6%, and the [VIX](term:vix) rose only to about 17.4, so traders were not rushing to buy protection.",
+     "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+    }
+   ],
+   "result": {
+    "lesson": "A firm inflation number does not always sink stocks: on the same morning, trade news that helped chip makers mattered more than a core inflation rate at a three-year high.",
+    "pnl": 82.61,
+    "reason_held": "partly",
+    "spy_pct": 0.79,
+    "value": 10611.79,
+    "why": "Chip shares bounced after Washington extended its trade truce with Beijing by six months and Trump warned the chip-export bill could start a trade war, so the S&P rose 0.8% even though the inflation report came in firm (Invezz, 23 Dec)."
+   },
+   "thesis": "Again a base-rate call with no special insight: the [S&P 500](term:sp500) closes up on about 54 or 55 days out of 100, and one day of chip selling does not change that in any way the desk has tested. Like a slightly weighted coin, one tails does not make the next toss more likely to land either way. So the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "A hot November inflation reading at 8:30 AM pushes bond rates higher while chip shares keep sliding on the export bill."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-23",
+   "for": "2026-12-24",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-23",
+     "held": "yes",
+     "source": "Cboe SPX history (Eye View repo nightly copy)",
+     "tag": "base-rate",
+     "text": "In the repo's copy of the Cboe S&P 500 history, the last session before Christmas closed up in 14 of 26 years (54%), no better than the 54% of all days, so the holiday adds no edge and the call rests on the base rate.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/CBOE_SPX.csv"
+    },
+    {
+     "checked": "2026-12-23",
+     "held": "yes",
+     "source": "NYSE Holidays & Trading Hours",
+     "tag": "news",
+     "text": "Thursday is a short day: the NYSE closes at 1:00 PM ET on 24 December and is shut on Christmas Day, so fewer hours of trading leave less time for big moves.",
+     "url": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
+     "checked": "2026-12-23",
+     "held": "partly",
+     "source": "Invezz: Nasdaq rises 1.1% as Nvidia leads Wall Street rebound (23 Dec)",
+     "tag": "news",
+     "text": "Against the call: the chip-export bill still waits for the president, and Trump said it could start a large-scale trade war; signing it could send chip shares back down after today's bounce.",
+     "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    }
+   ],
+   "result": {
+    "lesson": "Bad news for one industry does not have to sink the whole market: chip shares fell on the export-bill news, but the other ten sectors carried the S&P higher.",
+    "pnl": 83.66,
+    "reason_held": "yes",
+    "spy_pct": 0.79,
+    "value": 10731.56,
+    "why": "The S&P rose 0.71% in the half session as the six-month US-China trade-truce extension lifted all 11 sectors, while chip shares slipped after Trump told NBC News at 12:38 PM ET that he will sign the chip-export bill (CNBC; TheStreet Pro, 24 Dec)."
+   },
+   "thesis": "Another base-rate call: the [S&P 500](term:sp500) closes up on about 54 days in 100, and tonight the desk checked whether the short Christmas Eve session is special. It is not, at least in the data the desk holds: the last session before Christmas closed up 14 of 26 years, the same 54%. So the paper book stays [long](term:long) [SPY](term:spy), like betting on a coin that lands heads a little more than half the time.",
+   "wrong_if": "The president signs the chip-export bill, or China answers it, and chip shares give back today's bounce in thin holiday trading."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-24",
+   "for": "2026-12-28",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-24",
+     "held": "partly",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (28 Nov 2016 to 23 Dec 2026), the index closed up on 1,384 of 2,531 days (54.7%); that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-24",
+     "held": "partly",
+     "source": "CNBC: Stock market news for Dec. 24, 2026",
+     "tag": "news",
+     "text": "Against the call: Trump told NBC News on Thursday he will sign the chip-export bill, and China has said it will answer with countermeasures (the China part is from one source only), so a weekend reply could push chip shares and the index down on Monday.",
+     "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+     "checked": "2026-12-24",
+     "held": "no",
+     "source": "FMP ^VIX and ^GSPC end-of-day prices; Cboe VIX history (Eye View repo)",
+     "tag": "fear",
+     "text": "Neutral but worth knowing: the [VIX](term:vix) closed at 14.82, its lowest since 18 September, so traders are paying little for protection, yet the S&P's real day-to-day [swings](term:swing) over the last 20 days have been about 1.4 times what the VIX implies.",
+     "url": "https://financialmodelingprep.com/"
+    }
+   ],
+   "result": {
+    "lesson": "A base-rate long loses on about 46 days in 100, so a small loss on a day full of scary headlines is the normal cost of the method, not a sign it broke.",
+    "pnl": -23.92,
+    "reason_held": "partly",
+    "spy_pct": -0.22,
+    "value": 10741.34,
+    "why": "The S&P 500 slipped 0.18% as the US strike on Cuba and the chip-export bill becoming law unsigned scared the open, but chip stocks recovered by the close and China named no specific countermeasure (Reuters via The Company Chronicle; AP)."
+   },
+   "thesis": "Still a base-rate call: the [S&P 500](term:sp500) closes up on about 54 or 55 days in 100, and tonight the desk checked whether the first session after Christmas is special. It closed up 17 of the last 26 years, but that is close enough to chance that the desk does not count it, like a coin that landed heads a few extra times in a short run. So the paper book stays [long](term:long) [SPY](term:spy) over the long weekend.",
+   "wrong_if": "China announces countermeasures to the chip-export bill over the long weekend and chip shares drag the S&P lower on Monday."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-28",
+   "for": "2026-12-29",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-28",
+     "held": "partly",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (28 Nov 2016 to 23 Dec 2026), the index closed up on 1,384 of 2,531 days (54.7%), rechecked tonight; that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-28",
+     "held": "yes",
+     "source": "Finviz economic calendar",
+     "tag": "news",
+     "text": "Neutral: Tuesday's calendar is light, only home-price data at 9:00 AM, a Dallas Fed survey at 10:30 AM and a $44bn 7-year Treasury auction at 1:00 PM ET, so no big scheduled event pushes either way.",
+     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+    },
+    {
+     "checked": "2026-12-28",
+     "held": "no",
+     "source": "FMP ^VIX and ^GSPC end-of-day prices; Yahoo Finance (AFP) on the Cuba strike",
+     "tag": "fear",
+     "text": "Against the call: the [VIX](term:vix) rose 4.1% to 15.43 after touching 17.29, and Trump warned Cuba of a 'much more powerful' attack if it retaliates, so a new headline could knock stocks down even though today's [swing](term:swing) was only 0.18%.",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    }
+   ],
+   "result": {
+    "lesson": "A quiet calendar is not a quiet market: a bond sale few people watch can lift yields and pull richly priced tech shares down.",
+    "pnl": -33.59,
+    "reason_held": "partly",
+    "spy_pct": -0.31,
+    "value": 10743.3,
+    "why": "The S&P 500 fell 0.34% as chip stocks (Micron -4.5%) and big tech slipped and the 10-year yield rose to 5.07% around a weak 7-year bond sale, while Cuba and China stayed quiet (CNBC; StockTitan; TheStreet Pro)."
+   },
+   "thesis": "Still a base-rate call: the [S&P 500](term:sp500) closes up on about 54 or 55 days in 100, and nothing on Tuesday's calendar is tested evidence either way. Think of it like a shop that sells a bit more on most days than it loses: the desk bets on the usual day, not on today's headlines, so the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "China names a specific answer to the chip-export law, or Cuba hits back, and chip shares pull the S&P lower on Tuesday."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-29",
+   "for": "2026-12-30",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-29",
+     "held": "no",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (28 Nov 2016 to 24 Dec 2026), the index closed up on 1,385 of 2,532 days (54.7%), rechecked tonight; that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-29",
+     "held": "partly",
+     "source": "Federal Reserve: December 2026 calendar; FMP Treasury rates",
+     "tag": "rates",
+     "text": "Against the call: the minutes of the Fed's 8-9 Dec meeting, where it raised rates, come out Wednesday at 2:00 PM ET, and the 10-year yield already rose to 5.07% today; a tough-sounding read could lift yields again and pull tech lower.",
+     "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+     "checked": "2026-12-29",
+     "held": "no",
+     "source": "TheStreet Pro: Stock Market Today, December 29, 2026",
+     "tag": "momentum",
+     "text": "Neutral: the S&P closed at 7,393, just under its 50-day and 200-day averages (about 7,394 and 7,399), the first 'death cross' since April 2025, but the [VIX](term:vix) barely moved (15.55, +0.8%), so traders are not paying up for protection.",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
+    }
+   ],
+   "result": {
+    "lesson": "A 54% base-rate call is wrong almost half the time; when the one big event of the day is named as the risk and it turns out tough, the base rate does not protect you.",
+    "pnl": -97.18,
+    "reason_held": "no",
+    "spy_pct": -0.9,
+    "value": 10682.19,
+    "why": "The Fed's minutes at 2:00 PM said almost all officials expect more rate hikes in 2027, and chips and big tech pulled the S&P down 0.8% for a third straight loss (Yahoo Finance live blog, 30 Dec)."
+   },
+   "thesis": "Still a base-rate call: the [S&P 500](term:sp500) closes up on about 54 or 55 days in 100, and Wednesday's one big event, the Fed minutes at 2:00 PM, could push either way, so the desk does not count it as evidence. Like a forecaster in a town that is sunny a bit more often than not, it says 'sunny' unless it has a real reason not to, so the paper book stays [long](term:long) [SPY](term:spy).",
+   "wrong_if": "The Fed minutes sound tough on rates, the 10-year yield climbs further above 5.07%, and tech drags the S&P lower on Wednesday."
+  },
+  {
+   "call": "long",
+   "date": "2026-12-30",
+   "for": "2026-12-31",
+   "prob": 0.54,
+   "reasons": [
+    {
+     "checked": "2026-12-30",
+     "source": "FRED SP500 history (nightly mirror in the Eye View repo)",
+     "tag": "base-rate",
+     "text": "In the Eye View repo's copy of FRED S&P 500 history (28 Nov 2016 to 28 Dec 2026), the index closed up on 1,385 of 2,533 days (54.7%), rechecked tonight; that base rate is the whole reason for the call.",
+     "url": "https://github.com/urstrulykalpesh098/test/blob/claude/miro-fish-7vjyrd/analyses/data/history/SP500.csv"
+    },
+    {
+     "checked": "2026-12-30",
+     "source": "Yahoo Finance: Stock market today, Wednesday, December 30",
+     "tag": "rates",
+     "text": "Against the call: the Fed's minutes released today say almost all officials expect further rate hikes in 2027, and stocks fell 0.8% on them; that pressure can carry into Thursday.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "checked": "2026-12-30",
+     "source": "24/7 Wall St: The S&P 500 Is on Track for Its Longest Monthly Losing Streak Since 2011",
+     "tag": "momentum",
+     "text": "Neutral: Thursday is the year's last session, and the S&P sits about 0.14% under November's close of 7,344.73, so a small gain would end its run of monthly losses; that is a story traders talk about, not tested evidence.",
+     "url": "https://247wallst.com/investing/2026/12/17/the-sp-500-is-on-track-for-its-longest-monthly-losing-streak-since-2011/"
+    }
+   ],
+   "result": null,
+   "thesis": "Still a base-rate call: the [S&P 500](term:sp500) closes up on about 54 or 55 days in 100, and nothing the desk can test says Thursday is different, so the paper book stays [long](term:long) [SPY](term:spy). It is like betting on a slightly loaded coin after three tails in a row: the three tails do not change the coin.",
+   "wrong_if": "Selling after the Fed's tough-sounding minutes carries into Thursday, with chips and big tech pulling the S&P below Wednesday's close."
+  }
+ ],
+ "start": "2026-12-11",
+ "start_value": 10000,
+ "updated": "2026-12-30T22:05:00Z"
+}

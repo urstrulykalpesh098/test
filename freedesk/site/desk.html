@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>God's Eye View: calls and scores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0e2d4d;--line:#24476b;--ink:#f4f8fc;--mute:#a9bed3;--sky:#8fd3ff;--pink:#ff5c8a;--ok:#7be0b0;--amb:#ffd27a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif}
+a{color:var(--sky)}
+nav{display:flex;flex-wrap:wrap;gap:4px 16px;padding:10px max(4vw,16px);font-size:14px;border-bottom:1px solid var(--line);background:#081d33}
+nav a{color:var(--mute);text-decoration:none}nav b{color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1{font-weight:300;font-size:clamp(30px,6vw,44px);line-height:1.1;margin:8px 0 6px}
+h2{font-weight:600;font-size:21px;margin:34px 0 6px}
+.sub{color:var(--mute);margin:0 0 14px}
+.call{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.call p{margin:0 0 8px}
+.bar{height:10px;border-radius:6px;background:#173a5e;overflow:hidden}.bar i{display:block;height:100%;background:var(--sky)}
+.odds{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:400;font-size:13px}
+.y{color:var(--ok)}.n{color:var(--pink)}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.figs div{background:var(--bg);padding:12px}.figs b{display:block;font-weight:300;font-size:26px}.figs span{font-size:13px;color:var(--mute)}
+svg{width:100%;height:180px;display:block}
+.small{font-size:14px;color:var(--mute)}
+@media(max-width:520px){.figs{grid-template-columns:1fr 1fr}.figs div:last-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<nav aria-label="Desk pages"><a href="index.html">God's Eye</a><b>Calls and scores</b><a href="deck.html">Deck</a><a href="orchard.html">Orchard</a></nav>
+<main>
+<p class="small" id="asof">Loading…</p>
+<h1 id="h">Tonight's calls</h1>
+<p class="sub">Three small calls for the next session, made with the same rules the desk always used. They are scored the next evening on the official closes.</p>
+<div id="calls"></div>
+
+<h2>How the last 10 sessions went</h2>
+<p class="sub">✓ means the call came true. Up or down is right about half the time by design; the range and the fear-gauge band aim to be right 8 times in 10.</p>
+<table><thead><tr><th>Session</th><th>Up?</th><th>Range</th><th>Fear band</th></tr></thead><tbody id="log"></tbody></table>
+
+<h2>The paper book</h2>
+<p class="sub">Pretend money, never advice. It holds the S&amp;P every day and places $100 paper bets on the range and band at their own odds. The faint line is simply buying and holding.</p>
+<div class="figs"><div><b id="bk">–</b><span>book value</span></div><div><b id="hd">–</b><span>buy and hold</span></div><div><b id="df">–</b><span>difference</span></div></div>
+<svg id="curve" role="img" aria-label="Paper book against buy and hold"></svg>
+
+<h2>Score so far</h2>
+<p class="sub" id="score">–</p>
+<p class="small">Runs free on GitHub every weeknight after the US close. Data: Cboe index closes. For learning, not trade advice.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+const fmt=(x,d=0)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'});
+(async()=>{
+ const [C,S,L,T]=await Promise.all([get('calls.json'),get('scoreboard.json'),get('ledger.json'),get('trades.json')]);
+ if(C){$('h').textContent=`Calls for ${day(C.for)}`;$('asof').textContent=`Made after the ${day(C.made)} close`;
+  $('calls').innerHTML=C.calls.map(c=>`<div class="call"><p>${esc(c.claim)}</p><div class="bar"><i style="width:${Math.round(c.prob*100)}%"></i></div><div class="odds"><span>Odds the desk gives it</span><b>${Math.round(c.prob*100)}%</b></div></div>`).join('')}
+ else $('calls').innerHTML='<p class="small">The calls file did not load. Refresh the page.</p>';
+ const rows=(L||[]),by={};rows.forEach(x=>{(by[x.for]=by[x.for]||{})[x.kind]=x});
+ const ds=Object.keys(by).sort().reverse().slice(0,10);
+ const m=x=>x?(x.hit?'<span class="y">✓</span>':'<span class="n">✗</span>'):'–';
+ $('log').innerHTML=ds.length?ds.map(d=>`<tr><td>${day(d)}</td><td>${m(by[d].up)}</td><td>${m(by[d].range)}</td><td>${m(by[d].vix)}</td></tr>`).join(''):'<tr><td colspan="4" class="small">The first grades appear after the next close.</td></tr>';
+ if(S){const b=S.book;$('bk').textContent='$'+fmt(b.equity);$('hd').textContent='$'+fmt(b.spy_hold);const d=b.equity-b.spy_hold;$('df').textContent=(d>=0?'+$':'−$')+fmt(Math.abs(d));
+  const a=S.all_time,f=S.since_free_desk;
+  $('score').textContent=`${fmt(a.graded)} calls graded since November. Average score ${a.brier} (0.25 is a coin flip; lower is better). Up or down right ${b.up_hits} of ${b.days} sessions; range and band bets ${b.bet_hits} of ${b.bets} came true.`+(f.n?` Since the move to GitHub: ${f.n} calls, score ${f.brier}.`:'')}
+ const cv=(T&&T.curve)||[];if(cv.length>1){const svg=$('curve'),W=svg.clientWidth||700,H=180,p=10;const vals=cv.flatMap(c=>[c.book,c.spy]);const lo=Math.min(...vals),hi=Math.max(...vals);
+  const X=i=>p+i*(W-2*p)/(cv.length-1),Y=v=>H-p-(v-lo)/(hi-lo||1)*(H-2*p);
+  const path=k=>cv.map((c,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(c[k]).toFixed(1)).join(' ');
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=`<path d="${path('spy')}" fill="none" stroke="#a9bed3" stroke-opacity=".5" stroke-width="2"/><path d="${path('book')}" fill="none" stroke="#8fd3ff" stroke-width="2.5"/>`}
+})();
+</script>
+</body>
+</html>
