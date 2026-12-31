@@ -1,0 +1,834 @@
+{
+ "version": 1,
+ "note": "Seeded from the Claude desk's live data at the 30 Dec 2026 close (Desk Daily meta/book, meta/calls, meta/scoreboard).",
+ "last_date": "2026-12-30",
+ "updated": "2026-12-31T05:00:00Z",
+ "open": {
+  "made": "2026-12-30",
+  "for": "2026-12-31",
+  "close_ref": 7331.44,
+  "vix_ref": 16.82,
+  "method": {
+   "from": "Claude desk close run 30 Dec"
+  },
+  "calls": [
+   {
+    "id": "thu31-up",
+    "kind": "up",
+    "prob": 0.54,
+    "edge": false,
+    "why": "none",
+    "claim": "S&P 500 closes up on Thu 31 Dec (above Wed 30 Dec close)"
+   },
+   {
+    "id": "thu31-range",
+    "kind": "range",
+    "prob": 0.861,
+    "lo": 7220,
+    "hi": 7450,
+    "edge": false,
+    "why": "none",
+    "claim": "S&P 500 Thu 31 Dec close lands inside 7,220-7,450 (80% range)"
+   },
+   {
+    "id": "thu31-vix",
+    "kind": "vix",
+    "prob": 0.81,
+    "lo": 14.8,
+    "hi": 19.1,
+    "edge": false,
+    "why": "none",
+    "claim": "VIX closes between 14.8 and 19.1 on Thu 31 Dec (80% band)"
+   }
+  ]
+ },
+ "book": {
+  "start": 10000,
+  "start_date": "2026-12-11",
+  "equity": 10682.19,
+  "spy_hold": 10344.82,
+  "days": 12,
+  "up_hits": 6,
+  "bets": 24,
+  "bet_hits": 23,
+  "bet_pnl": 333.1,
+  "log": [
+   {
+    "date": "2026-12-14",
+    "side": "long",
+    "from": 705.29,
+    "to": 697.43,
+    "pnl_side": -111.44,
+    "bets": [
+     {
+      "hit": true,
+      "id": "mon14-range",
+      "p": 0.859,
+      "pnl": 16.41
+     },
+     {
+      "hit": true,
+      "id": "mon14-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 9929.97
+   },
+   {
+    "date": "2026-12-15",
+    "side": "long",
+    "from": 697.43,
+    "to": 688.57,
+    "pnl_side": -126.15,
+    "bets": [
+     {
+      "hit": true,
+      "id": "tue15-range",
+      "p": 0.834,
+      "pnl": 19.9
+     },
+     {
+      "hit": true,
+      "id": "tue15-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 9848.72
+   },
+   {
+    "date": "2026-12-16",
+    "side": "long",
+    "from": 688.57,
+    "to": 696.15,
+    "pnl_side": 108.42,
+    "bets": [
+     {
+      "hit": true,
+      "id": "wed16-range",
+      "p": 0.826,
+      "pnl": 21.07
+     },
+     {
+      "hit": true,
+      "id": "wed16-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10003.21
+   },
+   {
+    "date": "2026-12-17",
+    "side": "long",
+    "from": 696.15,
+    "to": 719.14,
+    "pnl_side": 330.35,
+    "bets": [
+     {
+      "hit": false,
+      "id": "thu17-range",
+      "p": 0.849,
+      "pnl": -100
+     },
+     {
+      "hit": true,
+      "id": "thu17-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10258.56
+   },
+   {
+    "date": "2026-12-18",
+    "side": "long",
+    "from": 719.14,
+    "to": 727.39,
+    "pnl_side": 117.69,
+    "bets": [
+     {
+      "hit": true,
+      "id": "fri18-range",
+      "p": 0.93,
+      "pnl": 7.53
+     },
+     {
+      "hit": true,
+      "id": "fri18-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10408.78
+   },
+   {
+    "date": "2026-12-21",
+    "side": "long",
+    "from": 727.39,
+    "to": 731.48,
+    "pnl_side": 58.53,
+    "bets": [
+     {
+      "hit": true,
+      "id": "mon21-range",
+      "p": 0.96,
+      "pnl": 4.17
+     },
+     {
+      "hit": true,
+      "id": "mon21-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10496.48
+   },
+   {
+    "date": "2026-12-22",
+    "side": "long",
+    "from": 731.48,
+    "to": 728.7,
+    "pnl_side": -39.89,
+    "bets": [
+     {
+      "hit": true,
+      "id": "tue22-range",
+      "p": 0.943,
+      "pnl": 6.04
+     },
+     {
+      "hit": true,
+      "id": "tue22-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10487.63
+   },
+   {
+    "date": "2026-12-23",
+    "side": "long",
+    "from": 728.7,
+    "to": 734.44,
+    "pnl_side": 82.61,
+    "bets": [
+     {
+      "hit": true,
+      "id": "wed23-range",
+      "p": 0.858,
+      "pnl": 16.55
+     },
+     {
+      "hit": true,
+      "id": "wed23-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10611.79
+   },
+   {
+    "date": "2026-12-24",
+    "side": "long",
+    "from": 734.44,
+    "to": 740.23,
+    "pnl_side": 83.66,
+    "bets": [
+     {
+      "hit": true,
+      "id": "thu24-range",
+      "p": 0.9,
+      "pnl": 11.11
+     },
+     {
+      "hit": true,
+      "id": "thu24-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10731.56
+   },
+   {
+    "date": "2026-12-28",
+    "side": "long",
+    "from": 740.23,
+    "to": 738.58,
+    "pnl_side": -23.92,
+    "bets": [
+     {
+      "hit": true,
+      "id": "mon28-range",
+      "p": 0.92,
+      "pnl": 8.7
+     },
+     {
+      "hit": true,
+      "id": "mon28-vix",
+      "p": 0.8,
+      "pnl": 25
+     }
+    ],
+    "equity": 10741.34
+   },
+   {
+    "date": "2026-12-29",
+    "side": "long",
+    "from": 738.58,
+    "to": 736.27,
+    "pnl_side": -33.59,
+    "bets": [
+     {
+      "hit": true,
+      "id": "tue29-range",
+      "p": 0.897,
+      "pnl": 11.48
+     },
+     {
+      "hit": true,
+      "id": "tue29-vix",
+      "p": 0.806,
+      "pnl": 24.07
+     }
+    ],
+    "equity": 10743.3
+   },
+   {
+    "date": "2026-12-30",
+    "side": "long",
+    "from": 736.27,
+    "to": 729.61,
+    "pnl_side": -97.18,
+    "bets": [
+     {
+      "hit": true,
+      "id": "wed30-range",
+      "p": 0.888,
+      "pnl": 12.61
+     },
+     {
+      "hit": true,
+      "id": "wed30-vix",
+      "p": 0.81,
+      "pnl": 23.46
+     }
+    ],
+    "equity": 10682.19
+   }
+  ],
+  "note": "From 31 Dec the S&P 500 index stands in for SPY (same moves, without the small dividend)."
+ },
+ "carried": {
+  "graded": 203,
+  "brier_all": 0.2111,
+  "from": "Claude desk, all graded calls to the 30 Dec close"
+ },
+ "ledger": [
+  {
+   "id": "mon14-up",
+   "made": null,
+   "for": "2026-12-14",
+   "graded_on": "2026-12-14",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 697.43,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon14-range",
+   "made": null,
+   "for": "2026-12-14",
+   "graded_on": "2026-12-14",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.859,
+   "hit": true,
+   "brier": 0.0199,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon14-vix",
+   "made": null,
+   "for": "2026-12-14",
+   "graded_on": "2026-12-14",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue15-up",
+   "made": null,
+   "for": "2026-12-15",
+   "graded_on": "2026-12-15",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 688.57,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue15-range",
+   "made": null,
+   "for": "2026-12-15",
+   "graded_on": "2026-12-15",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.834,
+   "hit": true,
+   "brier": 0.0276,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue15-vix",
+   "made": null,
+   "for": "2026-12-15",
+   "graded_on": "2026-12-15",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed16-up",
+   "made": null,
+   "for": "2026-12-16",
+   "graded_on": "2026-12-16",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 696.15,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed16-range",
+   "made": null,
+   "for": "2026-12-16",
+   "graded_on": "2026-12-16",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.826,
+   "hit": true,
+   "brier": 0.0303,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed16-vix",
+   "made": null,
+   "for": "2026-12-16",
+   "graded_on": "2026-12-16",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu17-up",
+   "made": null,
+   "for": "2026-12-17",
+   "graded_on": "2026-12-17",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 719.14,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu17-range",
+   "made": null,
+   "for": "2026-12-17",
+   "graded_on": "2026-12-17",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.849,
+   "hit": false,
+   "brier": 0.7208,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu17-vix",
+   "made": null,
+   "for": "2026-12-17",
+   "graded_on": "2026-12-17",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "fri18-up",
+   "made": null,
+   "for": "2026-12-18",
+   "graded_on": "2026-12-18",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 727.39,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "fri18-range",
+   "made": null,
+   "for": "2026-12-18",
+   "graded_on": "2026-12-18",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.93,
+   "hit": true,
+   "brier": 0.0049,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "fri18-vix",
+   "made": null,
+   "for": "2026-12-18",
+   "graded_on": "2026-12-18",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon21-up",
+   "made": null,
+   "for": "2026-12-21",
+   "graded_on": "2026-12-21",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 731.48,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon21-range",
+   "made": null,
+   "for": "2026-12-21",
+   "graded_on": "2026-12-21",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.96,
+   "hit": true,
+   "brier": 0.0016,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon21-vix",
+   "made": null,
+   "for": "2026-12-21",
+   "graded_on": "2026-12-21",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue22-up",
+   "made": null,
+   "for": "2026-12-22",
+   "graded_on": "2026-12-22",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 728.7,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue22-range",
+   "made": null,
+   "for": "2026-12-22",
+   "graded_on": "2026-12-22",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.943,
+   "hit": true,
+   "brier": 0.0032,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue22-vix",
+   "made": null,
+   "for": "2026-12-22",
+   "graded_on": "2026-12-22",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed23-up",
+   "made": null,
+   "for": "2026-12-23",
+   "graded_on": "2026-12-23",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 734.44,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed23-range",
+   "made": null,
+   "for": "2026-12-23",
+   "graded_on": "2026-12-23",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.858,
+   "hit": true,
+   "brier": 0.0202,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed23-vix",
+   "made": null,
+   "for": "2026-12-23",
+   "graded_on": "2026-12-23",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu24-up",
+   "made": null,
+   "for": "2026-12-24",
+   "graded_on": "2026-12-24",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": true,
+   "brier": 0.2116,
+   "value": 740.23,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu24-range",
+   "made": null,
+   "for": "2026-12-24",
+   "graded_on": "2026-12-24",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.9,
+   "hit": true,
+   "brier": 0.01,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "thu24-vix",
+   "made": null,
+   "for": "2026-12-24",
+   "graded_on": "2026-12-24",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon28-up",
+   "made": null,
+   "for": "2026-12-28",
+   "graded_on": "2026-12-28",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 738.58,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon28-range",
+   "made": null,
+   "for": "2026-12-28",
+   "graded_on": "2026-12-28",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.92,
+   "hit": true,
+   "brier": 0.0064,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "mon28-vix",
+   "made": null,
+   "for": "2026-12-28",
+   "graded_on": "2026-12-28",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.8,
+   "hit": true,
+   "brier": 0.04,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue29-up",
+   "made": null,
+   "for": "2026-12-29",
+   "graded_on": "2026-12-29",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 736.27,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue29-range",
+   "made": null,
+   "for": "2026-12-29",
+   "graded_on": "2026-12-29",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.897,
+   "hit": true,
+   "brier": 0.0106,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "tue29-vix",
+   "made": null,
+   "for": "2026-12-29",
+   "graded_on": "2026-12-29",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.806,
+   "hit": true,
+   "brier": 0.0376,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed30-up",
+   "made": null,
+   "for": "2026-12-30",
+   "graded_on": "2026-12-30",
+   "kind": "up",
+   "claim": "S&P 500 closes up",
+   "prob": 0.54,
+   "hit": false,
+   "brier": 0.2916,
+   "value": 729.61,
+   "source": "Claude desk (SPY close)",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed30-range",
+   "made": null,
+   "for": "2026-12-30",
+   "graded_on": "2026-12-30",
+   "kind": "range",
+   "claim": "range",
+   "prob": 0.888,
+   "hit": true,
+   "brier": 0.0125,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  },
+  {
+   "id": "wed30-vix",
+   "made": null,
+   "for": "2026-12-30",
+   "graded_on": "2026-12-30",
+   "kind": "vix",
+   "claim": "vix",
+   "prob": 0.81,
+   "hit": true,
+   "brier": 0.0361,
+   "value": null,
+   "source": "Claude desk",
+   "by": "claude desk"
+  }
+ ]
+}

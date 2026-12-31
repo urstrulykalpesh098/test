@@ -1,0 +1,335 @@
+{
+ "by": "morning briefing",
+ "chain": [
+  {
+   "kind": "fact",
+   "note": "Two separate reports say so. Being on that list stops other firms dealing with you. Coming off it lets them.",
+   "text": "The Pentagon took CXMT, a Chinese memory maker, off its list of companies it says help China's military."
+  },
+  {
+   "kind": "read",
+   "note": "Think of two bakeries selling bread at four dollars. A third is allowed to reopen. You do not need to see its bread to guess bread gets cheaper.",
+   "text": "My read: a rival that can suddenly sell more freely means more [memory chips](term:dram) in the world, and more of something means a lower price."
+  },
+  {
+   "kind": "fact",
+   "note": "Micron closed at $712.35. It is the share people use to bet on memory prices, so it moves first and drags the rest.",
+   "text": "Micron, the one big American memory maker, fell 4.54%. Chip shares and big tech were the two weakest parts of the market."
+  },
+  {
+   "kind": "fact",
+   "note": "The law's cut-off is written partly as a [memory bandwidth](term:hbm) number. Samsung and SK Hynix make the kind it measures. Kioxia makes a different kind.",
+   "text": "The new chip law names a memory speed as its limit. That is why Korea's memory makers fell overnight and Japan's Kioxia rose 4.1%."
+  },
+  {
+   "kind": "fact",
+   "note": "$2.30 of bids arrived for each dollar on offer, the weakest of the last ten monthly sales. When only the long end moves and the short end sits still, that points at [term premium](term:termpremium) rather than at the economy or the Fed.",
+   "text": "Separately, the government sold $44bn of seven-year IOUs and buyers turned up thinly. Ten-year borrowing costs rose to 5.07% while two-year costs did not move at all."
+  },
+  {
+   "kind": "read",
+   "note": "A thin market moves further on small orders. So a 0.34% fall on this volume says less than the same fall on a busy day. One thing that was NOT thin: the interest [spread](term:spread) riskier companies pay narrowed to 3.52 points, the least since this autumn's wobble began. That is a price, not a quiet-day artefact.",
+   "text": "My read on why none of it mattered much: almost nobody was there. About a quarter fewer shares traded than usual, and ten of eleven industries traded at half speed."
+  }
+ ],
+ "clue": "Kioxia rose 4.1% the very night SK Hynix and Samsung fell about 3%. All three make memory. Only two make the kind the new law puts a number on, so the split tells you this was a law story and not a chip story.",
+ "date": "2026-12-30",
+ "deck": {
+  "days": [
+   {
+    "d": "Wed",
+    "lv": 3,
+    "n": 30,
+    "t": "The Fed's December meeting notes",
+    "term": "minutes",
+    "w": "2:00",
+    "x": "The written record of the meeting where every official voted to raise interest rates.",
+    "y": "The week's only scheduled event. Watch the two-year borrowing cost, not the share price: it is the number that prices the 27 January decision."
+   },
+   {
+    "d": "Wed",
+    "lv": 1,
+    "n": 30,
+    "t": "Chicago factory survey",
+    "w": "9:45",
+    "x": "Expected 56.6, down from 57.4. Above 50 still means growth.",
+    "y": "Small on its own, but it is the first live test of the 'growth is holding up' assumption the hopeful case rests on."
+   },
+   {
+    "d": "Thu",
+    "lv": 3,
+    "n": 31,
+    "t": "Year end, and a huge settlement at the close",
+    "w": "4:00",
+    "x": "A very large batch of options settles on the 4pm closing price rather than the morning one, on the thinnest day of the year.",
+    "y": "That forces a lot of trading into the final half hour. Bonds shut at 2pm. Banks also square their books for the year, which can briefly make overnight cash dearer."
+   },
+   {
+    "d": "Fri",
+    "lv": 1,
+    "n": 1,
+    "t": "Closed - and the chip law starts",
+    "w": "-",
+    "x": "Shares and bonds are both shut, and the law restricting chip sales to China takes effect.",
+    "y": "Nothing can react until Monday. The law arrives on a day nobody can trade it."
+   },
+   {
+    "d": "Mon",
+    "lv": 2,
+    "n": 4,
+    "t": "First session under the chip law",
+    "term": "hbm",
+    "w": "9:30",
+    "x": "Three closed days of news resolve into one open.",
+    "y": "The check: do chip shares move more than the market, either way? If they barely move, the law was already in the price. Watch for China naming a specific answer."
+   }
+  ],
+  "quiz": {
+   "answer": 1,
+   "answer_text": "The law's cut-off is written partly as a [memory bandwidth](term:hbm) figure, 6,500 gigabytes a second. That is a rule about the fast stacked memory used beside AI chips, which Samsung and SK Hynix make. Kioxia makes the storage kind, which the law does not measure - so a rule that squeezes its rivals and not it is good news for Kioxia.",
+   "flow": [
+    "A law names a memory SPEED as its limit",
+    "That speed describes AI memory, not storage memory",
+    "So the two makers of AI memory fall",
+    "And the maker of storage memory rises, because its rivals are squeezed and it is not"
+   ],
+   "options": [
+    "Japan is exempt from the law and Korea is not",
+    "The law puts a number on one kind of memory, and only two of the three make that kind",
+    "Korea's market was simply weaker that day for unrelated reasons"
+   ],
+   "q": "A new US law restricting chip sales to China takes effect on Friday. Overnight, Korea's SK Hynix fell 2.9% and Samsung 2.8%. But Japan's Kioxia ROSE 4.1% - and all three of those companies make memory chips. What best explains it?"
+  },
+  "todo": [
+   "At 2:00pm, after the Fed notes, look at the two-year borrowing cost, not the share price. It starts at 4.85%. Above 4.95% means the market added a rate rise it had not counted on.",
+   "Count the counting words in the notes: 'almost all' officials wanting another rise is a very different document from 'several' or 'a few'.",
+   "Remember the split from last night: Kioxia up 4.1% while SK Hynix and Samsung fell about 3%. When a shock hits two companies in an industry and helps a third, it is a rule story, not an industry story."
+  ],
+  "twin_ctx": {
+   "2012-03-14": {
+    "date": "Bank stress-test results lifted shares"
+   },
+   "2013-02-28": {
+    "date": "On the eve of the US spending sequester"
+   },
+   "2015-10-20": {
+    "date": "Recovering from August's China shock"
+   },
+   "2016-05-23": {
+    "date": "After February's low, before the Brexit vote"
+   },
+   "2019-06-21": {
+    "date": "Fed had just signalled rate cuts"
+   },
+   "2021-10-22": {
+    "date": "Record highs before the Fed slowed bond buying"
+   },
+   "2024-03-11": {
+    "date": "Record highs, rate cuts pushed back"
+   }
+  },
+  "word": {
+   "ex": "It happened to the S&P 500 yesterday, 7,393.87 against 7,398.87. Over 38 of these since 1950 the market was higher a year later 71% of the time - against 74% for a day picked at random. So it has no useful edge.",
+   "note": "Worth knowing why it happened now: the gap was 222 points on 1 December and shrank every single day since, because early October's very high prices were dropping out of the 50-day window. The date was calculable weeks ago. Nothing new happened yesterday to cause it.",
+   "t": "Death cross",
+   "what": "When the 50-day [average](term:average) price falls below the 200-day one.",
+   "when": "You will hear it all week, because it printed yesterday and it makes a good headline.",
+   "why": "Called a death cross because it sounds dramatic, which is most of why people repeat it. It is slow and backward-looking: it only says the last fifty days were worse than the last two hundred."
+  }
+ },
+ "headline": "Calm on the surface. Underneath, a long-watched line was crossed.",
+ "headline_em": "a long-watched line was crossed",
+ "kind": "morning",
+ "made_at": "2026-12-30T13:45:00Z",
+ "next_days": [
+  {
+   "what": "Last session of 2026. Weekly job-loss claims at 8:30am, and a very large batch of options settles on the 4pm closing price",
+   "when": "Thu 31",
+   "why": "Unlike the usual monthly settlement, this one keys off the closing price rather than the morning one. That forces a lot of trading into the last half hour of the year's thinnest day. The bond market shuts at 2pm."
+  },
+  {
+   "what": "New Year's Day. Markets closed, and the chip law takes effect",
+   "when": "Fri 1 Jan",
+   "why": "Nothing can trade. So the law arrives on a day when nobody can react to it, and the first session that can is Monday."
+  },
+  {
+   "what": "First session of 2027, and the first under the chip law",
+   "when": "Mon 4",
+   "why": "Three closed days of news land in one open. Watch whether chip shares move more than the market does. If they barely move, the law was already in the price."
+  },
+  {
+   "what": "China's pause on rare-earth export limits runs out",
+   "when": "Sat 10",
+   "why": "Rare earths are metals chip factories need, and China supplies about nine tenths of them. This is the likeliest date for Beijing's answer to the law."
+  },
+  {
+   "what": "The big US banks report, starting with JPMorgan and Wells Fargo around 7:00am",
+   "when": "Thu 14",
+   "why": "Bank shares are already more than 20% below their highs after twelve losing days in a row. This is the test of whether that is just maths about interest rates, or whether loans are actually going bad."
+  }
+ ],
+ "recap": [
+  {
+   "chg_pct": -0.423,
+   "close": 7318.07,
+   "date": "2026-12-22",
+   "why": "The four-day winning streak ended. Chip shares fell 4 to 6% after Congress finished a law restricting chip sales to China. A survey of how confident American shoppers feel also fell ten points."
+  },
+  {
+   "chg_pct": 0.825,
+   "close": 7378.44,
+   "date": "2026-12-23",
+   "why": "Chip shares took it all back after Washington and Beijing agreed to extend their trade truce to July 2027. Inflation came in hotter than expected and shares rose anyway."
+  },
+  {
+   "chg_pct": 0.711,
+   "close": 7430.93,
+   "date": "2026-12-24",
+   "why": "A half day, closing at 1pm. All eleven parts of the market rose, on about a third of a normal day's trading. This was the high point of the month."
+  },
+  {
+   "chg_pct": -0.161,
+   "close": 7418.97,
+   "date": "2026-12-28",
+   "why": "The US struck Cuba and a chip law became law without the president signing it. Shares opened lower, then won back most of it. Chip shares actually ended higher."
+  },
+  {
+   "chg_pct": -0.345,
+   "close": 7393.4,
+   "date": "2026-12-29",
+   "why": "A second small fall. Micron dropped 4.5% and pulled the other chip makers with it, after the Pentagon freed a Chinese memory rival from a restriction list. Long-term government borrowing costs rose after a weak bond sale. Only about three quarters of the usual number of shares changed hands. And quietly, the 50-day [average](term:average) price slipped below the 200-day one - a [death cross](term:deathcross), the first since April 2025."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Morning briefing: Five Points Below (30 Dec)",
+   "url": "https://claude.ai/artifact/J9VnTppaHZvVs3DfBvraFq"
+  },
+  {
+   "name": "Desk Daily (official FMP closes, 29 Dec)",
+   "url": "https://claude.ai/artifact/TcxbaSnEiAddmETVgBKL8q"
+  },
+  {
+   "name": "Motley Fool: the 29 December close, Micron and yields",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+  },
+  {
+   "name": "Avalon Capital Research: closes, the VIX, the 7-year auction and the CXMT delisting",
+   "url": "https://avaloncapitalresearch.substack.com/p/closing-bell-dec-29-2026"
+  },
+  {
+   "name": "AP: the 30 December Asian session, Kioxia and SK Hynix, oil and the yen",
+   "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+  },
+  {
+   "name": "TipRanks: today's calendar with consensus and prior",
+   "url": "https://www.tipranks.com/news/fomc-minutes-lead-wednesdays-u-s-data-calendar-as-traders-weigh-2027-rate-hikes-chicago-pmi-and-oil-stocks"
+  },
+  {
+   "name": "Admiral Markets: the minutes preview, the 12-0 vote and the dot plot",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+  },
+  {
+   "name": "Sidley: the chip law's thresholds, including the 6,500 GB/s memory-bandwidth tier",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"
+  },
+  {
+   "name": "Premarket Daily: this morning's yields, futures and the day's times",
+   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes"
+  },
+  {
+   "name": "ICE BofA high-yield spread, daily primary file",
+   "url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2.txt"
+  },
+  {
+   "name": "Asia Today: Samsung and SK Hynix 2027 China licences unreported, expiring 31 December",
+   "url": "https://asiatoday.id/read/samsung-sk-hynix-china-fab-licences-expire-dec-31-renewal-unreported"
+  },
+  {
+   "name": "Lance Roberts: the death-cross and 200-day-reclaim samples",
+   "url": "https://lanceroberts.substack.com/p/the-santa-rally-reclaims-the-200"
+  }
+ ],
+ "spx": 7393.4,
+ "spx_prev": 7418.97,
+ "thesis_check": {
+  "status": "holds",
+  "why": "The desk's paper trade is [long](term:long) [SPY](term:spy) for today, resting only on the plain base rate that the [S&P 500](term:sp500) closes up about 54 days in 100. Its wrong_if named three things together: the Fed notes sounding tough, the ten-year borrowing cost climbing further above 5.07%, and tech dragging the index down. Checked this morning: the notes do not come out until 2:00pm, so the main risk has simply not happened yet. The ten-year is 5.0785%, barely a whisker above 5.07%, so that leg is flat rather than climbing. And the third leg is running the wrong way for the risk: tech is UP before the open, with the Nasdaq-100 fund 0.6% higher and the S&P fund 0.2% higher (pre-market prints, 7:45am ET). So the trade holds, but say the honest version: the verdict is provisional, because the one thing that could break it is this afternoon's event and no part of it is visible yet. Two standing limits, the same as every day: the call never had an edge to begin with, so neither verdict on it is worth much, and a wrong_if can only name what someone thought of the night before. This reviews the desk's own paper trade. It is not a suggestion that anybody do anything."
+ },
+ "thesis_for": "2026-12-30",
+ "today": [
+  {
+   "time": "9:45",
+   "what": "A survey of factories around Chicago (December)",
+   "why": "Expected at 56.6, down from 57.4 last month. Above 50 means more firms growing than shrinking, so even the weaker figure is fine. It matters today only because the hopeful case for shares rests on growth holding up."
+  },
+  {
+   "time": "10:30",
+   "what": "How much crude oil America has in store",
+   "why": "Forecasters expect stores to fall by 2.1 million barrels after rising 0.8 million last week. Oil fell 1.4% yesterday, so this is the first real check on why."
+  },
+  {
+   "time": "14:00",
+   "what": "The Fed's notes from its 8-9 December meeting",
+   "why": "The day's real event, and the only scheduled one. Every single official voted to raise rates that day. The [notes](term:minutes) show how close the vote felt, which moves the odds on the 27 January meeting, currently about 85% priced for another rise. One catch: they were written before the 23 December inflation figure, so they cannot tell you what the Fed thinks now."
+  }
+ ],
+ "vix": 15.55,
+ "vix9d": null,
+ "vix_prev": 15.43,
+ "watch": {
+  "text": "My read. When the Fed notes land at 2:00pm, the share market's reaction will be noisy and hard to read. The clean number is the two-year government borrowing cost, now 4.85%. That is the one that prices the January meeting, and it already sits 0.725 points above what the Fed charges today, which means roughly three more rate rises are already in the price. So the test is simple. If the notes sound tough and the two-year barely moves, the toughness was already paid for. If the two-year jumps above 4.95%, the market is adding a rise it had not counted on, and that is the part that would actually hurt. And if it FALLS while shares fall, something stranger is happening: the market would be pricing a Fed that might stop, which is the opposite of everything this month. One more thing worth holding onto, because it corrects something this desk has been repeating: the market's [real swings](term:realised) over the last 20 days have been about 1.25% a day, while the VIX prices about 0.98%. So shares have been moving MORE than people paid for, not less - the opposite of the way these pages have been putting it. This is a read about where to look, not a forecast, and it is not advice.",
+  "title": "Watch the two-year, not the share price, at 2pm"
+ },
+ "wind_title": "One kind of memory chip explains almost the whole day",
+ "words": {
+  "average": {
+   "ex": "The 50-day average is yesterday's price plus the 49 before it, divided by 50. Early October's very high prices have been dropping out of that window all December, which is why the line kept falling while the market went sideways.",
+   "t": "Moving average",
+   "what": "The average closing price over the last so many days, recalculated every day.",
+   "why": "Called moving because the window slides forward: each new day joins and the oldest day drops out. So the line can change direction even when today's price does nothing, purely because of which old day just left."
+  },
+  "deathcross": {
+   "ex": "It happened to the S&P 500 yesterday: 7,393.87 against 7,398.87, a gap of five points. Checked over 38 of these since 1950, the market was higher a year later 71% of the time, against 74% for a day picked at random. So it carries no useful edge.",
+   "t": "Death cross",
+   "what": "When the 50-day [average](term:average) falls below the 200-day one.",
+   "why": "Called a death cross because it sounds dramatic, which is most of why anyone talks about it. It is a slow, backward-looking signal: it only tells you the last fifty days were worse than the last two hundred, which you already knew."
+  },
+  "dram": {
+   "ex": "This is the ordinary working memory in your phone and laptop. It is close to a commodity, like wheat: makers compete on price and how much they can produce, not on features. So when supply rises, the price falls.",
+   "t": "Memory chip (DRAM)",
+   "what": "The chips that hold whatever a computer is working on right now.",
+   "why": "DRAM stands for dynamic random-access memory. Dynamic because it forgets unless constantly refreshed, which is why it empties when the power goes off."
+  },
+  "hbm": {
+   "ex": "The new law's cut-off is written partly as 6,500 gigabytes a second of memory bandwidth. That is a rule about HBM specifically, which is why it hit Samsung and SK Hynix and not Kioxia, which makes the storage kind instead.",
+   "t": "Memory bandwidth (HBM)",
+   "what": "How fast memory can feed data to a chip. High-bandwidth memory is the stacked, expensive kind that sits beside an AI chip.",
+   "why": "Called bandwidth because it is the width of the pipe, not the speed of the water. With AI, the pipe is usually what limits things: the chip can think faster than the memory can hand it data."
+  },
+  "minutes": {
+   "ex": "Today's cover the 8-9 December meeting. Everyone voted to raise rates, so the question is not what they did but how divided they were while doing it.",
+   "t": "Minutes",
+   "what": "The written record of a Fed meeting, published three weeks after it.",
+   "why": "Called minutes in the ordinary meeting sense. The useful part is not the decision, which was announced on the day, but the counting words: whether 'almost all' officials wanted more rate rises, or only 'several', or 'a few'."
+  },
+  "realised": {
+   "ex": "Over the last 20 days the S&P has really moved about 1.25% a day. The [VIX](term:vix) at 15.55 prices about 0.98% a day. So the market has been moving MORE than people paid for, not less. Over the last 5 days it is the other way round, because the holiday week has been so still.",
+   "t": "Realised swing",
+   "what": "How much prices have ACTUALLY moved day to day, as opposed to how much options priced them to move.",
+   "why": "Called realised because it already happened. The pair to it is 'implied', which is what option buyers are paying for in advance. Comparing the two only makes sense over the same length of time."
+  },
+  "spread": {
+   "ex": "Riskier American companies as a group now pay 3.52 points on top of the government's rate. That is the narrowest since this autumn's wobble began, down from 3.91 points on 15 December.",
+   "t": "Spread",
+   "what": "The extra interest a riskier company must pay to borrow, compared with the US government.",
+   "why": "Called a spread because it is the gap spread out between two interest rates. Narrow means lenders feel safe. Wide means they want paying for the danger."
+  },
+  "termpremium": {
+   "ex": "Yesterday the ten-year cost rose and the two-year did not move at all. A worry about the economy, or about the Fed, would have moved the two-year. Only the long end moved, which points at this rather than at either of those.",
+   "t": "Term premium",
+   "what": "The extra interest lenders want purely for lending for a long time instead of a short time.",
+   "why": "Called term because 'term' means the length of the loan, and premium because it is an extra payment on top. It is the price of being locked in while anything could happen."
+  }
+ }
+}

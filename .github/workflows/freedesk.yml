@@ -1,0 +1,86 @@
+# Eye View free desk: runs God's Eye View on GitHub alone, with no Claude plan needed.
+#  - Every weeknight, right after "Eye View nightly backbone" finishes: grade the day's three calls on the
+#    official Cboe closes, settle the paper book, write the next session's calls, rebuild the website.
+#  - Every weekday morning: write the Market Weather story (with Google's free Gemini if the secret
+#    GEMINI_API_KEY exists, numbers-only otherwise) and rebuild the website.
+#  - Every Sunday morning: the week's Market Orchard (only with GEMINI_API_KEY).
+# GitHub only runs scheduled and workflow_run triggers from the default branch (main), so nothing here
+# runs until this file is on main. Results are committed to the desk branch under analyses/output/freedesk/.
+name: Eye View free desk
+on:
+  workflow_run:
+    workflows: ["Eye View nightly backbone"]
+    types: [completed]
+  schedule:
+    - cron: "37 11 * * 1-5"   # morning story: 6:37 AM ET in winter (7:37 AM in summer); GitHub may start it later
+    - cron: "17 14 * * 0"     # Sunday 9:17 AM ET: the week's Market Orchard (clear of the backbone's Sunday run)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: freedesk
+  cancel-in-progress: false
+jobs:
+  desk:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DESK_BRANCH: claude/miro-fish-7vjyrd
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: ctl
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.DESK_BRANCH }}
+          path: desk
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        continue-on-error: true
+        run: python -m unittest discover -s ctl/freedesk/tests -v
+        env:
+          DESK_DIR: ${{ github.workspace }}/desk
+      - name: Close scorecard (grade, book, next calls)
+        run: python ctl/freedesk/desk.py --desk desk --seed ctl/freedesk/seed
+      - name: Morning story
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '37 11 * * 1-5'
+        run: python ctl/freedesk/story.py --desk desk
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Sunday orchard
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 14 * * 0'
+        run: python ctl/freedesk/orchard.py --desk desk
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Save results to the desk branch
+        working-directory: desk
+        run: |
+          git config user.name "eyeview-freedesk"
+          git config user.email "eyeview-freedesk@users.noreply.github.com"
+          git add analyses/output/freedesk
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Free desk $(date -u +%F)"
+          for i in 1 2 3; do
+            git pull --rebase origin "$DESK_BRANCH" && git push origin HEAD:"$DESK_BRANCH" && exit 0
+            sleep 15
+          done
+          exit 1
+      - name: Build the website
+        run: python ctl/freedesk/site.py --desk desk --site ctl/freedesk/site --seed ctl/freedesk/seed --out _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  pages:
+    needs: desk
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
