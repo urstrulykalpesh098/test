@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-29",
   "recent": [
@@ -299,5 +299,5 @@
    "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
   ]
  },
- "mirror_built_utc": "2026-12-30T03:33Z"
+ "mirror_built_utc": "2026-12-31T03:44Z"
 }

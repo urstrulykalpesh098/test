@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -42,7 +42,8 @@
     "2026-12-25",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -82,9 +83,10 @@
     "2026-12-25": 0,
     "2026-12-28": 27,
     "2026-12-29": 15,
-    "2026-12-30": 0
+    "2026-12-30": 4,
+    "2026-12-31": 0
    },
-   "filed_total": 2265,
+   "filed_total": 2269,
    "tagged_total": 330,
    "tagged_themes": {
     "HB1005": [
@@ -1568,13 +1570,40 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-23",
-   "count": 25,
+   "since": "2026-12-24",
+   "count": 16,
    "by_type": {
-    "Rule": 16,
-    "Proposed Rule": 9
+    "Rule": 12,
+    "Proposed Rule": 4
    },
    "relevant": [
+    {
+     "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+     "type": "Rule",
+     "date": "2026-12-30",
+     "agencies": [
+      "Treasury Department"
+     ],
+     "significant": null,
+     "themes": [
+      "crypto_digital"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is"
+    },
+    {
+     "title": "Bank Appeals Process",
+     "type": "Rule",
+     "date": "2026-12-30",
+     "agencies": [
+      "Treasury Department",
+      "Comptroller of the Currency"
+     ],
+     "significant": null,
+     "themes": [
+      "banking_finance"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26516/bank-appeals-process"
+    },
     {
      "title": "Securing the United States Bulk-Power System",
      "type": "Proposed Rule",
@@ -1587,84 +1616,6 @@
       "power_grid"
      ],
      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
-    },
-    {
-     "title": "Air Plan Approval; Pennsylvania; Revisions to Allegheny County Article XXI Permitting Fees",
-     "type": "Proposed Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "permitting"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26223/air-plan-approval-pennsylvania-revisions-to-allegheny-county-article-xxi-permitting-fees"
-    },
-    {
-     "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
-     "type": "Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Securities and Exchange Commission"
-     ],
-     "significant": true,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms"
-    },
-    {
-     "title": "Whistleblower Incentives and Protections",
-     "type": "Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Treasury Department",
-      "Financial Crimes Enforcement Network"
-     ],
-     "significant": false,
-     "themes": [
-      "banking_finance"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
-    },
-    {
-     "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
-     "type": "Proposed Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": null,
-     "themes": [
-      "water"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act"
-    },
-    {
-     "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
-     "type": "Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Environmental Protection Agency"
-     ],
-     "significant": true,
-     "themes": [],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca"
-    },
-    {
-     "title": "Risk Management and Financial Assurance for OCS Lease and Grant Obligations",
-     "type": "Rule",
-     "date": "2026-12-23",
-     "agencies": [
-      "Interior Department",
-      "Ocean Energy Management Bureau"
-     ],
-     "significant": true,
-     "themes": [
-      "oil_gas"
-     ],
-     "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26136/risk-management-and-financial-assurance-for-ocs-lease-and-grant-obligations"
     }
    ],
    "source": "https://www.federalregister.gov/api/v1/documents.json"
@@ -1695,12 +1646,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 13
+    "days_away": 12
    }
   ],
   "flags": [
-   "Texas: 90th Legislature convenes in 13 days (2027-01-12)",
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-23, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Texas: 90th Legislature convenes in 12 days (2027-01-12)"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1709,12 +1659,11 @@
  },
  "day_policy": {
   "tx_new_tagged": [],
-  "tx_filed_total": 2265,
-  "fr_count": 25,
+  "tx_filed_total": 2269,
+  "fr_count": 16,
   "flags": [
-   "Texas: 90th Legislature convenes in 13 days (2027-01-12)",
-   "Federal Register: 3 significant rules from tracked agencies since 2026-12-23, e.g. The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation N"
+   "Texas: 90th Legislature convenes in 12 days (2027-01-12)"
   ]
  },
- "mirror_built_utc": "2026-12-30T03:33Z"
+ "mirror_built_utc": "2026-12-31T03:44Z"
 }

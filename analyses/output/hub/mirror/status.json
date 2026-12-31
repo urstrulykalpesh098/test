@@ -1,15 +1,15 @@
 {
- "built_utc": "2026-12-30T03:33Z",
- "date": "2026-12-30",
+ "built_utc": "2026-12-31T03:44Z",
+ "date": "2026-12-31",
  "jobs": {
   "flows": {
    "ok": true,
-   "seconds": 8,
+   "seconds": 6,
    "last_line": "  gap: IVV flow needs a second daily snapshot"
   },
   "credit": {
    "ok": true,
-   "seconds": 38,
+   "seconds": 44,
    "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
   },
   "auctions": {
@@ -19,12 +19,12 @@
   },
   "policy": {
    "ok": true,
-   "seconds": 3,
+   "seconds": 1,
    "last_line": "  gap: Other states' bills: no key-free primary feed wired yet (Open States needs a free API key)"
   },
   "canada": {
    "ok": true,
-   "seconds": 12,
+   "seconds": 10,
    "last_line": "  gap: BoC odds: CORRA futures / OIS pricing not free; '2y minus policy' is a rough lean, not a probability"
   }
  }
