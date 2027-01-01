@@ -1,66 +1,66 @@
 {
  "BAMLC0A0CM": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2023-11-27",
   "group": "credit",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "US investment-grade OAS",
-  "rows": 808,
-  "source": "FRED",
-  "status": "ok"
- },
- "BAMLH0A0HYM2": {
-  "fetched_at": "2026-12-31T03:43:04Z",
-  "first": "2023-11-27",
-  "group": "credit",
-  "last": "2026-12-29",
-  "name": "US high-yield OAS",
   "rows": 809,
   "source": "FRED",
   "status": "ok"
  },
+ "BAMLH0A0HYM2": {
+  "fetched_at": "2027-01-01T03:49:17Z",
+  "first": "2023-11-27",
+  "group": "credit",
+  "last": "2026-12-30",
+  "name": "US high-yield OAS",
+  "rows": 810,
+  "source": "FRED",
+  "status": "ok"
+ },
  "CBOE_SPX": {
-  "fetched_at": "2026-12-31T03:44:03Z",
+  "fetched_at": "2027-01-01T03:50:15Z",
   "first": "1975-01-02",
   "group": "vol",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "S&P 500 index close (Cboe file)",
-  "rows": 13109,
+  "rows": 13110,
   "source": "Cboe",
   "status": "ok"
  },
  "CBOE_VIX": {
-  "fetched_at": "2026-12-31T03:44:03Z",
+  "fetched_at": "2027-01-01T03:50:15Z",
   "first": "1990-01-02",
   "group": "vol",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Cboe VIX close",
-  "rows": 9348,
+  "rows": 9349,
   "source": "Cboe",
   "status": "ok"
  },
  "CBOE_VIX3M": {
-  "fetched_at": "2026-12-31T03:44:03Z",
+  "fetched_at": "2027-01-01T03:50:15Z",
   "first": "2009-09-18",
   "group": "vol",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Cboe 3-month VIX close",
-  "rows": 4347,
+  "rows": 4348,
   "source": "Cboe",
   "status": "ok"
  },
  "CBOE_VIX9D": {
-  "fetched_at": "2026-12-31T03:44:03Z",
+  "fetched_at": "2027-01-01T03:50:15Z",
   "first": "2011-01-04",
   "group": "vol",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Cboe 9-day VIX close",
-  "rows": 4021,
+  "rows": 4022,
   "source": "Cboe",
   "status": "ok"
  },
  "DCOILBRENTEU": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1987-05-20",
   "group": "commodity",
   "last": "2026-12-29",
@@ -70,7 +70,7 @@
   "status": "ok"
  },
  "DCOILWTICO": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1986-01-02",
   "group": "commodity",
   "last": "2026-12-29",
@@ -80,7 +80,7 @@
   "status": "ok"
  },
  "DEXCAUS": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1971-01-04",
   "group": "fx",
   "last": "2026-12-24",
@@ -90,7 +90,7 @@
   "status": "ok"
  },
  "DEXJPUS": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1971-01-04",
   "group": "fx",
   "last": "2026-12-24",
@@ -100,7 +100,7 @@
   "status": "ok"
  },
  "DEXUSEU": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1999-01-04",
   "group": "fx",
   "last": "2026-12-24",
@@ -110,77 +110,77 @@
   "status": "ok"
  },
  "DFEDTARU": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2008-12-16",
   "group": "funding",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Fed funds target, upper bound (changes mark rate decisions)",
-  "rows": 6589,
+  "rows": 6590,
   "source": "FRED",
   "status": "ok"
  },
  "DFF": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1954-07-01",
   "group": "funding",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "Effective fed funds rate",
-  "rows": 26480,
+  "rows": 26481,
   "source": "FRED",
   "status": "ok"
  },
  "DFII10": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2003-01-02",
   "group": "rates",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "10-year real yield (TIPS)",
-  "rows": 6001,
+  "rows": 6002,
   "source": "FRED",
   "status": "ok"
  },
  "DGS10": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1962-01-02",
   "group": "rates",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "10-year Treasury yield",
-  "rows": 16232,
+  "rows": 16233,
   "source": "FRED",
   "status": "ok"
  },
  "DGS2": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1976-06-01",
   "group": "rates",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "2-year Treasury yield",
-  "rows": 12640,
+  "rows": 12641,
   "source": "FRED",
   "status": "ok"
  },
  "DGS30": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1977-02-15",
   "group": "rates",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "30-year Treasury yield",
-  "rows": 12462,
+  "rows": 12463,
   "source": "FRED",
   "status": "ok"
  },
  "DGS3MO": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1981-09-01",
   "group": "rates",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "3-month Treasury yield",
-  "rows": 11330,
+  "rows": 11331,
   "source": "FRED",
   "status": "ok"
  },
  "DHHNGSP": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1997-01-07",
   "group": "commodity",
   "last": "2026-12-29",
@@ -190,17 +190,17 @@
   "status": "ok"
  },
  "DJIA": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2016-11-28",
   "group": "equity",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Dow Jones Industrial Average close",
-  "rows": 2536,
+  "rows": 2537,
   "source": "FRED",
   "status": "ok"
  },
  "DTWEXBGS": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2006-01-02",
   "group": "fx",
   "last": "2026-12-24",
@@ -210,17 +210,17 @@
   "status": "ok"
  },
  "NASDAQCOM": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1971-02-05",
   "group": "equity",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "Nasdaq Composite close",
-  "rows": 14093,
+  "rows": 14094,
   "source": "FRED",
   "status": "ok"
  },
  "NFCI": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1971-01-08",
   "group": "credit",
   "last": "2026-12-25",
@@ -230,27 +230,27 @@
   "status": "ok"
  },
  "RRPONTSYD": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2003-02-07",
   "group": "funding",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "Fed overnight reverse repo usage ($bn)",
-  "rows": 3398,
+  "rows": 3399,
   "source": "FRED",
   "status": "ok"
  },
  "SOFR": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2018-04-03",
   "group": "funding",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "SOFR overnight rate",
-  "rows": 2182,
+  "rows": 2183,
   "source": "FRED",
   "status": "ok"
  },
  "SP500": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2016-11-28",
   "group": "equity",
   "last": "2026-12-30",
@@ -260,7 +260,7 @@
   "status": "ok"
  },
  "STLFSI4": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1993-12-31",
   "group": "credit",
   "last": "2026-12-25",
@@ -270,52 +270,52 @@
   "status": "ok"
  },
  "T10Y2Y": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1976-06-01",
   "group": "rates",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "10y minus 2y spread",
-  "rows": 12641,
+  "rows": 12642,
   "source": "FRED",
   "status": "ok"
  },
  "T10YIE": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2003-01-02",
   "group": "rates",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "name": "10-year breakeven inflation",
-  "rows": 6002,
+  "rows": 6003,
   "source": "FRED",
   "status": "ok"
  },
  "VIXCLS": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "1990-01-02",
   "group": "vol",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "VIX close (30-day implied vol)",
-  "rows": 9348,
+  "rows": 9349,
   "source": "FRED",
   "status": "ok"
  },
  "VXVCLS": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2007-12-04",
   "group": "vol",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "name": "VIX 3-month close",
-  "rows": 4797,
+  "rows": 4798,
   "source": "FRED",
   "status": "ok"
  },
  "WALCL": {
-  "fetched_at": "2026-12-31T03:43:04Z",
+  "fetched_at": "2027-01-01T03:49:17Z",
   "first": "2002-12-18",
   "group": "funding",
-  "last": "2026-12-23",
+  "last": "2026-12-30",
   "name": "Fed balance sheet total assets ($mn, weekly)",
-  "rows": 1254,
+  "rows": 1255,
   "source": "FRED",
   "status": "ok"
  }

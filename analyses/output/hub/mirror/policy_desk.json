@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -43,7 +43,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ],
    "filed_by_day": {
     "2026-11-09": 1262,
@@ -84,9 +85,10 @@
     "2026-12-28": 27,
     "2026-12-29": 15,
     "2026-12-30": 4,
-    "2026-12-31": 0
+    "2026-12-31": 4,
+    "2027-01-01": 0
    },
-   "filed_total": 2269,
+   "filed_total": 2273,
    "tagged_total": 330,
    "tagged_themes": {
     "HB1005": [
@@ -1570,13 +1572,26 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-24",
-   "count": 16,
+   "since": "2026-12-25",
+   "count": 19,
    "by_type": {
-    "Rule": 12,
-    "Proposed Rule": 4
+    "Rule": 13,
+    "Proposed Rule": 6
    },
    "relevant": [
+    {
+     "title": "Endorsement of American Society of Mechanical Engineers Code Case N-883-2",
+     "type": "Proposed Rule",
+     "date": "2026-12-31",
+     "agencies": [
+      "Nuclear Regulatory Commission"
+     ],
+     "significant": null,
+     "themes": [
+      "power_grid"
+     ],
+     "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26594/endorsement-of-american-society-of-mechanical-engineers-code-case-n-883-2"
+    },
     {
      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
      "type": "Rule",
@@ -1646,11 +1661,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 12
+    "days_away": 11
    }
   ],
   "flags": [
-   "Texas: 90th Legislature convenes in 12 days (2027-01-12)"
+   "Texas: 90th Legislature convenes in 11 days (2027-01-12)"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1659,11 +1674,11 @@
  },
  "day_policy": {
   "tx_new_tagged": [],
-  "tx_filed_total": 2269,
-  "fr_count": 16,
+  "tx_filed_total": 2273,
+  "fr_count": 19,
   "flags": [
-   "Texas: 90th Legislature convenes in 12 days (2027-01-12)"
+   "Texas: 90th Legislature convenes in 11 days (2027-01-12)"
   ]
  },
- "mirror_built_utc": "2026-12-31T03:44Z"
+ "mirror_built_utc": "2027-01-01T03:50Z"
 }

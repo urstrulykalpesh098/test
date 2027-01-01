@@ -1,22 +1,22 @@
 {
  "meta_canada": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
    "usdcad": {
     "label": "USD/CAD (CAD per USD)",
-    "as_of": "2026-12-30",
-    "last": 1.4426,
-    "chg_1": 0.22,
-    "chg_5": 0.22,
-    "chg_20": 1.06,
+    "as_of": "2026-12-31",
+    "last": 1.4434,
+    "chg_1": 0.06,
+    "chg_5": 0.61,
+    "chg_20": 1.18,
     "chg_unit": "%",
-    "pctile_3y": 98
+    "pctile_3y": 99
    },
    "policy": {
     "label": "BoC target overnight rate",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "last": 2.75,
     "chg_1": 0.0,
     "chg_5": 0.0,
@@ -26,63 +26,63 @@
    },
    "corra": {
     "label": "CORRA",
-    "as_of": "2026-12-29",
-    "last": 2.83,
-    "chg_1": 0.0,
-    "chg_5": 8.0,
-    "chg_20": 29.0,
+    "as_of": "2026-12-30",
+    "last": 2.87,
+    "chg_1": 4.0,
+    "chg_5": 12.0,
+    "chg_20": 33.0,
     "chg_unit": "bp",
     "pctile_3y": 60
    },
    "ca2y": {
     "label": "Canada 2-year",
-    "as_of": "2026-12-29",
-    "last": 3.27,
-    "chg_1": 3.0,
-    "chg_5": 2.0,
-    "chg_20": 0.0,
+    "as_of": "2026-12-30",
+    "last": 3.23,
+    "chg_1": -4.0,
+    "chg_5": -6.0,
+    "chg_20": -7.0,
     "chg_unit": "bp",
-    "pctile_3y": 73
+    "pctile_3y": 70
    },
    "ca5y": {
     "label": "Canada 5-year",
-    "as_of": "2026-12-29",
-    "last": 3.43,
-    "chg_1": 3.0,
-    "chg_5": 4.0,
-    "chg_20": -1.0,
+    "as_of": "2026-12-30",
+    "last": 3.4,
+    "chg_1": -3.0,
+    "chg_5": -4.0,
+    "chg_20": -6.0,
     "chg_unit": "bp",
-    "pctile_3y": 79
+    "pctile_3y": 76
    },
    "ca10y": {
     "label": "Canada 10-year",
-    "as_of": "2026-12-29",
-    "last": 3.74,
-    "chg_1": 4.0,
-    "chg_5": 5.0,
-    "chg_20": 5.0,
+    "as_of": "2026-12-30",
+    "last": 3.72,
+    "chg_1": -2.0,
+    "chg_5": -2.0,
+    "chg_20": 2.0,
     "chg_unit": "bp",
-    "pctile_3y": 91
+    "pctile_3y": 90
    },
    "us2y": {
     "label": "US 2-year",
-    "as_of": "2026-12-29",
-    "last": 4.85,
-    "chg_1": 0.0,
-    "chg_5": -1.0,
-    "chg_20": 11.0,
+    "as_of": "2026-12-30",
+    "last": 4.83,
+    "chg_1": -2.0,
+    "chg_5": -2.0,
+    "chg_20": -1.0,
     "chg_unit": "bp",
-    "pctile_3y": 95
+    "pctile_3y": 94
    },
    "us10y": {
     "label": "US 10-year",
-    "as_of": "2026-12-29",
-    "last": 5.07,
-    "chg_1": 3.0,
-    "chg_5": 5.0,
-    "chg_20": 14.0,
+    "as_of": "2026-12-30",
+    "last": 5.06,
+    "chg_1": -1.0,
+    "chg_5": 4.0,
+    "chg_20": 0.0,
     "chg_unit": "bp",
-    "pctile_3y": 97
+    "pctile_3y": 96
    },
    "wti": {
     "label": "WTI crude",
@@ -96,9 +96,9 @@
    }
   },
   "fx": {
-   "rv20_pct": 4.37,
-   "rv1y_pct": 4.17,
-   "move20_sigma": 0.9,
+   "rv20_pct": 4.35,
+   "rv1y_pct": 4.16,
+   "move20_sigma": 1.01,
    "corr_spx_60d": -0.05,
    "corr_spx_1y": -0.11,
    "corr_wti_60d": -0.24,
@@ -106,7 +106,7 @@
   },
   "boc": {
    "rate": 2.75,
-   "as_of": "2026-12-29",
+   "as_of": "2026-12-30",
    "changes": [
     {
      "date": "2024-10-24",
@@ -155,7 +155,7 @@
     "rate": 2.75,
     "chg_bp": 25
    },
-   "two_year_minus_policy_bp": 52,
+   "two_year_minus_policy_bp": 48,
    "market_lean": "hikes",
    "next_decisions": [
     {
@@ -174,28 +174,29 @@
   },
   "spreads": {
    "Canada minus US 2-year": {
-    "as_of": "2026-12-29",
-    "bp": -158,
+    "as_of": "2026-12-30",
+    "bp": -160,
     "chg_20_bp": -16
    },
    "Canada minus US 10-year": {
-    "as_of": "2026-12-29",
-    "bp": -133,
-    "chg_20_bp": -8
+    "as_of": "2026-12-30",
+    "bp": -134,
+    "chg_20_bp": -11
    },
    "Canada 10y minus 2y": {
-    "as_of": "2026-12-29",
-    "bp": 47,
-    "chg_20_bp": 5
+    "as_of": "2026-12-30",
+    "bp": 49,
+    "chg_20_bp": 9
    },
    "CORRA minus BoC target": {
-    "as_of": "2026-12-29",
-    "bp": 8,
-    "chg_20_bp": 4
+    "as_of": "2026-12-30",
+    "bp": 12,
+    "chg_20_bp": 8
    }
   },
   "flags": [
-   "USD/CAD 1.4426 at the 98th percentile of 3 years (weak CAD extreme)"
+   "USD/CAD 1.4434 at the 99th percentile of 3 years (weak CAD extreme)",
+   "CORRA +12bp from the BoC target: Canadian overnight funding off target"
   ],
   "gaps": [
    "TSX: no free primary daily source reachable (TMX, Yahoo, Stooq blocked; MarketData.app kept for option chains)",
@@ -208,20 +209,21 @@
   ]
  },
  "day_canada": {
-  "usdcad": 1.4426,
-  "usdcad_as_of": "2026-12-30",
-  "usdcad_chg_1_pct": 0.22,
-  "usdcad_move20_sigma": 0.9,
+  "usdcad": 1.4434,
+  "usdcad_as_of": "2026-12-31",
+  "usdcad_chg_1_pct": 0.06,
+  "usdcad_move20_sigma": 1.01,
   "boc_rate": 2.75,
-  "ca2y": 3.27,
-  "ca10y": 3.74,
-  "ca_us_2y_bp": -158,
-  "ca_us_10y_bp": -133,
+  "ca2y": 3.23,
+  "ca10y": 3.72,
+  "ca_us_2y_bp": -160,
+  "ca_us_10y_bp": -134,
   "market_lean": "hikes",
   "next_boc": "2027-01-27",
   "flags": [
-   "USD/CAD 1.4426 at the 98th percentile of 3 years (weak CAD extreme)"
+   "USD/CAD 1.4434 at the 99th percentile of 3 years (weak CAD extreme)",
+   "CORRA +12bp from the BoC target: Canadian overnight funding off target"
   ]
  },
- "mirror_built_utc": "2026-12-31T03:44Z"
+ "mirror_built_utc": "2027-01-01T03:50Z"
 }

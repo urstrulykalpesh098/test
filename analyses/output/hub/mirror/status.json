@@ -1,15 +1,15 @@
 {
- "built_utc": "2026-12-31T03:44Z",
- "date": "2026-12-31",
+ "built_utc": "2027-01-01T03:50Z",
+ "date": "2027-01-01",
  "jobs": {
   "flows": {
    "ok": true,
-   "seconds": 6,
+   "seconds": 8,
    "last_line": "  gap: IVV flow needs a second daily snapshot"
   },
   "credit": {
    "ok": true,
-   "seconds": 44,
+   "seconds": 31,
    "last_line": "  gap: FRED keeps only about 3 years of ICE BofA spreads, so percentiles are 3-year, not long-run"
   },
   "auctions": {
@@ -24,7 +24,7 @@
   },
   "canada": {
    "ok": true,
-   "seconds": 10,
+   "seconds": 12,
    "last_line": "  gap: BoC odds: CORRA futures / OIS pricing not free; '2y minus policy' is a rough lean, not a probability"
   }
  }

@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-29",
   "recent": [
@@ -279,7 +279,29 @@
     "size_usd": 8000000000.0
    }
   },
-  "upcoming": [],
+  "upcoming": [
+   {
+    "date": "2027-01-11",
+    "type": "Note",
+    "term": "3-Year",
+    "size_usd": null,
+    "announced": "2027-01-07"
+   },
+   {
+    "date": "2027-01-12",
+    "type": "Note",
+    "term": "9-Year 10-Month",
+    "size_usd": null,
+    "announced": "2027-01-07"
+   },
+   {
+    "date": "2027-01-13",
+    "type": "Bond",
+    "term": "29-Year 10-Month",
+    "size_usd": null,
+    "announced": "2027-01-07"
+   }
+  ],
   "flags": [
    "Strong 19-Year 11-Month auction 2026-12-22: bid-to-cover 2.8, dealers kept only 6.3%",
    "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
@@ -299,5 +321,5 @@
    "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
   ]
  },
- "mirror_built_utc": "2026-12-31T03:44Z"
+ "mirror_built_utc": "2027-01-01T03:50Z"
 }
