@@ -1,6 +1,6 @@
 {
  "meta_flows": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": "flows v1.1 (2026-11-26)",
   "positioning": {
    "S&P 500": {
@@ -291,5 +291,5 @@
    "Margin debt fell -6.05% in 2026-11 (FINRA): deleveraging"
   ]
  },
- "mirror_built_utc": "2027-01-01T03:50Z"
+ "mirror_built_utc": "2027-01-02T03:31Z"
 }

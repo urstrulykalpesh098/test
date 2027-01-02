@@ -1,6 +1,6 @@
 {
  "meta_canada": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": "canada v1.0 (2026-11-26)",
   "note": "Context only: never moves a desk probability until tested on 20+ days. Not investment advice.",
   "levels": {
@@ -36,33 +36,33 @@
    },
    "ca2y": {
     "label": "Canada 2-year",
-    "as_of": "2026-12-30",
-    "last": 3.23,
-    "chg_1": -4.0,
-    "chg_5": -6.0,
-    "chg_20": -7.0,
+    "as_of": "2026-12-31",
+    "last": 3.33,
+    "chg_1": 10.0,
+    "chg_5": 5.0,
+    "chg_20": -6.0,
     "chg_unit": "bp",
-    "pctile_3y": 70
+    "pctile_3y": 77
    },
    "ca5y": {
     "label": "Canada 5-year",
-    "as_of": "2026-12-30",
-    "last": 3.4,
-    "chg_1": -3.0,
-    "chg_5": -4.0,
-    "chg_20": -6.0,
+    "as_of": "2026-12-31",
+    "last": 3.52,
+    "chg_1": 12.0,
+    "chg_5": 9.0,
+    "chg_20": -4.0,
     "chg_unit": "bp",
-    "pctile_3y": 76
+    "pctile_3y": 84
    },
    "ca10y": {
     "label": "Canada 10-year",
-    "as_of": "2026-12-30",
-    "last": 3.72,
-    "chg_1": -2.0,
-    "chg_5": -2.0,
-    "chg_20": 2.0,
+    "as_of": "2026-12-31",
+    "last": 3.83,
+    "chg_1": 11.0,
+    "chg_5": 10.0,
+    "chg_20": 4.0,
     "chg_unit": "bp",
-    "pctile_3y": 90
+    "pctile_3y": 96
    },
    "us2y": {
     "label": "US 2-year",
@@ -184,9 +184,9 @@
     "chg_20_bp": -11
    },
    "Canada 10y minus 2y": {
-    "as_of": "2026-12-30",
-    "bp": 49,
-    "chg_20_bp": 9
+    "as_of": "2026-12-31",
+    "bp": 50,
+    "chg_20_bp": 10
    },
    "CORRA minus BoC target": {
     "as_of": "2026-12-30",
@@ -214,8 +214,8 @@
   "usdcad_chg_1_pct": 0.06,
   "usdcad_move20_sigma": 1.01,
   "boc_rate": 2.75,
-  "ca2y": 3.23,
-  "ca10y": 3.72,
+  "ca2y": 3.33,
+  "ca10y": 3.83,
   "ca_us_2y_bp": -160,
   "ca_us_10y_bp": -134,
   "market_lean": "hikes",
@@ -225,5 +225,5 @@
    "CORRA +12bp from the BoC target: Canadian overnight funding off target"
   ]
  },
- "mirror_built_utc": "2027-01-01T03:50Z"
+ "mirror_built_utc": "2027-01-02T03:31Z"
 }

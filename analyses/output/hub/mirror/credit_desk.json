@@ -1,6 +1,6 @@
 {
  "meta_credit": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": "credit v1.1 (2026-11-26)",
   "spreads": {
    "BAMLH0A0HYM2": {
@@ -469,5 +469,5 @@
    "Standing repo facility used: up to $20.5B in 2 weeks"
   ]
  },
- "mirror_built_utc": "2027-01-01T03:50Z"
+ "mirror_built_utc": "2027-01-02T03:31Z"
 }

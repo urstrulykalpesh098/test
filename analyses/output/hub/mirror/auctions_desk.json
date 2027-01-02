@@ -1,6 +1,6 @@
 {
  "meta_auctions": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": "auctions v1.1 (2026-11-26)",
   "latest_result": "2026-12-29",
   "recent": [
@@ -91,23 +91,6 @@
    }
   ],
   "last_by_term": {
-   "Nominal 20y": {
-    "date": "2026-12-22",
-    "term": "19-Year 11-Month",
-    "kind": "Nominal",
-    "years": 20,
-    "high_yield": 5.44,
-    "btc": 2.8,
-    "btc_avg": 2.64,
-    "btc_z": 2.01,
-    "dealer_pct": 6.3,
-    "dealer_pct_avg": 12.67,
-    "dealer_pct_z": -2.32,
-    "indirect_pct": 61.6,
-    "indirect_pct_avg": 62.42,
-    "verdict": "strong",
-    "size_usd": 13000000000.0
-   },
    "TIPS 5y": {
     "date": "2026-12-23",
     "term": "4-Year 10-Month",
@@ -227,6 +210,23 @@
     "verdict": "normal",
     "size_usd": 22000000000.0
    },
+   "Nominal 20y": {
+    "date": "2026-12-22",
+    "term": "19-Year 11-Month",
+    "kind": "Nominal",
+    "years": 20,
+    "high_yield": 5.44,
+    "btc": 2.8,
+    "btc_avg": 2.64,
+    "btc_z": 2.01,
+    "dealer_pct": 6.3,
+    "dealer_pct_avg": 12.67,
+    "dealer_pct_z": -2.32,
+    "indirect_pct": 61.6,
+    "indirect_pct_avg": 62.42,
+    "verdict": "strong",
+    "size_usd": 13000000000.0
+   },
    "TIPS 10y": {
     "date": "2026-11-19",
     "term": "9-Year 8-Month",
@@ -321,5 +321,5 @@
    "Weak 7-Year nominal auction 2026-12-29: bid-to-cover 2.3 (avg 2.47), dealers kept 15.5% (avg 11.43)"
   ]
  },
- "mirror_built_utc": "2027-01-01T03:50Z"
+ "mirror_built_utc": "2027-01-02T03:31Z"
 }

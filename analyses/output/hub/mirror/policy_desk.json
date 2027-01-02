@@ -1,6 +1,6 @@
 {
  "meta_policy": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "version": "policy v1.0 (2026-11-26)",
   "texas": {
    "session": "90R",
@@ -1572,11 +1572,11 @@
    ]
   },
   "federal_register": {
-   "since": "2026-12-25",
-   "count": 19,
+   "since": "2026-12-26",
+   "count": 20,
    "by_type": {
-    "Rule": 13,
-    "Proposed Rule": 6
+    "Proposed Rule": 7,
+    "Rule": 13
    },
    "relevant": [
     {
@@ -1661,11 +1661,11 @@
     "event": "90th Legislature convenes",
     "date": "2027-01-12",
     "source": "Tex. Const. art. III, sec. 5 (second Tuesday in January of odd-numbered years)",
-    "days_away": 11
+    "days_away": 10
    }
   ],
   "flags": [
-   "Texas: 90th Legislature convenes in 11 days (2027-01-12)"
+   "Texas: 90th Legislature convenes in 10 days (2027-01-12)"
   ],
   "gaps": [
    "Other states' January 2027 start dates: NCSL 2027 session calendar not yet published; not filled in",
@@ -1675,10 +1675,10 @@
  "day_policy": {
   "tx_new_tagged": [],
   "tx_filed_total": 2273,
-  "fr_count": 19,
+  "fr_count": 20,
   "flags": [
-   "Texas: 90th Legislature convenes in 11 days (2027-01-12)"
+   "Texas: 90th Legislature convenes in 10 days (2027-01-12)"
   ]
  },
- "mirror_built_utc": "2027-01-01T03:50Z"
+ "mirror_built_utc": "2027-01-02T03:31Z"
 }
